@@ -1,0 +1,58 @@
+{ CustomGroupDefinition('fb57c0cf-dc40-4fe6-83dd-656b12e51743', '') }
+{ CustomGroupDefinition('1ff29852-953c-47a7-b587-6bc87a197ad3', 'VAR_INPUT') }
+{ CustomGroupDefinition('7b981d76-2575-4569-a946-4a8794b0a942', 'VAR_OUTPUT') }
+{ CustomGroupDefinition('2efa2f43-d461-48cd-bf32-32b6d2616a09', 'VAR') }
+
+VAR_EXTERNAL CONSTANT
+    c_iRxLoops : INT { CustomGroupReference('fb57c0cf-dc40-4fe6-83dd-656b12e51743') } {Id('923c739f-a887-4a75-a4f2-2595877449a3')}; (*Bounded per-scan receive drain iterations*)
+END_VAR
+
+VAR_INPUT
+    bEnable : BOOL { CustomGroupReference('1ff29852-953c-47a7-b587-6bc87a197ad3') } {Id('49d23054-b92d-42a6-9d2d-a5855cb23a86')}; (*TRUE = camera driver operational*)
+    bTrig : BOOL { CustomGroupReference('1ff29852-953c-47a7-b587-6bc87a197ad3') } {Id('7f046c87-6377-490f-97db-c5ff2d9fb9fb')}; (*Rising edge triggers image acquisition*)
+    udiTickMs : UDINT { CustomGroupReference('1ff29852-953c-47a7-b587-6bc87a197ad3') } {Id('b9b429ed-5a2c-4d98-a706-3fa4c2ab2e72')}; (*Monotonic millisecond tick from GVL_SP_Rtc*)
+    rBeltPos : LREAL { CustomGroupReference('1ff29852-953c-47a7-b587-6bc87a197ad3') } {Id('e60db9a8-8cf3-4c9c-9bbd-3a1e385b698c')}; (*Belt encoder position stamped at trigger [mm]*)
+END_VAR
+
+VAR_OUTPUT
+    eState : ET_SP_VisionState { CustomGroupReference('7b981d76-2575-4569-a946-4a8794b0a942') } {Id('6f9b2255-6dbf-47ff-b0c0-2694d22d492e')}; (*Driver lifecycle state (Offline/Connecting/Online/Triggered)*)
+    bDone : BOOL { CustomGroupReference('7b981d76-2575-4569-a946-4a8794b0a942') } {Id('7d1a8fc4-ca6f-4ece-b603-99d18d18d833')}; (*One-cycle pulse when image response is processed*)
+    bErr : BOOL { CustomGroupReference('7b981d76-2575-4569-a946-4a8794b0a942') } {Id('5aa6823f-6d89-4e65-b514-a2fcef52c3c9')}; (*One-cycle error pulse on link/timeout/protocol fault*)
+    uiErr : UINT { CustomGroupReference('7b981d76-2575-4569-a946-4a8794b0a942') } {Id('4bcac7fa-87b2-41f7-a4b8-919a95d3a13b')}; (*Error code: 0=none, 1=open/link, 2=timeout, 3=send, 4=parse*)
+    bItemsAvail : BOOL { CustomGroupReference('7b981d76-2575-4569-a946-4a8794b0a942') } {Id('ce558fdf-c352-4682-8f4b-10f5b3bc2c70')}; (*TRUE while parsed items remain for GetItem()*)
+    out_stItem : ST_SP_VisionItem { CustomGroupReference('7b981d76-2575-4569-a946-4a8794b0a942') } {Id('e826c86b-f8f5-407d-a500-e728b526effa')}; (*Last item fetched via GetItem()*)
+    udiRspMs : UDINT { CustomGroupReference('7b981d76-2575-4569-a946-4a8794b0a942') } {Id('d30f7528-1812-5654-a342-35328278ad18')}; (*Last completed response round-trip latency [ms]*)
+END_VAR
+
+VAR
+    m_sPend : STRING[240] { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('0a7c1938-75dc-4840-a586-32a649f7f8b2')}; (*Accumulated ASCII response buffer*)
+    m_astIt : ARR_SP_VisionItem64 { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('ff22ebfa-dfe9-477b-98b5-b2a9abcaa177')}; (*Parsed vision items of last response 1..16*)
+    stCfg : ST_SP_VisionCfg { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('99cafa91-ab45-4bd7-8b97-a16aa1627f1f')}; (*Validated camera protocol configuration*)
+    m_bCfgOk : BOOL { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('ea1214df-d3c0-46d6-8b9e-100225e9604e')}; (*TRUE after successful Configure()*)
+    m_Sock : FB_SP_Socket { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('af538350-f70d-4595-8ef0-fd6dee22be4a')}; (*Plain-TCP socket adapter instance*)
+    m_iCnt : UINT { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('b9d18e83-2bce-4dd5-85ac-f17a34c41750')}; (*Parsed item count in m_astIt*)
+    m_iRd : UINT { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('6e5b5d54-7aac-4443-ab39-a8eae49887b8')}; (*Sequential read cursor for GetItem()*)
+    m_bTrigPrev : BOOL { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('20c86bc3-0cac-4897-abf0-43da63a9ceb4')}; (*Previous bTrig level for rising-edge detection*)
+    m_bFaultPrev : BOOL { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('a5f9f146-b33e-5ba0-8166-d56d269cec8b')}; (*Previous socket fault state for single-pulse reporting*)
+    m_bSendPulse : BOOL { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('08413ff6-e227-4417-baee-ac102741eed7')}; (*One-cycle transmit trigger to m_Sock*)
+    m_udiSeq : UDINT { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('2ed7f2a7-8136-4a1e-8d01-fd0fef6e8f07')}; (*Monotonic {SEQ} macro sequence counter*)
+    m_udiTrig : UDINT { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('b5a8e277-fbd7-43df-a5d0-ab34038fc0ea')}; (*Trigger timestamp [ms]*)
+    m_udiLast : UDINT { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('9c137d65-3ddf-433d-bd58-ef754a4b7ae8')}; (*Timestamp of most recent RX chunk [ms]*)
+    m_rTrigBelt : LREAL { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('3fc024c3-544e-5e86-8ca8-001fcfeff470')}; (*Belt encoder coordinate latched at trigger [mm]*)
+    m_bLineValid : BOOL { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('0a86499b-007d-4853-902c-351b3427d576')}; (*TRUE when m_ParseLine stored a valid item*)
+    m_stNew : ST_SP_VisionItem { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('6f7e825e-57b9-4393-a3f6-5280395aabb3')}; (*Scratch item populated by m_ParseFields*)
+    m_udiItems : UDINT { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('7e7ba33d-67b0-4408-8dd7-ea3f465e3d74')}; (*Lifetime parsed item count*)
+    m_udiErrs : UDINT { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('00ab3996-6d05-4d00-8d60-fba0d3c78f9e')}; (*Lifetime protocol/socket error count*)
+    m_sTx : STRING[128] { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('6f5bbbe0-3fe3-483a-a4ab-ab5ff77c2617')}; (*Formatted ASCII trigger command*)
+    m_iStep : INT { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('a450317e-260b-5f01-86e1-1d331e5d0871')}; (*Bounded line-parse iteration index*)
+END_VAR
+
+VAR_EXTERNAL CONSTANT
+    c_uiVisMax : UINT { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('f4694478-bc60-5b88-9896-558703a4a03b')}; (*Max items parsed per camera response*)
+    c_uiTypesMax : UINT { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('7f69a0fa-93b8-511d-a760-4c47fc6050aa')}; (*Max valid product type ID*)
+    c_udiVisIdleMs : UDINT { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('695b3d90-df2b-52e3-b8fc-a61851ede721')}; (*Inter-packet idle gap marking end-of-response [ms]*)
+END_VAR
+
+VAR
+    m_bEndSeen : BOOL { CustomGroupReference('2efa2f43-d461-48cd-bf32-32b6d2616a09') } {Id('c9336740-0cd5-493f-96fe-fae4c9960af0')}; (*TRUE when end-of-response token was matched during streaming line parse*)
+END_VAR

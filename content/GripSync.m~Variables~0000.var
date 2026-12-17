@@ -1,0 +1,13 @@
+{ CustomGroupDefinition('bc33f1b1-d346-41e5-af1f-bfbc23e0ce25', '') }
+{ CustomGroupDefinition('2318fa0f-111b-4734-910f-dcda44176fc1', 'VAR_INPUT') }
+{ CustomGroupDefinition('fa28d284-74f0-4b51-91a3-ecd357b311c5', 'VAR') }
+
+VAR_INPUT
+    iTool : SINT { CustomGroupReference('2318fa0f-111b-4734-910f-dcda44176fc1') } {Id('73e5de70-ed51-462c-9be1-514cdc0c7c99')}; (*Tool selector 1..4*)
+    uiCups : UINT { CustomGroupReference('2318fa0f-111b-4734-910f-dcda44176fc1') } {Id('3369355f-adae-4b2b-88ea-99b73314010a')}; (*Cup count covered by synchronized grip 1..4*)
+END_VAR
+
+VAR
+    uiN : UINT { CustomGroupReference('fa28d284-74f0-4b51-91a3-ecd357b311c5') } {Id('3f74cc69-23b4-46a9-b8c4-d0b236cd38c9')}; (*Clamped cup count 1..4*)
+    diMs : DINT { CustomGroupReference('fa28d284-74f0-4b51-91a3-ecd357b311c5') } {Id('fee8f565-22d2-5419-85a3-beb2f13e0426')}; (*Configured grip time [ms]*)
+END_VAR

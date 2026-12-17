@@ -1,0 +1,12 @@
+{ CustomGroupDefinition('a07b7105-6ae4-4466-b544-9c14659956f3', '') }
+{ CustomGroupDefinition('61944ef8-bc55-465a-847e-0d9810a1c157', 'VAR_INPUT') }
+{ CustomGroupDefinition('5dad02ea-9e11-49c5-b698-304a67cba73d', 'VAR') }
+
+VAR_INPUT
+    stIn : ST_SP_RobCfg { CustomGroupReference('61944ef8-bc55-465a-847e-0d9810a1c157') } {Id('ddd40216-d38b-4208-8324-7357793f9cee')}; (*Robot configuration to validate and store*)
+    iRobot : SINT { CustomGroupReference('61944ef8-bc55-465a-847e-0d9810a1c157') } {Id('c78fc3ae-fbae-41ca-ad63-0cdde8adabf4')}; (*Bound robot identifier 1..4*)
+END_VAR
+
+VAR
+    eRc : ET_SP_RetCode { CustomGroupReference('5dad02ea-9e11-49c5-b698-304a67cba73d') } {Id('6024297b-cc7f-460d-b0fd-0c7d02f370d4')}; (*Subordinate Configure() return code*)
+END_VAR

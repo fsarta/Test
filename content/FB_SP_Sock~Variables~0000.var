@@ -1,0 +1,61 @@
+{ CustomGroupDefinition('59202c63-f86e-4db9-9fce-1c5c664665fb', '') }
+{ CustomGroupDefinition('0abe25c8-49ae-45d8-93c8-9da8d93da2dc', 'VAR_INPUT') }
+{ CustomGroupDefinition('1f83052d-677c-4af1-8d20-30b5d777b9ad', 'VAR_OUTPUT') }
+{ CustomGroupDefinition('cc8290f9-f34f-4729-aa08-575c2aae4724', 'VAR') }
+
+VAR_EXTERNAL CONSTANT
+    c_udiRetryMs : UDINT { CustomGroupReference('59202c63-f86e-4db9-9fce-1c5c664665fb') } {Id('d938c6f6-1706-4480-842a-df2f5c886a67')}; (*Automatic reconnect backoff after socket fault [ms]*)
+    c_iTxMax : DINT { CustomGroupReference('59202c63-f86e-4db9-9fce-1c5c664665fb') } {Id('336bbcca-6b0d-47c4-a7ee-616f54048cf4')}; (*Maximum transmit payload size [bytes]*)
+    c_sAscii95 : STRING[95] { CustomGroupReference('59202c63-f86e-4db9-9fce-1c5c664665fb') } {Id('922c020a-a494-41a3-b2aa-cdefbe001cdd')}; (*Printable ASCII table 32..126*)
+    c_iRxBufMax : DINT { CustomGroupReference('59202c63-f86e-4db9-9fce-1c5c664665fb') } {Id('f3f2cbee-ed7a-46fc-8798-0c455fb1a581')}; (*Receive byte buffer capacity [bytes]*)
+    c_iSliceMax : DINT { CustomGroupReference('59202c63-f86e-4db9-9fce-1c5c664665fb') } {Id('cb96fe46-55e0-4970-ae17-4df7b5fa88c0')}; (*Max characters emitted per TakeRx slice into STRING[255]*)
+END_VAR
+
+VAR
+    BUF_TO_BYTE1 : BUF_TO_BYTE { CustomGroupReference('59202c63-f86e-4db9-9fce-1c5c664665fb') } {Id('20c2f58d-b0ee-46d3-a1d6-4b5cf3df868d')};
+END_VAR
+
+VAR_INPUT
+    bOpen : BOOL { CustomGroupReference('0abe25c8-49ae-45d8-93c8-9da8d93da2dc') } {Id('8f6e95a2-2c6a-44ef-9750-6452cf714d93')}; (*TRUE = client TCP connection desired*)
+    sHost : STRING[16] { CustomGroupReference('0abe25c8-49ae-45d8-93c8-9da8d93da2dc') } {Id('c9d54936-a790-48b7-a3f5-aff96edfd72f')}; (*Remote camera IPv4 address*)
+    uiPort : UINT { CustomGroupReference('0abe25c8-49ae-45d8-93c8-9da8d93da2dc') } {Id('125c65de-a599-4fa3-afcf-46329ca2327e')}; (*Remote camera TCP port*)
+    sTx : STRING[128] { CustomGroupReference('0abe25c8-49ae-45d8-93c8-9da8d93da2dc') } {Id('65ca5dee-2a51-4c31-b4c3-5552b4843716')}; (*ASCII payload to transmit on rising edge of bSend*)
+    bSend : BOOL { CustomGroupReference('0abe25c8-49ae-45d8-93c8-9da8d93da2dc') } {Id('9d4938cf-b69f-4cf4-b92c-7d822b3aa884')}; (*Rising edge triggers staged transmission of sTx*)
+    tTimeout : TIME { CustomGroupReference('0abe25c8-49ae-45d8-93c8-9da8d93da2dc') } {Id('f4fd3c59-d75f-4b46-a1a9-56d2204b2bdf')}; (*Connection establishment timeout*)
+    udiTickMs : UDINT { CustomGroupReference('0abe25c8-49ae-45d8-93c8-9da8d93da2dc') } {Id('85ae231e-92ec-42b0-b117-b6b6df74e0bf')}; (*Monotonic millisecond tick from GVL_SP_Rtc*)
+END_VAR
+
+VAR_OUTPUT
+    eState : ET_SP_SocketState { CustomGroupReference('1f83052d-677c-4af1-8d20-30b5d777b9ad') } {Id('e5b45d99-a538-47aa-b534-b50b013969dc')}; (*Socket lifecycle state (Closed/Connecting/Connected/Fault)*)
+    bConn : BOOL { CustomGroupReference('1f83052d-677c-4af1-8d20-30b5d777b9ad') } {Id('2e6cb19c-b298-4ef3-bca7-52f8670955b3')}; (*TRUE while TCP link is Connected*)
+    uiErr : UINT { CustomGroupReference('1f83052d-677c-4af1-8d20-30b5d777b9ad') } {Id('8c123ab2-112b-4c83-9ba1-0803c95bee2d')}; (*Last socket error code (0=none, 1=link, 2=timeout, 3=send, 4=recv)*)
+    out_sRx : STRING[255] { CustomGroupReference('1f83052d-677c-4af1-8d20-30b5d777b9ad') } {Id('a58c9607-eb12-47e1-bd90-e97f29225fbf')}; (*Current received slice (up to 240 chars) consumed via TakeRx*)
+END_VAR
+
+VAR
+    m_fbSock : TLS_SOCKET_2 { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('138ae049-cf91-43fc-bfd5-596b066463b2')}; (*Native iCube TCP client socket manager (plain TCP mode)*)
+    m_fbSend : TLS_SEND_2 { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('5e3f904e-5d1e-43ee-8a71-23c5ca89bb5d')}; (*Native iCube TCP send block*)
+    m_fbRecv : TLS_RECEIVE_2 { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('e018c618-6f7b-4598-b8df-583ffc4df179')}; (*Native iCube TCP receive block*)
+    m_stConn : ConnectInfo { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('c1e50bab-77c3-4afe-8b9d-d90175cda4ac')}; (*TLS connection descriptor (unused when START_TLS = FALSE)*)
+    m_abTx : ARRAY[1..128] OF BYTE { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('c313ef08-3276-442d-b733-7ac212edffc8')}; (*Transmit byte staging buffer*)
+    m_abTmp : ARRAY[1..512] OF BYTE { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('812dc5fd-6ecb-4083-8cf2-080624c2e9df')}; (*Receive byte staging buffer*)
+    m_udiTxLen : UDINT { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('f53d851a-4954-43a2-8470-9d14ee337735')}; (*Staged transmit byte count*)
+    m_hSock : DWORD { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('aecdabc6-4d84-4f51-8351-57f7834a739b')}; (*Active socket handle from TLS_SOCKET_2*)
+    m_hSockPrev : DWORD { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('b478e39c-5b90-4132-b2a5-e36a6fa03b4b')}; (*Previously observed socket handle*)
+    m_bSockAct : BOOL { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('555a9505-34d2-41ab-9d7a-9f4da987744a')}; (*ACTIVATE command driven to TLS_SOCKET_2 (drops on Fault for clean reopen)*)
+    m_bSendArm : BOOL { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('30c693de-c637-4dad-97b5-537584087fde')}; (*One-shot transmit arm latch*)
+    m_bSendExe : BOOL { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('11b0cf91-2c4b-4ad6-9049-0f7a3c1da4e8')}; (*REQ level held until TLS_SEND_2 reports DONE or ERROR*)
+    m_bRecvEn : BOOL { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('32bfc7f6-795f-4bb1-a20f-c1b42fe1945e')}; (*EN_R level held while Connected and receive buffer is drained*)
+    m_udiConn : UDINT { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('e7050670-b86d-4bb4-9c4d-a8c5a8aaa178')}; (*Connection start tick [ms]*)
+    m_udiFault : UDINT { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('12a9adea-8d6d-40e7-80db-7793a068a5b1')}; (*Fault entry tick [ms] for automatic reconnect backoff*)
+    m_bSendPrev : BOOL { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('d19bb69e-7bde-4df6-a9d5-6420b9286275')}; (*Previous bSend state for rising-edge detection*)
+    m_uiRxLen : UINT { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('ab3fb7b6-37e2-446d-9243-bf66d099d203')}; (*Length of the currently staged slice in out_sRx [bytes]*)
+    m_iRxTotal : DINT { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('f6baf01a-43df-4259-be43-277b66a050a4')}; (*Total bytes captured into m_abTmp on last NDR*)
+    m_iRxCur : DINT { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('1ff533ee-ed1b-411d-ab96-752d87265348')}; (*Bytes already sliced out of m_abTmp into out_sRx*)
+    m_bRxLost : BOOL { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('25ea3d2e-aa1d-43d9-8cd0-04f59d6d8b2e')}; (*Sticky receive overflow indicator (>512 bytes in single datagram)*)
+    m_bPend : BOOL { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('1a969119-3c21-4f6e-84b7-7d00bd06e910')}; (*TRUE while out_sRx holds an unconsumed slice*)
+    m_i : DINT { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('26cba172-66d6-403b-9e84-b3b96e163bb7')}; (*Transmit ASCII conversion loop index*)
+    m_n : DINT { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('0509a986-d61a-4296-9c5e-d5d3a30e1851')}; (*Clamped transmit character count*)
+    m_iAsc : INT { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('d4d69d09-dd81-4dca-bf03-9e2ac2308894')}; (*1-based index into printable ASCII lookup table*)
+    m_sCh : STRING[1] { CustomGroupReference('cc8290f9-f34f-4729-aa08-575c2aae4724') } {Id('83a72534-aa10-43f5-b94f-b3699296e3a8')}; (*Single character scratch during TX conversion*)
+END_VAR

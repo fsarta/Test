@@ -1,0 +1,40 @@
+{ Type('IC9226M-FSOE') }
+RESOURCE PLC
+{ DeviceProfileWorksheet('DeviceProfile', Id := '6a60ab06-5806-4d48-a924-e8a5fe9ef42c') }
+{ DeviceProfile(
+    Name := 'RES_F24BD8D50A414E6DAD59FF731CBFBD34',
+    Parent := ( Name := 'IC9226M-FSOE', Version := '2026.6.0'), 
+    UpdateType := 'Manual',
+    CommunicationMetadata := 'UniqueId=LAN (X3/X4);IsBackup=False',
+    CommunicationParameters := 'DLL socomm.dll -ip192.168.1.1 -p41100 -to2000',
+    CommunicationType := 'TcpIp',
+    DownloadFiles := 
+    [
+    ],
+    FilesIni := 
+    [
+    ]
+)}
+
+
+TASK SlowTask (INTERVAL := T#96ms, PRIORITY := 7) { Watchdog(T#96ms), Id('11b94235-97f2-4663-b978-7b05cc51f97e') };
+
+TASK FastTask (INTERVAL := T#8ms, PRIORITY := 0) { Watchdog(T#8ms), Id('72921d25-ceb3-471a-8f21-a8cf1013765a') };
+
+TASK InitColdStart (INTERVAL := T#0ms, PRIORITY := 0) { Watchdog(T#100ms), Id('903be875-846b-436b-8907-9f223f251e44') };
+
+TASK InitWarmStart (INTERVAL := T#0ms, PRIORITY := 0) { Watchdog(T#100ms), Id('1e7cc98b-af50-4e55-a34e-c42a90be2fdb') };
+
+TASK MediumTask (INTERVAL := T#24ms, PRIORITY := 3) { Watchdog(T#24ms), Id('6f51230d-d052-47ea-b89b-4ab4de477b6b') };
+
+PROGRAM HMI1 WITH SlowTask : HMI { Id('868a6053-1747-4d47-a5bd-e4244c1df85b') };
+
+PROGRAM IO1 WITH FastTask : IO { Id('570581b8-7779-47e7-89ee-62289f2933bc') };
+
+PROGRAM InitColdStart1 WITH InitColdStart : InitColdStart { Id('1348526d-0405-4a90-809e-2228e7daa7f6') };
+
+PROGRAM InitWarmStart1 WITH InitWarmStart : InitWarmStart { Id('e331799a-c457-47fc-ae23-af7000af8a3a') };
+
+PROGRAM Main1 WITH MediumTask : PRG_SP_TaskMain { Id('de5a4073-e08f-4c55-ad7d-cd30ed297f74') };
+
+END_RESOURCE

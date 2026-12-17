@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserMetadataDoc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+   <UserMetadata Id="40420c66-f900-46de-a99d-235eefa26650" xmlns="">
+      <dcec>
+         <dc:identifier></dc:identifier>
+         <dc:title></dc:title>
+      </dcec>
+      <revTable />
+      <keyValuePairTable />
+      <DescriptionCollection>
+         <Description relativePath=".\Description.en.html" format="HTML" cultureName="en" />
+      </DescriptionCollection>
+   </UserMetadata>
+</UserMetadataDoc>

@@ -1,0 +1,10 @@
+{ CustomGroupDefinition('65020ba9-d7c5-4504-b6dd-21595f5134d2', '') }
+{ CustomGroupDefinition('ffb6d3c0-611a-4b31-9349-3fd6d3ca87d2', 'VAR') }
+
+VAR
+    iPos : INT { CustomGroupReference('ffb6d3c0-611a-4b31-9349-3fd6d3ca87d2') } {Id('a3b7c3f9-b5bf-42b1-9beb-4e50373f18a9')}; (*1-based index of {SEQ} macro inside sSendFmt*)
+    iLen : INT { CustomGroupReference('ffb6d3c0-611a-4b31-9349-3fd6d3ca87d2') } {Id('34731134-e432-539f-bf26-ec6642c16df4')}; (*Template length*)
+    sL : STRING[64] { CustomGroupReference('ffb6d3c0-611a-4b31-9349-3fd6d3ca87d2') } {Id('f0ac862d-017c-43cf-9506-6da11ae51a47')}; (*Prefix before {SEQ}*)
+    sRR : STRING[64] { CustomGroupReference('ffb6d3c0-611a-4b31-9349-3fd6d3ca87d2') } {Id('5e9adeb2-96d4-4b7c-934e-2ea655d4448a')}; (*Suffix after {SEQ}*)
+    sOut : STRING[128] { CustomGroupReference('ffb6d3c0-611a-4b31-9349-3fd6d3ca87d2') } {Id('e0fac175-1fdc-5873-8c37-e33fec448338')}; (*Composed payload with CRLF*)
+END_VAR

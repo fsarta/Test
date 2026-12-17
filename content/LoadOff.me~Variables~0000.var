@@ -1,0 +1,15 @@
+{ CustomGroupDefinition('bb5f3af9-d1db-4b08-93de-8c3bfdd44959', '') }
+{ CustomGroupDefinition('1667d48f-4a1f-4111-ac29-ead55627c18c', 'VAR_INPUT') }
+{ CustomGroupDefinition('c3635e40-0d62-49c3-8f00-5307438ffef8', 'VAR') }
+
+VAR_INPUT
+    iFeed : DINT { CustomGroupReference('1667d48f-4a1f-4111-ac29-ead55627c18c') } {Id('3369576a-c49c-4642-a7e8-1b697def5740')}; (*Feed index 1..8*)
+    uiType : UINT { CustomGroupReference('1667d48f-4a1f-4111-ac29-ead55627c18c') } {Id('79124e81-1e66-48d6-8d90-2f4f671240fd')}; (*Product type id 1..32 (0 falls back to 1)*)
+END_VAR
+
+VAR
+    iFF : SINT { CustomGroupReference('c3635e40-0d62-49c3-8f00-5307438ffef8') } {Id('bf7df79e-88bc-4c2d-883b-876859ea1baa')}; (*Clamped feed index 1..8*)
+    iT : SINT { CustomGroupReference('c3635e40-0d62-49c3-8f00-5307438ffef8') } {Id('290037c4-364f-4dcd-9a66-9995c22e2c1b')}; (*Clamped type index 1..32*)
+    stCand : ST_SP_PathOff { CustomGroupReference('c3635e40-0d62-49c3-8f00-5307438ffef8') } {Id('373cd8ea-37de-5c50-9e37-837dea07d977')}; (*Candidate type-specific offset entry*)
+    bHasOff : BOOL { CustomGroupReference('c3635e40-0d62-49c3-8f00-5307438ffef8') } {Id('1167ae11-e52f-5c1f-8498-f20a164e16da')}; (*TRUE if type-specific entry has non-zero offsets*)
+END_VAR

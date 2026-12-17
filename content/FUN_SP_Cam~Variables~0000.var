@@ -1,0 +1,17 @@
+{ CustomGroupDefinition('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24', '') }
+{ CustomGroupDefinition('151c8f54-93c9-4164-88da-9c6b7ab43e25', 'VAR_INPUT') }
+{ CustomGroupDefinition('af31faf7-7451-41e4-843d-1892f7e1c50e', 'VAR') }
+
+VAR_INPUT
+    stIn : ST_SP_VisionCfg { CustomGroupReference('151c8f54-93c9-4164-88da-9c6b7ab43e25') } {Id('7d6ca29e-054d-409c-94f9-7a334d3fc163')}; (*Base camera configuration (fill-if-empty)*)
+    iModel : SINT { CustomGroupReference('151c8f54-93c9-4164-88da-9c6b7ab43e25') } {Id('c86b5376-66ab-447b-8e07-0983ea59ae90')}; (*Preset selector: -1=Cognex, 0=keep, 1=Keyence, 2=GenericTCP, 3=Simulated*)
+END_VAR
+
+VAR
+    stOut : ST_SP_VisionCfg { CustomGroupReference('af31faf7-7451-41e4-843d-1892f7e1c50e') } {Id('bf9c08a0-a759-4af5-8f61-b0a5afccf4f7')}; (*Resulting camera configuration*)
+    udiCv : UDINT { CustomGroupReference('af31faf7-7451-41e4-843d-1892f7e1c50e') } {Id('f2dc8c69-35b6-4cb0-a348-99bb05edd252')}; (*Delay value in ms used to check if unset*)
+END_VAR
+
+VAR CONSTANT
+    c_uiVisMax : UINT := UINT#16 { CustomGroupReference('af31faf7-7451-41e4-843d-1892f7e1c50e') } {Id('edad0a1f-b5b4-5099-af54-a130a9ac1b9e')}; (*Default max items parsed per frame*)
+END_VAR

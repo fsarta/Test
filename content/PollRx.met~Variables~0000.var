@@ -1,0 +1,9 @@
+{ CustomGroupDefinition('e8933f61-fd13-46dd-9776-68f1687dc5de', '') }
+{ CustomGroupDefinition('d0a7664f-9cf4-4e88-9443-540250393898', 'VAR') }
+
+VAR
+    sChar : STRING[1] { CustomGroupReference('e8933f61-fd13-46dd-9776-68f1687dc5de') } {Id('2d198814-1664-4bf0-bfcf-39e4c1c6bddc')};
+    iGot : DINT { CustomGroupReference('d0a7664f-9cf4-4e88-9443-540250393898') } {Id('f0d0a08f-c42c-4a9e-9d24-4a1667a8267b')}; (*Total bytes delivered by TLS_RECEIVE_2 on NDR*)
+    iChunk : DINT { CustomGroupReference('d0a7664f-9cf4-4e88-9443-540250393898') } {Id('b54b05f8-07bd-5424-8b08-badba3221555')}; (*Slice size emitted in this scan (<= 240)*)
+    iCpy : DINT { CustomGroupReference('d0a7664f-9cf4-4e88-9443-540250393898') } {Id('4d1ab3fe-6a02-417b-b673-54b8cd3cc861')}; (*Byte index inside m_abTmp*)
+END_VAR

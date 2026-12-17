@@ -1,0 +1,12 @@
+{ CustomGroupDefinition('c228330d-4e63-4e71-9374-2e930e64848a', '') }
+{ CustomGroupDefinition('a0c3c302-21f3-4421-83a9-3e9066232af2', 'VAR_INPUT') }
+{ CustomGroupDefinition('da118912-7117-4749-a9a0-3fb70e90e1fa', 'VAR') }
+
+VAR_INPUT
+    stIn : ST_SP_VisionCfg { CustomGroupReference('a0c3c302-21f3-4421-83a9-3e9066232af2') } {Id('e3b20162-df2a-45be-8326-167285580b40')}; (*User camera configuration*)
+END_VAR
+
+VAR
+    stPres : ST_SP_VisionCfg { CustomGroupReference('da118912-7117-4749-a9a0-3fb70e90e1fa') } {Id('fa17ab50-f1bf-4fac-aea0-4d7177b8dd3d')}; (*Configuration with brand defaults applied*)
+    eRc : ET_SP_RetCode { CustomGroupReference('da118912-7117-4749-a9a0-3fb70e90e1fa') } {Id('b2465131-50b6-4251-9683-74a2dd5a759c')}; (*Engine configuration result*)
+END_VAR

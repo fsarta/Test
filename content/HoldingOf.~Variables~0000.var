@@ -1,0 +1,6 @@
+{ CustomGroupDefinition('ed1601df-6f8f-42a2-b38c-fcb3425acad8', '') }
+{ CustomGroupDefinition('00dc107b-4db1-4ee7-a227-255e05162baf', 'VAR_INPUT') }
+
+VAR_INPUT
+    iTool : SINT { CustomGroupReference('00dc107b-4db1-4ee7-a227-255e05162baf') } {Id('3597fc2b-6838-4504-8caf-2314e3833bc8')}; (*Tool selector 1..4*)
+END_VAR

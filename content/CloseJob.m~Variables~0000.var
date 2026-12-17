@@ -1,0 +1,6 @@
+{ CustomGroupDefinition('1deef3be-755e-403f-8018-dc64018ecee9', '') }
+
+VAR
+    i : SINT { CustomGroupReference('1deef3be-755e-403f-8018-dc64018ecee9') } {Id('d3cc178d-c9ad-4268-9f4a-69df5b67ad22')}; (*Cup state reset index 1..4*)
+    stHold : VECTOR { CustomGroupReference('1deef3be-755e-403f-8018-dc64018ecee9') } {Id('76609605-f2dc-5d23-8406-b2aac3395ca6')}; (*Safe MCS hold pose used only when entering idle WaitJob with open PCS tracking*)
+END_VAR

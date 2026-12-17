@@ -1,0 +1,12 @@
+{ CustomGroupDefinition('ecb0e056-72c4-40d7-8a32-54f4891d6134', '') }
+{ CustomGroupDefinition('78cfa52a-3745-442d-9421-ceccb0a79b17', 'VAR') }
+
+VAR
+    stJI : ST_SP_JobItem { CustomGroupReference('78cfa52a-3745-442d-9421-ceccb0a79b17') } {Id('d9b08961-f0d8-488d-a627-c56a68e8e623')}; (*Active job item snapshot*)
+    bOk : BOOL { CustomGroupReference('78cfa52a-3745-442d-9421-ceccb0a79b17') } {Id('81d5cc5c-27af-4232-af74-195221e08f95')}; (*Subordinate call status / loop flag*)
+    i : SINT { CustomGroupReference('78cfa52a-3745-442d-9421-ceccb0a79b17') } {Id('c7a4b4fb-d79b-4c1a-83c6-c38c550015e8')}; (*Job item scan index 1..4*)
+    iMax : SINT { CustomGroupReference('78cfa52a-3745-442d-9421-ceccb0a79b17') } {Id('283af5ca-9123-5f32-8228-87c602117aec')}; (*Clamped job item count 1..4*)
+    iCupS : SINT { CustomGroupReference('78cfa52a-3745-442d-9421-ceccb0a79b17') } {Id('ac0d759b-804a-50a1-b72b-e77c8dbf46c0')}; (*Clamped cup index 1..4*)
+    diHomeLim : DINT { CustomGroupReference('78cfa52a-3745-442d-9421-ceccb0a79b17') } {Id('db39c52a-7904-5d14-8575-7b185ad9bc1f')}; (*Homing timeout limit [ms]*)
+    diToolLim : DINT { CustomGroupReference('78cfa52a-3745-442d-9421-ceccb0a79b17') } {Id('3e22d7ac-e846-5894-9feb-d42ac21180f6')}; (*Tool sequence timeout limit [ms]*)
+END_VAR

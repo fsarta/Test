@@ -1,0 +1,53 @@
+{ CustomGroupDefinition('a04e0da4-75a3-431c-a769-2ffcda83b779', '') }
+{ CustomGroupDefinition('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0', 'VAR') }
+{ CustomGroupDefinition('befc0d4f-50ec-584b-9b5a-7082314e18a5', 'VAR_EXTERNAL CONSTANT') }
+{ CustomGroupDefinition('99c1f74c-47f3-5845-be0c-2f89ca34a73e', 'VAR_EXTERNAL') }
+
+VAR
+    m_bInit : BOOL := TRUE { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('9e93d1a2-41b9-4be7-929d-836ac954fa48')}; (*First-scan boot initialization latch*)
+    uiMainDt : UDINT { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('d87abe0d-fd89-5d7d-a17b-909f0f186bd0')}; (*Guarded application task period [ms] (default 10)*)
+    abiFeedOn : ARR_SP_Bool8 { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('e1f11a17-ba44-5a99-a9cc-9ab5bb0ef48b')}; (*Infeed pick eligibility mask 1..8*)
+    m_abSyncGrip : ARR_SP_Bool4 { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('4763355a-42dc-5bdd-b919-af7821ad221c')}; (*Per-robot synchronized cluster grip enable 1..4*)
+    m_audiPattStartCons : ARR_SP_Udint8 { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('9f1b5813-20d0-5f1c-bb5a-125c1201ca1e')}; (*Consumed batch-start sequence per outfeed 1..8*)
+    m_audiPattAbortCons : ARR_SP_Udint8 { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('13a094dd-0ed2-5250-a64c-d8a902600dff')}; (*Consumed batch-abort sequence per outfeed 1..8*)
+    m_aiPattFeedMain : ARR_SP_Sint2 { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('3e17acec-891c-4566-9acb-9326e1927118')}; (*Active feed index mapped to pattern mailbox slots 1..2*)
+    stSysCmd : ST_SP_SysCmd { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('0eec5d82-76c2-5ad9-96b8-fc60bc0e29ac')}; (*Command snapshot passed to g_Sys*)
+    iBatch : SINT { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('4d036dd3-8214-4dda-a985-6f052d07ade6')}; (*Batch slot index scratch*)
+    iFeedScan : SINT { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('de1751a0-535a-44fc-92f7-2fb3850719b2')}; (*Feed scan index 1..8*)
+    iSlotP : SINT { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('3c24f3a8-3dfe-4634-ad3b-17b3b3d3320a')}; (*Resolved pattern mailbox slot 1..2*)
+    kD : DINT { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('ba2fb255-21e1-4e6a-8695-ae85c81bebd4')}; (*Tool configuration scan index 1..4*)
+    iD : DINT { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('f3008c4e-2f42-4ed4-a22b-47c0fa6d009f')}; (*General loop / pattern index*)
+    iDrain : INT { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('809a669a-932d-5db5-91f8-8846099ac939')}; (*Bounded statistics-ring drain index (1..64)*)
+    eStEv : ST_SP_StatEv { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('78a5d624-299e-499d-a84d-9210f08ba682')}; (*Drained statistics event*)
+    udiIdx : UDINT { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('f2553761-e6ac-4979-9d8a-b3c7e3a4a93c')}; (*Ring slot index (1..64)*)
+    bRc : BOOL { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('cc3e1194-ed2f-48e5-9730-4e0b326caa41')}; (*Boolean call result scratch*)
+    eRc : ET_SP_RetCode { CustomGroupReference('f80f7fd5-3a59-49b8-8c96-c1b812d1dac0') } {Id('0dca0cb8-ed0d-4502-9149-105ccb27f826')}; (*Enumerated call result scratch*)
+END_VAR
+
+VAR_EXTERNAL CONSTANT
+    GC_BATCHES : SINT { CustomGroupReference('befc0d4f-50ec-584b-9b5a-7082314e18a5') } {Id('112db8bb-3ff1-4c32-b46c-c9e2d9a23960')}; (*Max batch definitions*)
+    GC_ROBOTS : SINT { CustomGroupReference('befc0d4f-50ec-584b-9b5a-7082314e18a5') } {Id('4c3fb936-0633-4f34-bd0a-38ed80da9e1a')}; (*Max robots / kinematic groups*)
+    GC_PATT : SINT { CustomGroupReference('befc0d4f-50ec-584b-9b5a-7082314e18a5') } {Id('c03abd68-464c-5e3e-abb3-40a389ad2aef')}; (*Max place patterns*)
+    GC_FEEDS : SINT { CustomGroupReference('befc0d4f-50ec-584b-9b5a-7082314e18a5') } {Id('54a13e1b-2747-4a2f-9d45-fbcb178026f9')}; (*Max conveyor feeds*)
+    GC_TOOLS : SINT { CustomGroupReference('befc0d4f-50ec-584b-9b5a-7082314e18a5') } {Id('46077c7e-bfd4-430c-9057-6dfeb9c7f000')}; (*Max tools per robot*)
+    GC_STAT_RING : UDINT { CustomGroupReference('befc0d4f-50ec-584b-9b5a-7082314e18a5') } {Id('4419b9c4-e867-405a-9dac-ec5e8d47ca3a')}; (*Capacity of inter-task statistics event ring buffer*)
+END_VAR
+
+VAR_EXTERNAL
+    GVL_SP_Hmi : DUT_SP_Hmi { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('255b1b13-adb5-4347-b947-c77b669d101c')}; (*HMI command and mirror hub*)
+    GVL_SP_Sync : DUT_SP_Sync { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('e5e24915-121a-41b3-9f0e-bf527634219a')}; (*Inter-task synchronization mailboxes*)
+    g_Disp : FB_SP_Dispatch { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('d2a089d9-658a-4bc5-8b8b-f77a38c38e01')}; (*Dispatcher instance owned by TaskMain*)
+    g_stDispMbxIn : ST_SP_DispMbxIn { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('9f9a11c7-9b84-5480-b472-30e3879a9d82')}; (*Dispatcher response mailbox from TaskFast*)
+    g_Sys : FB_SP_System { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('0237214d-bf04-4a6b-8ac2-abe3cfa49cd1')}; (*System orchestrator instance owned by TaskMain*)
+    GVL_SP_Io : DUT_SP_Io { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('64e20bf1-a72d-437b-97d1-2e9c96601095')}; (*Physical I/O process-image mirror*)
+    g_astPatt : DUT_g_astPatt { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('83670128-aa45-447a-912b-388b907cc4e2')}; (*Place pattern definitions 1..8*)
+    g_abCamOwnerCfg : DUT_g_abCamOwnerCfg { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('f9245156-4e01-43bb-b5cf-2afcbe02d9d2')}; (*Camera ownership candidate matrix 2 x 4*)
+    g_aiCamOwner : ARR_SP_Sint2 { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('fecc1cd7-59ac-5c00-bcdd-73b59331f6f7')}; (*Active camera owner IDs 1..2*)
+    g_astRobCfg : DUT_g_astRobCfg { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('f06875b8-bde5-4cc5-9ba6-352ea45a44fc')}; (*Robot configuration table 1..4*)
+    g_astFeedCfg : DUT_g_astFeedCfg { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('797493fa-27e7-513d-a412-ee1d5b2dac5c')}; (*Tracking feed configuration table 1..8*)
+    g_astFeedIo : DUT_g_astFeedIo { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('afc0d636-973e-5768-8608-cf0f7f75bd01')}; (*Live tracking feed status mirrors 1..8*)
+    g_astRobStat : DUT_g_astRobStat { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('24e3d321-b1e9-5894-83e1-39fd343b1042')}; (*Live robot status mirrors 1..4*)
+    g_astBatchDef : DUT_g_astBatchDef { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('963644bf-ab07-498c-bedc-e3bd278ed9c6')}; (*Batch definitions 1..8*)
+    g_stShareCfg : ST_SP_ShareCfg { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('0004fabd-f7bf-4ce0-b263-28716cd2dbca')}; (*Load sharing configuration*)
+    g_stSysCfg : ST_SP_SysCfg { CustomGroupReference('99c1f74c-47f3-5845-be0c-2f89ca34a73e') } {Id('8ed69c1b-e0b0-413f-b7e9-ce703dce5ca6')}; (*System supervisor policy*)
+END_VAR

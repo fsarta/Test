@@ -1,0 +1,30 @@
+{ CustomGroupDefinition('a8b36a56-dfc9-4bb2-bf59-6cd7094139b6', '') }
+{ CustomGroupDefinition('e4bd3f79-6c6c-4701-a546-a4c9c28dbc44', 'VAR_INPUT') }
+{ CustomGroupDefinition('8f6f4104-8538-4d61-8260-686dd577dc8e', 'VAR_OUTPUT') }
+{ CustomGroupDefinition('20a9899e-7d64-4b87-8923-2446c84c65e6', 'VAR') }
+
+VAR_INPUT
+    bEnable : BOOL { CustomGroupReference('e4bd3f79-6c6c-4701-a546-a4c9c28dbc44') } {Id('439845e9-c56f-4c22-b9bd-5f27ee051db5')}; (*TRUE = driver operational*)
+    bTrig : BOOL { CustomGroupReference('e4bd3f79-6c6c-4701-a546-a4c9c28dbc44') } {Id('26240af1-163d-481f-9bdc-b8e3f3dbc336')}; (*Rising edge triggers acquisition*)
+    udiTickMs : UDINT { CustomGroupReference('e4bd3f79-6c6c-4701-a546-a4c9c28dbc44') } {Id('a4333e47-b723-4bf4-b8a9-946c74a5f924')}; (*Monotonic millisecond tick*)
+    rBeltPos : LREAL { CustomGroupReference('e4bd3f79-6c6c-4701-a546-a4c9c28dbc44') } {Id('e2c3c478-4dc1-46ef-8eba-761f3f3cb603')}; (*Belt encoder position at trigger [mm]*)
+END_VAR
+
+VAR_OUTPUT
+    eState : ET_SP_VisionState { CustomGroupReference('8f6f4104-8538-4d61-8260-686dd577dc8e') } {Id('93f30555-cf57-4805-87bc-176330c69b61')}; (*Driver lifecycle state*)
+    bDone : BOOL { CustomGroupReference('8f6f4104-8538-4d61-8260-686dd577dc8e') } {Id('83eaf420-ea13-4aa0-84f5-236db0598b9d')}; (*Image processed pulse*)
+    bErr : BOOL { CustomGroupReference('8f6f4104-8538-4d61-8260-686dd577dc8e') } {Id('d8dc9ca7-5fc2-4ff7-8732-de540207a7a7')}; (*Protocol/socket error pulse*)
+    uiErr : UINT { CustomGroupReference('8f6f4104-8538-4d61-8260-686dd577dc8e') } {Id('ccacf986-cdf9-4e82-9e55-ba886c62520a')}; (*Error code (1=link, 2=timeout, 3=send, 4=parse)*)
+    bItemsAvail : BOOL { CustomGroupReference('8f6f4104-8538-4d61-8260-686dd577dc8e') } {Id('9b80f7a0-5208-4704-8803-2d498fc0dc3e')}; (*Parsed items ready for GetItem()*)
+    out_stItem : ST_SP_VisionItem { CustomGroupReference('8f6f4104-8538-4d61-8260-686dd577dc8e') } {Id('7d2b5428-479b-48be-87ef-021160cfe525')}; (*Current item fetched by GetItem()*)
+    stCfg : ST_SP_VisionCfg { CustomGroupReference('8f6f4104-8538-4d61-8260-686dd577dc8e') } {Id('6e9cf67b-bbe0-4740-a8c9-2dd3cebaa10d')}; (*Active configuration after brand presets*)
+    udiRspMs : UDINT { CustomGroupReference('8f6f4104-8538-4d61-8260-686dd577dc8e') } {Id('2ed8ef1a-47c8-578d-802f-3930fccdfddb')}; (*Last response round-trip latency [ms]*)
+END_VAR
+
+VAR
+    m_Eng : FB_SP_DrvAscii { CustomGroupReference('20a9899e-7d64-4b87-8923-2446c84c65e6') } {Id('cd0f5000-e5c9-4013-943a-3ff3f2669b8d')}; (*Underlying ASCII TCP protocol engine*)
+END_VAR
+
+VAR_EXTERNAL CONSTANT
+    c_uiVisMax : UINT { CustomGroupReference('20a9899e-7d64-4b87-8923-2446c84c65e6') } {Id('6fd1773f-600c-573b-a2c5-7f8fd54a2c7e')}; (*Default max parsed items per frame*)
+END_VAR

@@ -1,0 +1,8 @@
+{ CustomGroupDefinition('4bd27f43-86f8-42a3-915f-b78530c11dac', '') }
+{ CustomGroupDefinition('0c27d82d-5984-405f-ab0f-fb56efd4c43d', 'VAR') }
+
+VAR
+    i : SINT { CustomGroupReference('0c27d82d-5984-405f-ab0f-fb56efd4c43d') } {Id('5bf12de9-d32e-4cbd-85bd-24ef22b23876')}; (*Region index 1..8*)
+    iFeed : DINT { CustomGroupReference('0c27d82d-5984-405f-ab0f-fb56efd4c43d') } {Id('d9d8a631-6c2d-568e-a8ae-cdc0be2c98dc')}; (*Mapped feed index*)
+    rPosFeed : LREAL { CustomGroupReference('0c27d82d-5984-405f-ab0f-fb56efd4c43d') } {Id('2257c911-74c1-5565-8c6b-7019d3eff967')}; (*Encoder position of mapped feed [mm]*)
+END_VAR

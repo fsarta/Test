@@ -1,0 +1,13 @@
+{ CustomGroupDefinition('c6e3aec0-612e-4a63-89cb-6284a73afbcf', '') }
+{ CustomGroupDefinition('459f7dee-4d6d-43de-9e31-c92c590f86f5', 'VAR_INPUT') }
+{ CustomGroupDefinition('30addd6e-b14c-45b6-a211-5a2e6be37d64', 'VAR') }
+
+VAR_INPUT
+    astTrk : DUT_g_astFeedCfg { CustomGroupReference('459f7dee-4d6d-43de-9e31-c92c590f86f5') } {Id('39e14447-cdd1-40ae-92f7-62996ab29575')}; (*Feed tracking configurations 1..8*)
+END_VAR
+
+VAR
+    i : SINT { CustomGroupReference('30addd6e-b14c-45b6-a211-5a2e6be37d64') } {Id('07714e40-0f82-4e6b-85f9-1d492e2582d7')}; (*Feed scan index 1..8*)
+    stFr : ST_SP_BeltFrame { CustomGroupReference('30addd6e-b14c-45b6-a211-5a2e6be37d64') } {Id('ab38d758-a5cd-4a46-9a16-aaf7d1988e6f')}; (*Constructed belt coordinate frame*)
+    iSign : SINT { CustomGroupReference('30addd6e-b14c-45b6-a211-5a2e6be37d64') } {Id('fb12cd5d-a2c2-5ea0-bde7-ec4813b86f35')}; (*Sanitized belt direction (+1 / -1)*)
+END_VAR

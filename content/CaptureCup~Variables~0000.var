@@ -1,0 +1,7 @@
+{ CustomGroupDefinition('ecf7d731-dffc-4633-ba0f-f1fa83ec7036', '') }
+{ CustomGroupDefinition('e663db53-bfab-40fe-9028-024712bbd58d', 'VAR') }
+
+VAR
+    i : SINT { CustomGroupReference('e663db53-bfab-40fe-9028-024712bbd58d') } {Id('cdfdb271-37d6-488b-9418-52d7ecebe53e')}; (*Cup loop index 1..4*)
+    uiOk : UINT { CustomGroupReference('e663db53-bfab-40fe-9028-024712bbd58d') } {Id('e89b9bf2-3511-424e-a5bf-930ec344a4e2')}; (*Confirmed-cup counter*)
+END_VAR

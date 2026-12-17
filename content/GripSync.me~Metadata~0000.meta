@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Metadata>
+   <FolderType>MethodFolder</FolderType>
+   <Kind>Method</Kind>
+   <ContentType>Method</ContentType>
+   <ReturnType>ET_SP_RetCode</ReturnType>
+   <AccessSpecifier>PUBLIC</AccessSpecifier>
+   <Id>caa0c601-c93c-4d34-8902-a8c23e7a60f1</Id>
+   <ItemGroup>
+      <VariableWorksheet>
+         <Id>73357862-bb02-48cc-9967-175b725a9c37</Id>
+      </VariableWorksheet>
+      <CodeWorksheet Include="Code.st">
+         <Id>154a33fc-f22f-4bc0-9f64-b08968138fc0</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>0</ParentIndex>
+      </CodeWorksheet>
+   </ItemGroup>
+</Metadata>

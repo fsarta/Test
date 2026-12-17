@@ -1,0 +1,3154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="2.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+   <Import Project="$(AdeProjectTargetsPath)" Condition="'$(AdeProjectTargetsPath)' != ''" />
+   <PropertyGroup>
+      <AdeProductVersion>1.4.37.1</AdeProductVersion>
+      <ProjectId>5370a173-31a3-4247-9887-8407f3470dce</ProjectId>
+   </PropertyGroup>
+   <ItemGroup>
+      <Area Name="Safety" />
+   </ItemGroup>
+   <ItemGroup />
+   <ItemGroup>
+      <Folder Include="Hardware">
+         <Id>b614ac7b-e691-415d-9ea0-2d9d7a7e1117</Id>
+         <FolderType>Root</FolderType>
+         <ParentIndex>-1</ParentIndex>
+      </Folder>
+      <Folder Include="References">
+         <Id>e1f1f17a-700b-4d82-b5af-66425b18451f</Id>
+         <FolderType>References</FolderType>
+         <ParentIndex>-1</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements">
+         <Id>d31eab2b-b1a0-4c93-bdaf-090bc38c49f4</Id>
+         <FolderType>Root</FolderType>
+         <ParentIndex>-1</ParentIndex>
+      </Folder>
+      <Folder Include="Watch Window">
+         <Id>7dce7bfb-b158-4136-bcb4-5f8bd6842158</Id>
+         <FolderType></FolderType>
+         <ParentIndex>3</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\Cyclic">
+         <Id>bd61538d-58d6-40a0-8f54-4ed43f384faf</Id>
+         <FolderType></FolderType>
+         <TypeCategories>Programs</TypeCategories>
+         <ParentIndex>0</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\Cyclic\Main.pou">
+         <Id>8e753bdc-4175-4ac9-b22d-416ae2066676</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>0</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\Initialize">
+         <Id>af118b2b-38ca-4dc0-8452-8a397428ab70</Id>
+         <FolderType></FolderType>
+         <TypeCategories>Programs</TypeCategories>
+         <ParentIndex>1</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\Cyclic\IO.pou">
+         <Id>c6f6fdf8-cf28-41cb-bfc9-c2bc825322cd</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>1</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\Cyclic\HMI.pou">
+         <Id>1bdfd13a-759d-43c1-b3f9-a0376751283b</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>2</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\Initialize\InitColdStart.pou">
+         <Id>b973e08c-c4a7-452f-ae3d-602af4c9f0cd</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>0</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\Initialize\InitWarmStart.pou">
+         <Id>1050346d-31e3-4bb0-aaf5-60c83986bfcb</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>1</ParentIndex>
+      </Folder>
+      <Folder Include="RecycleBin">
+         <Id>d2f1ac88-c201-44a5-86b5-51db3d8986ce</Id>
+         <FolderType>RecycleBin</FolderType>
+         <LastestItemNo>1</LastestItemNo>
+         <Visible>false</Visible>
+         <ParentIndex>0</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes">
+         <Id>8b288779-cb3f-44a7-8612-291ee360342d</Id>
+         <FolderType>ComponentTypesFolder</FolderType>
+         <ParentIndex>6</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\PLCnext">
+         <Id>91f5c317-5a83-4118-aa30-77c48d9abdac</Id>
+         <FolderType>CommunicationEntity</FolderType>
+         <IsFixed>true</IsFixed>
+         <InstanceId>eafc8c38-2832-478e-bf93-c23ca5310083.L7_1</InstanceId>
+         <TypeId>L7_1</TypeId>
+         <TypeName>PLCnext</TypeName>
+         <ParentIndex>10</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_F24BD8D50A414E6DAD59FF731CBFBD34">
+         <Id>f24bd8d5-0a41-4e6d-ad59-ff731cbfbd34</Id>
+         <FolderType>Resource</FolderType>
+         <Type>IC9226M-FSOE</Type>
+         <Version>2026.6.0</Version>
+         <UpdateType>Never</UpdateType>
+         <IsFixed>true</IsFixed>
+         <TypeId>L7_2</TypeId>
+         <TypeName>eCLR</TypeName>
+         <ParentIndex>11</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Plc.Eclr.EclrComponent">
+         <Id>a7d8c4fa-0b85-4e2f-acef-85fd6eb526ff</Id>
+         <FolderType>ComponentTypeFolder</FolderType>
+         <ParentIndex>0</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\EIP_Master">
+         <Id>1edd388b-42aa-4bde-b969-bfb8cb49cae7</Id>
+         <FolderType>CommunicationEntity</FolderType>
+         <IsFixed>true</IsFixed>
+         <InstanceId>eafc8c38-2832-478e-bf93-c23ca5310083.L7_7</InstanceId>
+         <TypeId>L7_7</TypeId>
+         <TypeName>EIP:Master</TypeName>
+         <ParentIndex>12</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Io.EthernetIP.ControllerComponent">
+         <Id>027c4d37-382a-4ce7-9654-359731a86dc1</Id>
+         <FolderType>ComponentTypeFolder</FolderType>
+         <ParentIndex>1</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\PN_Master">
+         <Id>0050eb19-66fe-4de0-8d2b-d299c5e5d128</Id>
+         <FolderType>CommunicationEntity</FolderType>
+         <IsFixed>true</IsFixed>
+         <InstanceId>eafc8c38-2832-478e-bf93-c23ca5310083.L7_4</InstanceId>
+         <TypeId>L7_4</TypeId>
+         <TypeName>PN:Master</TypeName>
+         <ParentIndex>13</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Io.Pn.ControllerComponent">
+         <Id>32d482c6-2228-4e78-ad1f-0223c3f33066</Id>
+         <FolderType>ComponentTypeFolder</FolderType>
+         <ParentIndex>2</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\OPCUA">
+         <Id>c810de4c-48b4-4f7f-bca2-101fd333471c</Id>
+         <FolderType>CommunicationEntity</FolderType>
+         <IsFixed>true</IsFixed>
+         <InstanceId>eafc8c38-2832-478e-bf93-c23ca5310083.L7_5</InstanceId>
+         <TypeId>L7_5</TypeId>
+         <TypeName>OPCUA</TypeName>
+         <ParentIndex>14</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\SpnsProxy.Arp.Services.SpnsProxy">
+         <Id>a881ccef-c89d-4668-af5e-66d68d70ded6</Id>
+         <FolderType>ComponentTypeFolder</FolderType>
+         <ParentIndex>3</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\SliceBus_Master">
+         <Id>f60251b7-1d31-4f52-b2be-cb3a191b3434</Id>
+         <FolderType>CommunicationEntity</FolderType>
+         <IsFixed>true</IsFixed>
+         <InstanceId>eafc8c38-2832-478e-bf93-c23ca5310083.L7_SliceBus</InstanceId>
+         <TypeId>L7_SliceBus</TypeId>
+         <TypeName>SliceBus:Master</TypeName>
+         <ParentIndex>16</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Io.SliceBus.Arp.Io.SliceBus.ControllerComponent">
+         <Id>9cb18624-e7ac-4083-97f8-df783c103c3f</Id>
+         <FolderType>ComponentTypeFolder</FolderType>
+         <ParentIndex>4</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ETHERCAT_Master">
+         <Id>59fcc8c8-a3fa-461f-a820-25bd6330ab46</Id>
+         <FolderType>CommunicationEntity</FolderType>
+         <IsFixed>true</IsFixed>
+         <InstanceId>eafc8c38-2832-478e-bf93-c23ca5310083.L7_ecat</InstanceId>
+         <TypeId>L7_ecat</TypeId>
+         <TypeName>ETHERCAT:Master</TypeName>
+         <ParentIndex>18</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\YasHmi_Master">
+         <Id>a6b2f380-4446-47e6-8533-cf7bf3cb9d1c</Id>
+         <FolderType>CommunicationEntity</FolderType>
+         <IsFixed>true</IsFixed>
+         <InstanceId>eafc8c38-2832-478e-bf93-c23ca5310083.L7_yashmi</InstanceId>
+         <TypeId>L7_yashmi</TypeId>
+         <TypeName>YasHmi:Master</TypeName>
+         <ParentIndex>19</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Plc.Ehmi.EhmiComponent">
+         <Id>2ed89959-6c89-404d-a71d-2dc52730d3c2</Id>
+         <FolderType>ComponentTypeFolder</FolderType>
+         <ParentIndex>5</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\FMK_Master">
+         <Id>b010075c-74c6-446c-ad21-2a6e8437840f</Id>
+         <FolderType>CommunicationEntity</FolderType>
+         <IsFixed>true</IsFixed>
+         <Visible>False</Visible>
+         <InstanceId>eafc8c38-2832-478e-bf93-c23ca5310083.L7_FMK</InstanceId>
+         <TypeId>L7_FMK</TypeId>
+         <TypeName>FMK:Master</TypeName>
+         <ParentIndex>20</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Services.FMK.ControllerComponent">
+         <Id>a557241e-ba16-41a2-a10d-2f44f0030fb2</Id>
+         <FolderType>ComponentTypeFolder</FolderType>
+         <ParentIndex>6</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\MotionAxes_Master">
+         <Id>b5679128-0cc4-49d1-98f5-d493e3e0b76a</Id>
+         <FolderType>CommunicationEntity</FolderType>
+         <IsFixed>true</IsFixed>
+         <InstanceId>eafc8c38-2832-478e-bf93-c23ca5310083.L7_mca</InstanceId>
+         <TypeId>L7_mca</TypeId>
+         <TypeName>MotionAxes:Master</TypeName>
+         <ParentIndex>21</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\MotionGroups_Master">
+         <Id>64d12824-c494-4792-a1f5-9019bcd4a749</Id>
+         <FolderType>CommunicationEntity</FolderType>
+         <IsFixed>true</IsFixed>
+         <InstanceId>eafc8c38-2832-478e-bf93-c23ca5310083.L7_mcg</InstanceId>
+         <TypeId>L7_mcg</TypeId>
+         <TypeName>MotionGroups:Master</TypeName>
+         <ParentIndex>22</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\HelpTemplate">
+         <Id>f17ce955-c18a-470c-a2cd-dad37976143a</Id>
+         <FolderType>HelpTemplate</FolderType>
+         <Visible>false</Visible>
+         <ParentIndex>5</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision">
+         <Id>cbfcd0d5-1a81-40e6-9887-e5ead0b9d219</Id>
+         <FolderType></FolderType>
+         <TypeCategories>FunctionsAndFunctionBlocks</TypeCategories>
+         <ParentIndex>6</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_Socket.pou">
+         <Id>73a57630-9e37-4f77-839b-77edac76c565</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>0</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_Socket.pou\PollRx.method">
+         <Id>32a5ac06-e7a9-4108-be96-f997226322fd</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>5</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_Socket.pou\RxCount.method">
+         <Id>e666fbff-11d3-43cd-99f8-32661ee3caa5</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>6</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_Socket.pou\RxOverflow.method">
+         <Id>d8f80b54-81a9-42b4-afe7-e290bb4f9301</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>7</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_Socket.pou\TakeRx.method">
+         <Id>1b65e83a-16d7-44d5-9a24-f4cde92bb8fc</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>8</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou">
+         <Id>80703e8c-340c-481c-a24f-9505446c2580</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>1</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\Configure.method">
+         <Id>fd1cdee1-f47e-4b7f-aacb-8df0d4d2667a</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>8</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\ClearItems.method">
+         <Id>0017bf09-6285-469c-9e09-a78b54ecc690</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>9</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\GetItem.method">
+         <Id>8dfcb414-100a-4a45-96e2-998ab7fff768</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>10</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\m_ParseFields.method">
+         <Id>1d79e54d-0206-443a-a208-0365bc402145</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>11</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\m_ParseLine.method">
+         <Id>ee02c60a-4311-45fc-b3dc-4e25c059f33c</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>12</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\RespComplete.method">
+         <Id>7aac117b-f59e-45c7-a164-1127ac2801e0</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>13</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\BuildTrig.method">
+         <Id>e478898b-8827-4ef8-bf46-afa6916b2015</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>14</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou">
+         <Id>5bdfbcda-89a0-4201-98e6-9072d10223f7</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>2</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Configure.method">
+         <Id>e1996cb7-c6f4-4096-b336-5448d553f73c</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>8</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\TriggerNow.method">
+         <Id>a526f215-afe2-4da8-8848-3ed0ec6395fc</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>9</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\InjectItem.method">
+         <Id>e13240cc-38ed-4f93-a1c2-66b583a579b9</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>10</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\GetNextItem.method">
+         <Id>d089fd72-88af-4ec9-8f2e-bd56aa6511aa</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>11</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\HarvestFromDrv.method">
+         <Id>260e4ffd-df0c-4b9c-afd7-15cd6c3c0b44</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>12</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Fire.method">
+         <Id>8d586c3a-b6b3-49f8-b4b2-793b8335da41</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>13</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\PolicyEngine.method">
+         <Id>8de309f2-b47c-4169-b18c-25c7ae70a830</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>14</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\ResetPolicy.method">
+         <Id>d51a36cb-1e19-4422-8a55-ca08fa8384b7</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>15</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FUN_SP_CamPreset.pou">
+         <Id>7815bd57-6847-4441-8d91-5027b2a52f28</Id>
+         <FolderType>PouFolder</FolderType>
+         <ReturnType>ST_SP_VisionCfg</ReturnType>
+         <ParentIndex>3</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou">
+         <Id>45d1c3f4-1c1c-4a51-8bb9-60be672ca26c</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>4</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\ClearItems.method">
+         <Id>6babafbb-3924-448f-b69d-af979fdf9e7d</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>8</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\GetItem.method">
+         <Id>8270bcf4-7309-440d-8ae0-2dd14b382dd8</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>9</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\Configure.method">
+         <Id>bc81b6fc-7357-4d17-adf7-25e6ac427399</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>10</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou">
+         <Id>cbe0a626-f754-4f5a-b0e5-5f15dc844ce6</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>5</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\ClearItems.method">
+         <Id>654b169b-dea9-47fa-b7a8-ced68cee2170</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>8</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\GetItem.method">
+         <Id>4a7dc372-6e40-4d56-8ffa-30d8662fca5d</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>9</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\Configure.method">
+         <Id>c88c6d93-2d4f-45c6-bc50-9c4db6b64cdd</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>10</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou">
+         <Id>627c6144-d36e-4b6b-b199-29bea83dc1bf</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>6</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\ClearItems.method">
+         <Id>31361664-28b8-47d5-8726-05011305630d</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>8</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\GetItem.method">
+         <Id>01d664d6-b6b3-43a2-914e-067102c22649</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>9</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\Configure.method">
+         <Id>461b9a43-237e-4534-aae4-1be87d1c6696</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>10</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot">
+         <Id>80af37f4-168b-45d5-8568-26cf5bf2ff2a</Id>
+         <FolderType></FolderType>
+         <TypeCategories>FunctionsAndFunctionBlocks</TypeCategories>
+         <ParentIndex>7</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_RobMotion.pou">
+         <Id>0cefa83b-0c9b-4be3-9002-3bd6fbdb521d</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>0</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_RobMotion.pou\SimBody.method">
+         <Id>bb2c7144-5480-4ca3-81b1-25d8a77144d7</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>8</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou">
+         <Id>25f9af6c-a1e1-447f-8b21-f85deea343a6</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>1</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Publish.method">
+         <Id>8258cdae-beaa-45ea-9a41-0c864cd04841</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>8</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\FirstFailedPlace.method">
+         <Id>e580833a-13ee-4f49-ade8-c5c699ea91fc</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>9</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Fsm.method">
+         <Id>788a0161-fdd7-4d6f-8bc2-cd7d69418801</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>10</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CupHolding.method">
+         <Id>41b37ce2-c696-411d-aca4-dd2645a06711</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>11</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\SyncPlaceTry.method">
+         <Id>37260e27-74d5-424e-812e-acc3b69cc436</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>12</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\SyncPickPending.method">
+         <Id>6c2af7bd-e06f-4734-b5a8-09310c5068d1</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>13</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompSyncPlaceTargets.method">
+         <Id>797b3612-06b7-4128-979c-184c71a2cf6b</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>14</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompSyncPickTargets.method">
+         <Id>5ad1b196-8b94-418c-bc90-c4a46ca00673</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>15</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CloseJob.method">
+         <Id>0bee4ce3-e398-4941-9044-eea28c1c6c31</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>16</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\AdvancePlaceItem.method">
+         <Id>3e9ef676-20f9-45a2-9b8d-d4bc0f067f76</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>17</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\AdvancePickItem.method">
+         <Id>da58234f-d29f-400c-a942-b1c3dbab4dd4</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>18</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompPlaceTargets.method">
+         <Id>a41c5956-8ce3-444b-8766-a2168ce55f0f</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>19</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompPickTargets.method">
+         <Id>862211b6-4310-4ce3-9f1f-53968d9fb9ad</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>20</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\LoadOff.method">
+         <Id>6902af85-b64d-41b7-becd-396bb348fe6e</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>21</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CupPose.method">
+         <Id>716be48b-21b1-4813-8ece-9b9bc1998068</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>22</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\MvTo.method">
+         <Id>68098262-1034-4222-ad58-c732681a075b</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>23</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\LatchCmds.method">
+         <Id>ced81f53-cf8c-4d60-8728-162709fe567e</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>24</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\MvToBelt.method">
+         <Id>9d3aa350-11c3-4bb0-93fc-816a52b4c431</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>25</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompBeltTargets.method">
+         <Id>af20a1c3-081a-43c0-81d6-777c6b3fa49f</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>26</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\SetBeltFrames.method">
+         <Id>033d100b-8658-416a-be63-513387f28b8c</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>27</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\EnterFault.method">
+         <Id>5b780b7a-3d28-4a9c-9c18-12f27c6eaa44</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>28</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\ClearFault.method">
+         <Id>564581c2-3574-410f-80c6-7f5fa5485c02</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>29</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\MarkFault.method">
+         <Id>cc2dc9b8-2937-48c4-a974-369ffd70fac0</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>30</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CancelJob.method">
+         <Id>cee94f8a-9a5f-459e-9327-e3dad4d971af</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>31</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\OfferJob.method">
+         <Id>852a3e66-441f-4373-a78c-d4e4e50fce3c</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>32</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Configure.method">
+         <Id>202b6216-e6f8-47c1-8374-9f313b0d3adb</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>33</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou">
+         <Id>3dfebc21-0277-40bb-820a-a09314e7bacf</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>2</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ResetCounters.method">
+         <Id>f4b5d396-f3ce-4a37-85d3-fef3bad1b7bd</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>8</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\HoldingOf.method">
+         <Id>f310d332-b6f6-42c4-9eb1-f9e1a96c21ec</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>9</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\CaptureCups.method">
+         <Id>f9d72c9f-17a9-4e42-a1db-24e363f0d4e7</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>10</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\FbkCup.method">
+         <Id>e52ec444-a4d4-4914-a816-cd1e8839bb70</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>11</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\RefreshFbk.method">
+         <Id>4dd4a889-1a02-4e99-a364-fef7659b5046</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>12</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\AbortAll.method">
+         <Id>e6c0cf39-bba4-4b35-b5fc-c9fc1e99d376</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>13</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\PlaceStart.method">
+         <Id>04eeb241-dedd-4c94-996f-d53cd3b25597</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>14</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\GripSync.method">
+         <Id>caa0c601-c93c-4d34-8902-a8c23e7a60f1</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>15</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\GripStart.method">
+         <Id>f9cf9509-679e-4774-9f64-d66ecad04ccb</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>16</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\FbkOk.method">
+         <Id>62784444-9bd8-4b27-80d2-9073dd3888a0</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>17</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\WritePlace.method">
+         <Id>8c5c8d6c-f37e-4002-b0be-8c7c09fb2909</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>18</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\WritePick.method">
+         <Id>a9660bea-0f24-4ef1-8d48-95268122a908</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>19</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ChFbk.method">
+         <Id>bf66a8d7-f5d5-48af-a7c0-60e0b6ca12c7</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>20</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ChPlace.method">
+         <Id>2924c435-f99c-4f49-86e6-2830a1b3d1ed</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>21</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ChPick.method">
+         <Id>76dfdedb-f623-40c4-acd7-c091474f1c9f</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>22</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\AutoCh.method">
+         <Id>7d61d142-56f9-42ce-90d1-7ec1a7c179ae</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>23</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\Configure.method">
+         <Id>037bfb49-df1b-43aa-9bf0-e7ddba56cc45</Id>
+         <FolderType>MethodFolder</FolderType>
+         <ParentIndex>24</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\Cyclic\PRG_SP_TaskMain.pou">
+         <Id>cd411f81-b88d-4e04-878d-15a9f894215c</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>3</ParentIndex>
+      </Folder>
+   </ItemGroup>
+   <ItemGroup>
+      <CodeWorksheet Include="Watch Window\Document.ww">
+         <Id>4ea4d134-fa01-4809-814a-5ee7132c1178</Id>
+         <ParentIndex>0</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_Socket.pou\PollRx.method\Code.st">
+         <Id>33cac83a-fcf2-4699-993d-d22f9aa67a01</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_Socket.pou\RxCount.method\Code.st">
+         <Id>1e82c133-8407-418f-8a2e-34c050a539e1</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_Socket.pou\RxOverflow.method\Code.st">
+         <Id>3f3bc430-7378-485b-b6fb-e75b237e60e2</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_Socket.pou\TakeRx.method\Code.st">
+         <Id>1bef121a-2b40-4b0f-9841-da6ef254ddfb</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_Socket.pou\Code.st">
+         <Id>f2ee7cd5-77f7-420b-911b-8604d7face82</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>11</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\Code.st">
+         <Id>86e4877d-944d-435d-9a9d-f23ba05880f8</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>7</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\Configure.method\Code.st">
+         <Id>77ce32d1-9dbd-46e0-9e6e-a85216fe3ca1</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\ClearItems.method\Code.st">
+         <Id>e034ddcf-0de6-4244-8db0-c9fe483c9dc4</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\GetItem.method\Code.st">
+         <Id>d9a4189e-f982-4c74-a77a-91d159d88f34</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\m_ParseFields.method\Code.st">
+         <Id>f1671e20-219f-49db-b36e-109b282d2788</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\m_ParseLine.method\Code.st">
+         <Id>8cab4113-8a6b-4d21-9be4-610fe682b89c</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\RespComplete.method\Code.st">
+         <Id>1c73d2d5-f0ba-4887-a443-bdf38a83277f</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\BuildTrig.method\Code.st">
+         <Id>63b453f3-d6d0-44d5-929e-4c606d5c6097</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Code.st">
+         <Id>4689f460-e9dc-4d1d-a1e9-ec8362949f1d</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>7</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Configure.method\Code.st">
+         <Id>72dc7b61-444f-420f-a583-cdbe9a0b0e23</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>5</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\TriggerNow.method\Code.st">
+         <Id>c8d23b17-cc6a-44a8-b2bd-2350d583ace1</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\InjectItem.method\Code.st">
+         <Id>18265ea0-52c9-4c56-a5b0-8af1bd3303bc</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\GetNextItem.method\Code.st">
+         <Id>efdd3183-664b-4fae-a508-8e953ad161fd</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\HarvestFromDrv.method\Code.st">
+         <Id>04390291-d0cf-40fa-8fb8-2d5c775394f8</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Fire.method\Code.st">
+         <Id>8093af57-175a-43ef-a61d-a894b80f7e90</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\PolicyEngine.method\Code.st">
+         <Id>19b7499d-b555-4245-8aa4-9027a088c00a</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\ResetPolicy.method\Code.st">
+         <Id>43cde365-b5e9-4604-97d6-f571e84281f8</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FUN_SP_CamPreset.pou\Code.st">
+         <Id>0e5992b5-9764-477b-84be-96325177521a</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>5</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\Code.st">
+         <Id>d3117890-2408-4d19-92d8-34708f866c37</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>7</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\ClearItems.method\Code.st">
+         <Id>09eeab81-d77c-4ab3-8bf6-7ab29cee29f7</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>5</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\GetItem.method\Code.st">
+         <Id>8e9a1a71-1453-41df-bc28-bbe2fe514124</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>5</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\Configure.method\Code.st">
+         <Id>7b740e44-ac05-43ae-af4a-e861058dd596</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>8</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\Code.st">
+         <Id>36e34c58-47ad-41c0-9c5a-6eb9171e5721</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>7</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\ClearItems.method\Code.st">
+         <Id>ea6cd1ee-a8a3-4351-a580-616cf132a8f6</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>8</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\GetItem.method\Code.st">
+         <Id>2635f984-351c-4e7a-aaa1-b470c15f2bc2</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>8</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\Configure.method\Code.st">
+         <Id>a41817af-c8d2-4c4a-80a7-86a488ddd6f0</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>11</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\Code.st">
+         <Id>2338072b-cae0-49c6-adff-333fb1c9446c</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>7</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\ClearItems.method\Code.st">
+         <Id>0a87c1bb-2e1e-42d8-a8f5-8ff650bc9bac</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>11</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\GetItem.method\Code.st">
+         <Id>2a97738e-442e-4a5d-b1f5-331c8b5e1b57</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>11</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\Configure.method\Code.st">
+         <Id>3b0a711a-369f-4dec-9dc7-68f601a0890b</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>14</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_RobMotion.pou\Code.st">
+         <Id>f1eebbc8-0dec-4bd1-b564-d89ea13c51b2</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>7</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_RobMotion.pou\SimBody.method\Code.st">
+         <Id>3247c2eb-0433-4760-84ad-681d0341145f</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Code.st">
+         <Id>ed737a18-fca8-43e9-b86b-4534038b9b1a</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>7</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Publish.method\Code.st">
+         <Id>fd59a77d-f831-4467-b84d-0faf8eeb2d28</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\FirstFailedPlace.method\Code.st">
+         <Id>b068a13e-dbf9-4d53-ad93-46745cfc22cf</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Fsm.method\Code.st">
+         <Id>8ac215a1-bfa2-4b19-8654-84504197e590</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CupHolding.method\Code.st">
+         <Id>5332b79b-a5e3-4bab-afc7-d322585da096</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\SyncPlaceTry.method\Code.st">
+         <Id>d27f2234-ae63-40b7-ac48-b4455b91a8e9</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\SyncPickPending.method\Code.st">
+         <Id>a9ba84cb-899a-4ff6-8204-581bc978ba70</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompSyncPlaceTargets.method\Code.st">
+         <Id>d327d794-defa-4abe-b77b-0f1ba1a181fd</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompSyncPickTargets.method\Code.st">
+         <Id>b970fa2c-0788-4ac0-83f5-20251dc8ee62</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CloseJob.method\Code.st">
+         <Id>ed375eb3-df90-4b7d-bea2-9ab4cd9e6a1c</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\AdvancePlaceItem.method\Code.st">
+         <Id>be22c679-ece5-4a5e-8da7-6e4d905470ec</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\AdvancePickItem.method\Code.st">
+         <Id>2221e2bc-ee5a-4cf6-9093-050050b5d6bf</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompPlaceTargets.method\Code.st">
+         <Id>713ba489-3e5c-4b75-83db-84610dafab35</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompPickTargets.method\Code.st">
+         <Id>62e9c9cb-89d9-493d-a794-e40cca45e80b</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\LoadOff.method\Code.st">
+         <Id>bf07dab0-fe24-4739-be15-b97beec549fb</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CupPose.method\Code.st">
+         <Id>ff7bbea3-f83f-4fcd-9e14-2858a37ccddd</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\MvTo.method\Code.st">
+         <Id>d506f220-aa84-48e9-8214-b986d07762f5</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\LatchCmds.method\Code.st">
+         <Id>d910d1e9-ae98-412d-8d49-ed57444e6c07</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\MvToBelt.method\Code.st">
+         <Id>67037f7f-5396-4abc-8c82-eb7ffae564d3</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompBeltTargets.method\Code.st">
+         <Id>067d81aa-92fe-4648-bf43-5edf139de022</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\SetBeltFrames.method\Code.st">
+         <Id>2c0c8119-a12f-4edd-8c5e-3125692361bb</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\EnterFault.method\Code.st">
+         <Id>57fee2f1-b975-4520-841e-3cb033c760b9</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\ClearFault.method\Code.st">
+         <Id>8aa596d6-531c-4f19-bd64-3e9cfa1e1b00</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\MarkFault.method\Code.st">
+         <Id>5c054ece-440d-4ef3-95c2-bbd3dab93edf</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CancelJob.method\Code.st">
+         <Id>23faa62c-4408-4a80-a4ea-0447d1ee11ff</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\OfferJob.method\Code.st">
+         <Id>755e8e45-61b0-4376-b2f4-3d7d5dcdbdb6</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Configure.method\Code.st">
+         <Id>fc6a14fb-d4ff-4ec7-bb85-25457f9cca79</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>17</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\Code.st">
+         <Id>f48427c9-a04e-47ea-99ba-72d55ed540da</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>7</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ResetCounters.method\Code.st">
+         <Id>065a9314-b557-463f-92b9-267f5ce69016</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\HoldingOf.method\Code.st">
+         <Id>03cab677-a357-4ff5-8fad-110272d16ee9</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\CaptureCups.method\Code.st">
+         <Id>a9a4b731-84f9-46ef-84e3-118c9736fa65</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\FbkCup.method\Code.st">
+         <Id>b1ef532e-0569-4cf6-b106-06fc5bf09cc1</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\RefreshFbk.method\Code.st">
+         <Id>1fb89f2b-23ab-47b5-859b-9e2c298f55c9</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\AbortAll.method\Code.st">
+         <Id>84ed2166-0a6b-4e72-8fc1-40ce9686cf07</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\PlaceStart.method\Code.st">
+         <Id>f8ddeb08-f86b-4561-a88a-a16853a4b198</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\GripSync.method\Code.st">
+         <Id>154a33fc-f22f-4bc0-9f64-b08968138fc0</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\GripStart.method\Code.st">
+         <Id>6e64b45b-0646-4f21-81a2-a3f8eea079c3</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\FbkOk.method\Code.st">
+         <Id>0ab62af6-5196-4e2a-a98c-72649ffc32a5</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\WritePlace.method\Code.st">
+         <Id>82add9db-0e35-4d3a-bd57-7a8cb50c6dfc</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\WritePick.method\Code.st">
+         <Id>fec3154b-d3c5-4a06-a2eb-c0bc270e0132</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ChFbk.method\Code.st">
+         <Id>e96b50c8-6b9c-4455-92d9-9e204cde21e0</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ChPlace.method\Code.st">
+         <Id>021b0f4e-2b18-4bfb-a3a5-2334b242da55</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ChPick.method\Code.st">
+         <Id>20244545-6728-4527-8699-0cd1a57bd5b8</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\AutoCh.method\Code.st">
+         <Id>dba2fb09-2572-4a62-a090-85c9ad3298ac</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\Configure.method\Code.st">
+         <Id>04cf9f85-5661-4917-9b57-486ffbcffb53</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>20</ParentIndex>
+      </CodeWorksheet>
+      <CodeWorksheet Include="Logical Elements\Cyclic\PRG_SP_TaskMain.pou\Code.st">
+         <Id>35356dfd-331b-4a29-8317-e92ce83a7cd3</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>7</ParentIndex>
+      </CodeWorksheet>
+   </ItemGroup>
+   <ItemGroup>
+      <TopologyDocument Include="Hardware\4afbfc37-8e90-4b34-9969-42f4a2e1e21d.topology">
+         <Id>e03e0dd2-8802-4f1c-a24b-71b55ccf3087</Id>
+         <Visible>False</Visible>
+         <ParentIndex>10</ParentIndex>
+      </TopologyDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <OnlineRepositoryDocument Include="Hardware\4afbfc37-8e90-4b34-9969-42f4a2e1e21d.onlinerepo">
+         <Id>2857fce1-ae1c-4b7a-921d-a16cbbe48b49</Id>
+         <Visible>False</Visible>
+         <ParentIndex>9</ParentIndex>
+      </OnlineRepositoryDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <NetworkDocument Include="Hardware\4afbfc37-8e90-4b34-9969-42f4a2e1e21d.DataLink">
+         <Id>d825d371-e735-430b-9772-0017ef39ec69</Id>
+         <Visible>False</Visible>
+         <ParentIndex>8</ParentIndex>
+      </NetworkDocument>
+      <NetworkDocument Include="Hardware\4afbfc37-8e90-4b34-9969-42f4a2e1e21d.Transport">
+         <Id>3613e798-fb9c-4187-b2cb-2c51ff25935c</Id>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </NetworkDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <DiscoveryDocument Include="Hardware\4afbfc37-8e90-4b34-9969-42f4a2e1e21d.discovery">
+         <Id>2afbd765-1033-47ee-870b-b3a1cd1013f3</Id>
+         <Visible>False</Visible>
+         <ParentIndex>7</ParentIndex>
+      </DiscoveryDocument>
+      <DiscoveryDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\PN_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_4.discovery">
+         <Id>2d166bdc-a24a-4292-96ea-10bb0cbc56ae</Id>
+         <Visible>False</Visible>
+         <ParentIndex>4</ParentIndex>
+      </DiscoveryDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <VlanConfiguratorDocument Include="Hardware\4afbfc37-8e90-4b34-9969-42f4a2e1e21d.vlan">
+         <Id>52212e9a-9eb5-4fbc-adfe-9704d0787ef1</Id>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </VlanConfiguratorDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <VlanGeneratorDocument Include="Hardware\4afbfc37-8e90-4b34-9969-42f4a2e1e21d.vlangen">
+         <Id>7a274e10-c5e0-4ea1-b6e5-3d68b9a0a4a3</Id>
+         <Visible>False</Visible>
+         <ParentIndex>4</ParentIndex>
+      </VlanGeneratorDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <ParameterViewerDocument Include="Hardware\4afbfc37-8e90-4b34-9969-42f4a2e1e21d.vpar">
+         <Id>9e71b76c-5178-48aa-a87e-573b1a64e36f</Id>
+         <Visible>False</Visible>
+         <ParentIndex>3</ParentIndex>
+      </ParameterViewerDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <TransportDeviceListDocument Include="Hardware\4afbfc37-8e90-4b34-9969-42f4a2e1e21d.transportdevlst">
+         <Id>8456ad61-2e99-4620-9c09-0831414d552e</Id>
+         <Visible>False</Visible>
+         <ParentIndex>2</ParentIndex>
+      </TransportDeviceListDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <ProjectSettingsDocument Include="Hardware\4afbfc37-8e90-4b34-9969-42f4a2e1e21d.projset">
+         <Id>52e396b6-11d0-4ded-b3aa-bf3bf73a58f6</Id>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </ProjectSettingsDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <UserMetadata Include="Hardware\VersionHistory.usermeta">
+         <Id>f8082510-9238-4e75-952f-3b18785a1536</Id>
+         <ParentIndex>11</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\Cyclic\Main.pou\VersionHistory.usermeta">
+         <Id>63cbf421-1a67-4794-9665-852b7739d7c6</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\Cyclic\IO.pou\VersionHistory.usermeta">
+         <Id>42d2d841-dfcc-4d1d-9885-94750fe9ed50</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\Cyclic\HMI.pou\VersionHistory.usermeta">
+         <Id>e7f45b7d-0fd1-40d0-bcd1-fca98865f43c</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\Initialize\InitColdStart.pou\VersionHistory.usermeta">
+         <Id>79340c6c-d1f8-48c4-af62-471aefd09f2b</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\Initialize\InitWarmStart.pou\VersionHistory.usermeta">
+         <Id>35efe20e-2a82-4821-8947-fbd70dd44e6a</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\04_Vision\FB_SP_Socket.pou\VersionHistory.usermeta">
+         <Id>9770440a-8434-4360-a66f-0a99d12b9d30</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\VersionHistory.usermeta">
+         <Id>e456e0fa-7fc7-4e1f-9055-e4db6ef3e19d</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\VersionHistory.usermeta">
+         <Id>b8075b1d-f70d-45b1-8741-0639b4a99ca4</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\04_Vision\FUN_SP_CamPreset.pou\VersionHistory.usermeta">
+         <Id>fe9eaab1-2742-4666-ad29-5bb637b87079</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\VersionHistory.usermeta">
+         <Id>96507b4e-9d15-4b85-9fd0-e5f6497d079a</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\VersionHistory.usermeta">
+         <Id>2d800559-ee11-46c8-9c8f-8e1b08dc2d51</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\VersionHistory.usermeta">
+         <Id>1ee05145-86ef-4be3-9002-e9cf5e846562</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\08_Robot\FB_SP_RobMotion.pou\VersionHistory.usermeta">
+         <Id>38c00676-9d7e-4685-baba-32bf8e639622</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\08_Robot\FB_SP_Robot.pou\VersionHistory.usermeta">
+         <Id>30a42e30-ee50-47a7-8801-6ca38728f800</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\VersionHistory.usermeta">
+         <Id>d0ad843f-6ee0-48eb-8b25-f24d44ec1684</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+      <UserMetadata Include="Logical Elements\Cyclic\PRG_SP_TaskMain.pou\VersionHistory.usermeta">
+         <Id>a4b1a2da-5fe7-444a-8b05-c7e6f239b494</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>2</ParentIndex>
+      </UserMetadata>
+   </ItemGroup>
+   <ItemGroup>
+      <UserMetadataDescription Include="Hardware\Description.en.html">
+         <Id>f2ff0ad5-240f-4f70-96db-de317400e9fa</Id>
+         <Visible>False</Visible>
+         <Extension>.html</Extension>
+         <Culture>en</Culture>
+         <ParentIndex>12</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\Cyclic\Main.pou\Description.html">
+         <Id>ca37704c-0ffa-42f9-a776-45cae4f7eaf4</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\Cyclic\Main.pou\Description.rtf">
+         <Id>d8541f50-a05c-4aeb-a7ae-1035ea1944f5</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\Cyclic\IO.pou\Description.html">
+         <Id>360a95bd-7696-4791-9667-13a0ea9e75db</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\Cyclic\IO.pou\Description.rtf">
+         <Id>2e9de089-0616-4083-b10c-ae90db293861</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\Cyclic\HMI.pou\Description.html">
+         <Id>72255ccf-e1a5-4f66-a3e1-e2defbef90e4</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\Cyclic\HMI.pou\Description.rtf">
+         <Id>ecf9b0df-7876-40c8-80ab-28cd88002785</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\Initialize\InitColdStart.pou\Description.html">
+         <Id>c682fc2e-7553-4e3a-a4f5-fba103a28551</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\Initialize\InitColdStart.pou\Description.rtf">
+         <Id>4929c996-5f51-4281-89cc-39a83835d1c7</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\Initialize\InitWarmStart.pou\Description.html">
+         <Id>6b884481-57b2-4921-a2df-92f2c7960fa0</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\Initialize\InitWarmStart.pou\Description.rtf">
+         <Id>9a8c7928-6a74-4110-8d72-f931d99d900a</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\04_Vision\FB_SP_Socket.pou\Description.html">
+         <Id>0f822b69-fe9e-4870-9c93-64bbb2bb8f7b</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\04_Vision\FB_SP_Socket.pou\Description.rtf">
+         <Id>1aec230e-9b11-4fa9-b415-9787a8a01b92</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\Description.html">
+         <Id>cbe69753-97a9-4782-8b40-ea34dad1e792</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\Description.rtf">
+         <Id>38b49cfa-a508-4248-8d58-383dbd891911</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Description.html">
+         <Id>f1ff7348-9cb7-442f-867a-33b3943e6f8f</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Description.rtf">
+         <Id>17e30231-31d4-4128-9b9e-46cc9a8f5c00</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\04_Vision\FUN_SP_CamPreset.pou\Description.html">
+         <Id>87821e98-e0e2-43c4-b81b-181db134f72e</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\04_Vision\FUN_SP_CamPreset.pou\Description.rtf">
+         <Id>a3a5780e-b635-472a-933a-07d89535e5e8</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\Description.html">
+         <Id>903e55e7-9ad6-440c-a123-c1d630332687</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\Description.rtf">
+         <Id>3a548fba-6be8-427a-b6b2-c6459637962e</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\Description.html">
+         <Id>3cf0b434-7eb6-4691-9d4c-6c2acabb49b7</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\Description.rtf">
+         <Id>b4b9d9f6-8ea0-4695-9395-5961514b61f9</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\Description.html">
+         <Id>d818c56a-fb00-4f9b-bf27-6abd1a08b075</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\Description.rtf">
+         <Id>3a167101-82c5-4813-a0e7-7d8dbb7e2f0f</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\08_Robot\FB_SP_RobMotion.pou\Description.html">
+         <Id>176146b4-ba34-4844-a1ef-21f30bcf3cff</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\08_Robot\FB_SP_RobMotion.pou\Description.rtf">
+         <Id>13729ae4-c2b5-42b8-93d4-455465f49dc9</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Description.html">
+         <Id>b3f85543-0f0d-44ad-b032-6a2a261f78cb</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Description.rtf">
+         <Id>e2d6a65e-f387-4513-b4e4-ed1cfa3023b3</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\Description.html">
+         <Id>019995b2-c25e-48e6-93b6-c5538fbdc6d8</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\Description.rtf">
+         <Id>80f075e5-f25f-44b0-9ba8-23bfdd5de2bb</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\Cyclic\PRG_SP_TaskMain.pou\Description.html">
+         <Id>62691f53-8351-4241-b8db-0e7242e3d32a</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\Cyclic\PRG_SP_TaskMain.pou\Description.rtf">
+         <Id>b840fc02-bf8b-469e-8843-a3c5fdf4cabb</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+   </ItemGroup>
+   <ItemGroup>
+      <SolutionReference Include="Y_Axis_Toolbox_2026_6">
+         <Id>55ec1918-e276-42af-9ab7-791b55f0f699</Id>
+         <HintPath>$(LibrariesPath)\Y_Axis_Toolbox_2026_6.pcwlx</HintPath>
+         <LibraryId>26c77211-53bb-488b-9340-f6e3ab2c4000</LibraryId>
+         <Signature>VfJZzkZ1DCDxrOWJu3bhAkRhC+8=</Signature>
+         <ParentIndex>5</ParentIndex>
+      </SolutionReference>
+      <SolutionReference Include="Y_DataTypes_Toolbox_2026_6">
+         <Id>3dd194d9-fdc6-436e-bce8-8b8ad9f57ece</Id>
+         <HintPath>$(LibrariesPath)\Y_DataTypes_Toolbox_2026_6.pcwlx</HintPath>
+         <LibraryId>71dd9560-54fe-4764-a5fb-4048c61b389b</LibraryId>
+         <Signature>E6eslizYsXjHRerufE9fPivsw08=</Signature>
+         <ParentIndex>6</ParentIndex>
+      </SolutionReference>
+      <SolutionReference Include="Y_Math_Toolbox_2026_6">
+         <Id>6d4560e1-ee5f-49fe-8255-692c37c17b2b</Id>
+         <HintPath>$(LibrariesPath)\Y_Math_Toolbox_2026_6.pcwlx</HintPath>
+         <LibraryId>3c44f7c9-24f2-4e6a-9a8f-f702ea355043</LibraryId>
+         <Signature>5kSWZZlgJ4ndj8msrfn7b3iDhyI=</Signature>
+         <ParentIndex>7</ParentIndex>
+      </SolutionReference>
+      <SolutionReference Include="Y_PLCopenPart1_Toolbox_2026_6">
+         <Id>16dd0246-e935-4440-acca-b246febd02b8</Id>
+         <HintPath>$(LibrariesPath)\Y_PLCopenPart1_Toolbox_2026_6.pcwlx</HintPath>
+         <LibraryId>61d4e74a-cd78-48d8-a6a8-3808c27febd4</LibraryId>
+         <Signature>xlHILQDbs2N2uOjGHL3WuymdsO8=</Signature>
+         <ParentIndex>8</ParentIndex>
+      </SolutionReference>
+      <SolutionReference Include="Y_Yaskawa_Toolbox_2026_6">
+         <Id>5af2b90d-dc18-472a-aa26-2dcfff3212fa</Id>
+         <HintPath>$(LibrariesPath)\Y_Yaskawa_Toolbox_2026_6.pcwlx</HintPath>
+         <LibraryId>228e0e6d-5550-48a1-95c7-922eb416f749</LibraryId>
+         <Signature>6eQhEz4mEXZID1jz+gtHGi69GDs=</Signature>
+         <ParentIndex>9</ParentIndex>
+      </SolutionReference>
+      <SolutionReference Include="PLCnext Controller">
+         <Id>aa2a5d47-e7ae-4abe-af8f-1cd4b3ba26c5</Id>
+         <HintPath>$(SystemLibrariesPath)\PLCnext Controller.pcwlx</HintPath>
+         <LibraryId>6bdddd6e-fe52-4478-94e4-617f2ff7e643</LibraryId>
+         <ParentIndex>12</ParentIndex>
+      </SolutionReference>
+      <SolutionReference Include="Y_EtherCAT">
+         <Id>8c08ff67-e0de-4996-b5c3-90d8ee588195</Id>
+         <HintPath>$(SystemLibrariesPath)\Y_EtherCAT.pcwlx</HintPath>
+         <LibraryId>f7514dad-dfc1-4740-bf54-23549fba094f</LibraryId>
+         <ParentIndex>13</ParentIndex>
+      </SolutionReference>
+   </ItemGroup>
+   <ItemGroup>
+      <MetadataDocument Include="Logical Elements\Cyclic\Main.pou\Metadata.meta">
+         <Id>84666621-159b-4d70-a10b-90ca6499aeee</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\Cyclic\IO.pou\Metadata.meta">
+         <Id>016bc121-7e83-4f6e-addb-7526a6053859</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\Cyclic\HMI.pou\Metadata.meta">
+         <Id>769fc78d-8fd8-48b4-a233-bd417c4b8b39</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\Initialize\InitColdStart.pou\Metadata.meta">
+         <Id>3d864ad8-d52d-47d1-a57f-045fe37bc70a</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\Initialize\InitWarmStart.pou\Metadata.meta">
+         <Id>49e814e1-c78f-4838-8c9d-37a974ebc920</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_Socket.pou\Metadata.meta">
+         <Id>6dbe3d7f-c893-4eed-9d27-26ea420a94c0</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_Socket.pou\PollRx.method\Metadata.meta">
+         <Id>676cdbeb-b84b-4144-b556-71fb82dc9eb6</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_Socket.pou\RxCount.method\Metadata.meta">
+         <Id>2f174ae6-0883-4d52-905c-fc1439400477</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_Socket.pou\RxOverflow.method\Metadata.meta">
+         <Id>ccfebdb8-f319-4b94-94c4-36c6bbca3087</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_Socket.pou\TakeRx.method\Metadata.meta">
+         <Id>0d157049-5e47-4e81-83a4-5487d1f485de</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\Metadata.meta">
+         <Id>6e49eb1b-5c41-4cd0-9de3-697ba3e4cd3f</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\Configure.method\Metadata.meta">
+         <Id>55d86802-0fa8-4185-8715-220c3ef12ee4</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\ClearItems.method\Metadata.meta">
+         <Id>22af7a6f-02a7-4f18-98a1-4d585308ebd1</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\GetItem.method\Metadata.meta">
+         <Id>9f98914b-54ae-47e2-973b-43864060a03a</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\m_ParseFields.method\Metadata.meta">
+         <Id>c59b399c-5097-4f2d-ab85-c56b0a46a3f5</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\m_ParseLine.method\Metadata.meta">
+         <Id>0e0a3740-a6a3-4cd9-95fb-eba1e9a6dbde</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\RespComplete.method\Metadata.meta">
+         <Id>cfa99e8c-e830-4b5e-9045-e8b23ab5e4e9</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\BuildTrig.method\Metadata.meta">
+         <Id>f8d818a6-6cb2-4705-a875-e2cf15c1a62f</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Metadata.meta">
+         <Id>4b7531f6-1cab-4258-9226-99d7564fda69</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Configure.method\Metadata.meta">
+         <Id>47acf9cf-e642-443a-a8ac-f2d401f8fbd6</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>3</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\TriggerNow.method\Metadata.meta">
+         <Id>78f647e8-2382-4780-81b6-1035e40c8573</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\InjectItem.method\Metadata.meta">
+         <Id>6315a9ff-bee0-4346-9de2-feffb0ce9cd1</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\GetNextItem.method\Metadata.meta">
+         <Id>510b570c-9c7d-4987-865a-fae55d745c05</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\HarvestFromDrv.method\Metadata.meta">
+         <Id>dcd2a32f-64d3-43eb-8cfe-e5980e895417</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Fire.method\Metadata.meta">
+         <Id>18350aa9-b2c6-4cdc-ada1-c17844963668</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\PolicyEngine.method\Metadata.meta">
+         <Id>60322b68-2923-44ab-a9ff-833c21d1c639</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\ResetPolicy.method\Metadata.meta">
+         <Id>c100027e-af9b-4ef8-a234-23fe0fff2002</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FUN_SP_CamPreset.pou\Metadata.meta">
+         <Id>1ffe3675-2b1e-46cc-8730-316fe7d39272</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\Metadata.meta">
+         <Id>0e28085b-f594-4227-a582-cb4122c021cb</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\ClearItems.method\Metadata.meta">
+         <Id>8d7bde92-5390-42aa-b06a-be2d5ca1f71f</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>3</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\GetItem.method\Metadata.meta">
+         <Id>380afd30-d704-4aa0-854d-6e226fea1eb5</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>3</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\Configure.method\Metadata.meta">
+         <Id>1f4e8dcd-8fad-4ab3-9889-7cf08a533221</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>6</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\Metadata.meta">
+         <Id>a77b70b2-ae73-4ee4-9f68-9b72d31cee34</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\ClearItems.method\Metadata.meta">
+         <Id>6819eb68-0f3a-4488-9ed8-3626000bd632</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>6</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\GetItem.method\Metadata.meta">
+         <Id>5ad8c58e-1862-4e5e-8795-c409fdcc99a3</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>6</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\Configure.method\Metadata.meta">
+         <Id>62af69fc-8c47-4030-a4dc-b26533611d11</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>9</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\Metadata.meta">
+         <Id>68110c53-140c-433b-9b1a-865189b0483e</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\ClearItems.method\Metadata.meta">
+         <Id>a04a77f2-e0a7-4bd3-9469-251906ed354a</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>9</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\GetItem.method\Metadata.meta">
+         <Id>cef7d13b-f2c5-4f3b-ad05-c8ed2db15b3f</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>9</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\Configure.method\Metadata.meta">
+         <Id>661d7478-bd04-4174-b57d-0dd51a78d179</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>12</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_RobMotion.pou\Metadata.meta">
+         <Id>a0990bbc-45d0-4c44-8223-dc21ec0e0d1e</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_RobMotion.pou\SimBody.method\Metadata.meta">
+         <Id>37464652-6916-4574-8265-06ede1a6b649</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Metadata.meta">
+         <Id>fa83eb29-0bef-4d48-ae30-75be49177bf1</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Publish.method\Metadata.meta">
+         <Id>87f28443-919a-49a2-9ec7-d123df5ced7a</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\FirstFailedPlace.method\Metadata.meta">
+         <Id>4733e745-7ee0-4888-bd51-15e3ae290fc2</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Fsm.method\Metadata.meta">
+         <Id>4ec50707-8316-402c-8126-b5fe772bb467</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CupHolding.method\Metadata.meta">
+         <Id>ad4329fa-2cc6-4ca2-8703-fd8676a8a30a</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\SyncPlaceTry.method\Metadata.meta">
+         <Id>442fc48c-5c63-4504-bd8f-ba8bb9a55534</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\SyncPickPending.method\Metadata.meta">
+         <Id>7c256487-7e43-479f-9d42-34586658e1b2</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompSyncPlaceTargets.method\Metadata.meta">
+         <Id>7d67f22a-6033-4c6b-9002-1a88f72bc01a</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompSyncPickTargets.method\Metadata.meta">
+         <Id>808b93b9-f1ae-469f-81fe-fc3ca25496f5</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CloseJob.method\Metadata.meta">
+         <Id>bf27668f-1bb5-4802-9e28-2ad722c318e4</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\AdvancePlaceItem.method\Metadata.meta">
+         <Id>65000513-242a-4713-999b-e4b641d1a90d</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\AdvancePickItem.method\Metadata.meta">
+         <Id>53e0474b-e489-4aa0-bd86-721b2494cf67</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompPlaceTargets.method\Metadata.meta">
+         <Id>9898ab57-4a77-4dbb-84fe-4fee38ee870f</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompPickTargets.method\Metadata.meta">
+         <Id>65f0d085-9a89-498d-ae44-6e02795df40d</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\LoadOff.method\Metadata.meta">
+         <Id>91f44e01-df5e-456a-8e40-0dea1bc4fe2d</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CupPose.method\Metadata.meta">
+         <Id>01f62789-b5ba-4413-945a-5741937aba8d</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\MvTo.method\Metadata.meta">
+         <Id>20113a84-288a-44ff-a5ac-d6eb3fd494b9</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\LatchCmds.method\Metadata.meta">
+         <Id>e22b5395-9149-4858-b8f2-b023de520827</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\MvToBelt.method\Metadata.meta">
+         <Id>a0cbdd31-6bb2-4003-9156-19612fb99772</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompBeltTargets.method\Metadata.meta">
+         <Id>365c6c2a-7401-4652-9c64-0a3891d82826</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\SetBeltFrames.method\Metadata.meta">
+         <Id>51f49ed3-f121-44a8-bc73-b89f3868f0a1</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\EnterFault.method\Metadata.meta">
+         <Id>b32331a4-6c6e-4a8c-94e6-f2cbda0dce13</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\ClearFault.method\Metadata.meta">
+         <Id>f48a3a80-ce3f-43a7-a1aa-afe5201f3d01</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\MarkFault.method\Metadata.meta">
+         <Id>114c2f5f-b5f4-45ad-b154-ebda6cc3d026</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CancelJob.method\Metadata.meta">
+         <Id>6419195b-bb45-4178-99df-642ea68f3f2d</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\OfferJob.method\Metadata.meta">
+         <Id>ecf4929e-b805-4db0-b1dc-b654cd325fb6</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Configure.method\Metadata.meta">
+         <Id>231ac35a-0368-4104-9aec-d36cfe681b44</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>15</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\Metadata.meta">
+         <Id>adf30914-5dae-42ca-bc18-967ad7a92db4</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ResetCounters.method\Metadata.meta">
+         <Id>8f1dfb74-9ccc-420c-b394-5e306975c5f1</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\HoldingOf.method\Metadata.meta">
+         <Id>a45a1283-b888-413a-a50d-c1e939aec173</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\CaptureCups.method\Metadata.meta">
+         <Id>ba349784-d903-4804-b951-a45ea16aaf74</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\FbkCup.method\Metadata.meta">
+         <Id>43e98283-36e4-47ca-9f72-2993d3798b6a</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\RefreshFbk.method\Metadata.meta">
+         <Id>968c47cb-0e61-48ab-8c2f-b4dda7fc00d2</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\AbortAll.method\Metadata.meta">
+         <Id>9efecada-1518-4fbe-be00-36656e837bac</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\PlaceStart.method\Metadata.meta">
+         <Id>d634eda0-80b4-41b8-b4d4-d72affe24141</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\GripSync.method\Metadata.meta">
+         <Id>2a24208b-cf89-4658-9372-daee31e6415a</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\GripStart.method\Metadata.meta">
+         <Id>c92a09f3-fa0c-4037-b4d4-e8768ef52eb2</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\FbkOk.method\Metadata.meta">
+         <Id>1e2ed38d-8334-494d-8992-e52ba126c785</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\WritePlace.method\Metadata.meta">
+         <Id>c1a807b1-3544-4ecd-98fc-cda30c6925ac</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\WritePick.method\Metadata.meta">
+         <Id>1dcf1267-b94a-4bc7-bdad-aa50411060ea</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ChFbk.method\Metadata.meta">
+         <Id>f074c602-02a0-4bb0-813d-76148ec4b575</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ChPlace.method\Metadata.meta">
+         <Id>80fff5cc-2a3e-43c6-b89a-68b9ac0c0a19</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ChPick.method\Metadata.meta">
+         <Id>ea43de20-a2c0-4526-bb8e-b13b9868aeb2</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\AutoCh.method\Metadata.meta">
+         <Id>7e7a349e-0e9d-4f29-9b2f-ba0343664c6e</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\Configure.method\Metadata.meta">
+         <Id>2dd56ac8-e2a3-4d32-a5a1-c6d746dd9c85</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>18</ParentIndex>
+      </MetadataDocument>
+      <MetadataDocument Include="Logical Elements\Cyclic\PRG_SP_TaskMain.pou\Metadata.meta">
+         <Id>dda7b610-bce1-489f-840c-fb8180d90c44</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <VariableWorksheet Include="Logical Elements\Cyclic\Main.pou\Variables.var">
+         <Id>0c0ec5de-31f9-435d-8dc6-e30d85781d02</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\Cyclic\IO.pou\Variables.var">
+         <Id>de47f1fe-cc59-4b39-9de2-91c723ff23f5</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\Cyclic\HMI.pou\Variables.var">
+         <Id>3675bff3-835c-4356-b34e-99f10f8f39a4</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\Initialize\InitColdStart.pou\Variables.var">
+         <Id>554049e1-babf-4905-87d0-09c83e22d340</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\Initialize\InitWarmStart.pou\Variables.var">
+         <Id>92ecc134-1016-4df2-8291-d248e77a42a0</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_F24BD8D50A414E6DAD59FF731CBFBD34\GlobalVariables.var">
+         <Id>f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e</Id>
+         <IsVarConfig>true</IsVarConfig>
+         <Visible>false</Visible>
+         <ParentIndex>3</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_Socket.pou\Variables.var">
+         <Id>ffa0ee1e-ae85-4bb7-9c17-cf5c0724a919</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_Socket.pou\PollRx.method\Variables.var">
+         <Id>5358ac07-0a96-4993-822c-0850410363a4</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_Socket.pou\RxCount.method\Variables.var">
+         <Id>01f37999-c75a-4d81-9309-14d13e2a5518</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_Socket.pou\RxOverflow.method\Variables.var">
+         <Id>db8058a6-29f2-463c-9fc9-b4a73f12b89c</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_Socket.pou\TakeRx.method\Variables.var">
+         <Id>9c0c194c-ea9c-42ae-b148-dfbd0edac22a</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\Variables.var">
+         <Id>bb4c6b02-aec9-4e6c-8643-a560b0e89428</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\Configure.method\Variables.var">
+         <Id>a2a0a902-65a7-4119-a0be-753aee875a72</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\ClearItems.method\Variables.var">
+         <Id>2a91a75c-824d-4472-a893-3f7933181a39</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\GetItem.method\Variables.var">
+         <Id>0d73928a-3967-4f2e-9230-d8cceea3d2e8</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\m_ParseFields.method\Variables.var">
+         <Id>f3945dca-6a03-4aa4-aafc-1549966ffeef</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\m_ParseLine.method\Variables.var">
+         <Id>e2d32e0e-731f-44e3-9017-a9c8039fc8e5</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\RespComplete.method\Variables.var">
+         <Id>cef6d575-b920-405c-8bee-934617132800</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\BuildTrig.method\Variables.var">
+         <Id>66edb79b-1826-4498-8842-a54593ea18a9</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Variables.var">
+         <Id>69b41e96-2ded-4cd1-b6b1-3f4d2f8b51e6</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Configure.method\Variables.var">
+         <Id>040648b3-2037-48ff-97ff-5c421df743ca</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>4</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\TriggerNow.method\Variables.var">
+         <Id>5574fde1-a5b6-4e3a-9492-e09503883d36</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\InjectItem.method\Variables.var">
+         <Id>222136d3-bfd5-4033-aa23-49c972f9e07d</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\GetNextItem.method\Variables.var">
+         <Id>ad0f314f-6f0d-4d8b-8ee7-ce38d1eb8125</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\HarvestFromDrv.method\Variables.var">
+         <Id>78d331f0-f21a-43ba-a32b-283a6880ef46</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Fire.method\Variables.var">
+         <Id>16de54ae-2143-4543-94fa-b040798f42e5</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\PolicyEngine.method\Variables.var">
+         <Id>fd4a1433-5836-4a96-9705-a3f685493792</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\ResetPolicy.method\Variables.var">
+         <Id>e9262efc-ba50-4568-9958-88f600e3ce86</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FUN_SP_CamPreset.pou\Variables.var">
+         <Id>e829f80b-0b7d-446f-b567-317840e659c3</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\Variables.var">
+         <Id>cdeb00c9-3af5-4a78-a299-99ea979c8b51</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\ClearItems.method\Variables.var">
+         <Id>8a0151f1-cb8e-4199-a482-1dad5d453e4a</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>4</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\GetItem.method\Variables.var">
+         <Id>5548065a-8962-4f51-8d3e-8091e0a0024c</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>4</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\Configure.method\Variables.var">
+         <Id>993b627a-012e-4ae6-b777-ad49e4b9936a</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>7</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\Variables.var">
+         <Id>d3d7cbaa-6ce3-475c-8f65-b77cd50e9ce5</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\ClearItems.method\Variables.var">
+         <Id>b08d6627-567e-4c7b-9cc8-3a75c57a0727</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>7</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\GetItem.method\Variables.var">
+         <Id>b0a08aaf-20a8-4e1a-ad6f-07e3a4817832</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>7</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\Configure.method\Variables.var">
+         <Id>40b5f3fe-0b51-429d-bc83-693f3e64ac1d</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>10</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\Variables.var">
+         <Id>35f4165d-9317-4819-9c39-7ae48c1a5c1b</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\ClearItems.method\Variables.var">
+         <Id>2285f0c8-a334-4d5f-8156-876a318f5baa</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>10</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\GetItem.method\Variables.var">
+         <Id>dde44904-8c80-4dab-89ea-4209e90b25b7</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>10</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\Configure.method\Variables.var">
+         <Id>922ea824-5508-4333-badc-53310f4e5ed2</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>13</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_RobMotion.pou\Variables.var">
+         <Id>c7cc4af8-918d-466a-b85e-0ef79157cf95</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_RobMotion.pou\SimBody.method\Variables.var">
+         <Id>19e73756-0bd9-41f7-98c8-acd7d31820ba</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Variables.var">
+         <Id>26e70413-6f85-45a5-8780-7e419ca183d6</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Publish.method\Variables.var">
+         <Id>e394259c-c09a-4347-9366-54e561cba55d</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\FirstFailedPlace.method\Variables.var">
+         <Id>368516db-0750-48e7-b219-fc9e93c4efdc</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Fsm.method\Variables.var">
+         <Id>7d4de67e-1e1a-4bb4-8627-272f6259c707</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CupHolding.method\Variables.var">
+         <Id>9b398f7f-d077-4724-a50b-eec387d1615e</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\SyncPlaceTry.method\Variables.var">
+         <Id>b0db507e-8a21-40a0-9ee2-6577cdc5ac3b</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\SyncPickPending.method\Variables.var">
+         <Id>91d0f141-2833-481f-9b84-cf34595a7de4</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompSyncPlaceTargets.method\Variables.var">
+         <Id>941f3830-df58-47a3-9f35-73cab458e4e6</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompSyncPickTargets.method\Variables.var">
+         <Id>ea7a6eb8-2a36-44fd-a319-5bc7ecd0c982</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CloseJob.method\Variables.var">
+         <Id>8018a538-0ea9-43ee-a303-e160dbe266c4</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\AdvancePlaceItem.method\Variables.var">
+         <Id>6e2d8b75-3165-40da-8d9e-b98c1618875a</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\AdvancePickItem.method\Variables.var">
+         <Id>8f0fd3a1-d1bc-4178-aea7-00604191c8c5</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompPlaceTargets.method\Variables.var">
+         <Id>c2d8a4ed-2db7-4bef-bdbd-51a6fd7263ee</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompPickTargets.method\Variables.var">
+         <Id>f7ceef7a-97d5-4335-a2a1-df597179fb1d</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\LoadOff.method\Variables.var">
+         <Id>a60c29fc-7ec7-4ee3-82ff-e65da12b1ead</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CupPose.method\Variables.var">
+         <Id>c7e22e0b-4cfd-460c-9fb7-e49a4ae87eb8</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\MvTo.method\Variables.var">
+         <Id>67a3f3ac-7ea0-4db1-85e1-de9bac7a52a5</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\LatchCmds.method\Variables.var">
+         <Id>0a60ca2d-0866-4f6c-8cb4-16381c48df6f</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\MvToBelt.method\Variables.var">
+         <Id>956137dc-3946-4254-ac82-efa8660c646c</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CompBeltTargets.method\Variables.var">
+         <Id>db4c8ce3-0709-4959-9c21-218574b464f8</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\SetBeltFrames.method\Variables.var">
+         <Id>fde087d2-9590-4920-a5b8-445037261f29</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\EnterFault.method\Variables.var">
+         <Id>dd26661c-6f98-402e-874e-1e4cd88187a8</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\ClearFault.method\Variables.var">
+         <Id>47e60dcb-061c-4b89-a5c0-c3dd73053ec0</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\MarkFault.method\Variables.var">
+         <Id>b2c56c5a-6575-4359-82a8-64b2f830f73a</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\CancelJob.method\Variables.var">
+         <Id>0d7deee5-78b4-48f9-acb4-6f74ab09b5e8</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\OfferJob.method\Variables.var">
+         <Id>9ab050ec-8166-4a77-857b-308d956b5a37</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Configure.method\Variables.var">
+         <Id>5eea7e33-2bd8-4d54-9c86-4a2283d208db</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>16</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\Variables.var">
+         <Id>534bdd52-03af-4e0d-bd62-6aeb426446d9</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ResetCounters.method\Variables.var">
+         <Id>f5f64b6c-0f6d-4df6-8ea3-146203437957</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\HoldingOf.method\Variables.var">
+         <Id>8c6e2b04-04e2-4a4e-9616-2c49bc87e90d</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\CaptureCups.method\Variables.var">
+         <Id>0bfdedf5-bf63-4b04-ba5e-5a891c447db4</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\FbkCup.method\Variables.var">
+         <Id>3e2c7267-a132-4122-9e0e-c4b9bf3d62f1</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\RefreshFbk.method\Variables.var">
+         <Id>cb327168-4fa6-4aaa-ab8e-5167f23d06f0</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\AbortAll.method\Variables.var">
+         <Id>034a6ff9-d552-47dd-8a79-f78077b4250e</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\PlaceStart.method\Variables.var">
+         <Id>8247c394-7121-4d1a-b008-1116328bac6c</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\GripSync.method\Variables.var">
+         <Id>73357862-bb02-48cc-9967-175b725a9c37</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\GripStart.method\Variables.var">
+         <Id>333010f8-017a-43b9-8520-cdf4fc575ba2</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\FbkOk.method\Variables.var">
+         <Id>dde5f38d-3b1a-4573-8e28-9367b4519e10</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\WritePlace.method\Variables.var">
+         <Id>8227660c-36bb-4d2c-94d6-7d2890696a46</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\WritePick.method\Variables.var">
+         <Id>beaae49c-a0f6-451f-82e5-f070a327d06e</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ChFbk.method\Variables.var">
+         <Id>ce5bd9a5-1b61-4a94-8b0e-55ba9a80d760</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ChPlace.method\Variables.var">
+         <Id>f7ee6c0a-670f-4d4b-bdf6-f24fe6bd6cb0</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\ChPick.method\Variables.var">
+         <Id>b1ef6774-e4f5-4914-ae3e-b0ee1cf151de</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\AutoCh.method\Variables.var">
+         <Id>53f9e7e2-f75e-46ee-a0b5-9c5cd2df74ae</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\Configure.method\Variables.var">
+         <Id>8037258c-e836-4339-9aaa-7b4309b7d2c7</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>19</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\Cyclic\PRG_SP_TaskMain.pou\Variables.var">
+         <Id>5efdd6f5-6b67-4953-b097-02b923fdc24f</Id>
+         <Extension>.var</Extension>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+   </ItemGroup>
+   <ItemGroup>
+      <LocalResourcesListDocument Include="Logical Elements\Cyclic\Main.pou\Resources.locreslst">
+         <Id>2aaf6226-3e6d-4b9f-a3ec-39e40056fe98</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\Cyclic\IO.pou\Resources.locreslst">
+         <Id>71e938af-f0cf-4cb0-964e-04e4290165d5</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\Cyclic\HMI.pou\Resources.locreslst">
+         <Id>aa25bdc3-6d2f-4b47-9512-669cc0f1930a</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\Initialize\InitColdStart.pou\Resources.locreslst">
+         <Id>a926de33-48ab-44ec-9805-b50a8f549c8e</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\Initialize\InitWarmStart.pou\Resources.locreslst">
+         <Id>ca8c09a5-4b57-4379-9a27-cb32e5800f5b</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\04_Vision\FB_SP_Socket.pou\Resources.locreslst">
+         <Id>15641b4a-e2e2-43af-ab91-878b80341185</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>9</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\Resources.locreslst">
+         <Id>8b5462b9-600c-454d-8652-31b165b7dbf5</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Resources.locreslst">
+         <Id>7b342019-9ea2-4409-89bf-f463e2a51d17</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\04_Vision\FUN_SP_CamPreset.pou\Resources.locreslst">
+         <Id>737e7eb5-0213-4630-9dd4-53084f98de28</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\Resources.locreslst">
+         <Id>e656130c-4593-442e-a13a-6b2e7618a09c</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\Resources.locreslst">
+         <Id>c402d80c-0c5f-4138-871e-4b3e531385a3</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\Resources.locreslst">
+         <Id>8c2fb391-c4ee-4b34-918d-2ac376728f56</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\08_Robot\FB_SP_RobMotion.pou\Resources.locreslst">
+         <Id>59f99bbc-c5c1-4567-a29a-45a97af6e4de</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Resources.locreslst">
+         <Id>e0097fa2-405d-408c-be0e-409d0d06948d</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\Resources.locreslst">
+         <Id>2d24ee86-ef22-43c2-bece-927faedf3e06</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </LocalResourcesListDocument>
+      <LocalResourcesListDocument Include="Logical Elements\Cyclic\PRG_SP_TaskMain.pou\Resources.locreslst">
+         <Id>fbe0996b-d98a-4a28-abb5-64e26207861f</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </LocalResourcesListDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <LocalResources Include="Logical Elements\Cyclic\Main.pou\Variables.var.locres">
+         <Id>c3422537-042e-443e-bfa7-8ae3fe1f1157</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\Cyclic\Main.pou\User.locres">
+         <Id>0b5e364d-3944-4e23-b965-91484b8832c7</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>7</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\Cyclic\IO.pou\Variables.var.locres">
+         <Id>316b6f25-58b4-49af-aa21-26fdb2e28389</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\Cyclic\IO.pou\User.locres">
+         <Id>6c231cef-7cab-4d00-89e5-45849c8874e2</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>7</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\Cyclic\HMI.pou\Variables.var.locres">
+         <Id>1c800441-0c60-444a-8b81-718df4c23e42</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\Cyclic\HMI.pou\User.locres">
+         <Id>e0f48a5a-33ff-45ad-8340-85e1dbc29bab</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>7</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\Initialize\InitColdStart.pou\Variables.var.locres">
+         <Id>380ed4f3-373f-40c2-a6ed-6710ad68fac8</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\Initialize\InitColdStart.pou\User.locres">
+         <Id>51ddb9cb-a883-4461-84f7-d0b81fad1f24</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>7</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\Initialize\InitWarmStart.pou\Variables.var.locres">
+         <Id>23c6d4c1-ee15-4651-a736-ff5f9a77b036</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\Initialize\InitWarmStart.pou\User.locres">
+         <Id>d6e46a7e-d37e-4295-bd26-47974289cc6b</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>7</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\04_Vision\FB_SP_Socket.pou\Variables.var.locres">
+         <Id>7bfd1ba3-79c9-45c1-a7ce-2c414d7bd25d</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>10</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\04_Vision\FB_SP_DrvAscii.pou\Variables.var.locres">
+         <Id>3c0aec26-c223-4239-8e01-4e719fe2a0d3</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\04_Vision\FB_SP_VisionCam.pou\Variables.var.locres">
+         <Id>3e56404a-cbd6-4a84-8e52-8abbf10298b8</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\04_Vision\FUN_SP_CamPreset.pou\Variables.var.locres">
+         <Id>86a075e2-9021-428b-aea5-dedd9ad94258</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>7</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\04_Vision\FB_SP_DrvGeneric.pou\Variables.var.locres">
+         <Id>57391073-cd81-4deb-89d4-04dafc223322</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\04_Vision\FB_SP_DrvCognex.pou\Variables.var.locres">
+         <Id>fab06213-e7d3-4174-b8f4-9b157679aa97</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\04_Vision\FB_SP_DrvKeyence.pou\Variables.var.locres">
+         <Id>3fd2d870-6be7-472e-9dde-239d8f25fdb6</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\08_Robot\FB_SP_RobMotion.pou\Variables.var.locres">
+         <Id>6fe3265e-0332-4a7b-9870-d8391cf78bcc</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\08_Robot\FB_SP_Robot.pou\Variables.var.locres">
+         <Id>ab873154-c460-42d5-852b-5a5233cbd4a7</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\08_Robot\FB_SP_ToolCtl.pou\Variables.var.locres">
+         <Id>3da02fc8-2423-4e59-b549-c970a8234a38</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResources>
+      <LocalResources Include="Logical Elements\Cyclic\PRG_SP_TaskMain.pou\Variables.var.locres">
+         <Id>c56760b5-cc53-4629-92f3-d3cff5179143</Id>
+         <DisplayName>Resources</DisplayName>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </LocalResources>
+   </ItemGroup>
+   <ItemGroup>
+      <DataTypeWorksheet Include="Logical Elements\DataTypes.dt">
+         <Id>bc53052c-c855-45c1-aee2-863f75ad86a5</Id>
+         <ParentIndex>2</ParentIndex>
+      </DataTypeWorksheet>
+      <DataTypeWorksheet Include="Logical Elements\GeneratedDataTypes.dt">
+         <Id>2dc67c01-25a3-4556-ba75-3ae067dd727e</Id>
+         <AutoGenerated>true</AutoGenerated>
+         <Visible>True</Visible>
+         <ParentIndex>3</ParentIndex>
+      </DataTypeWorksheet>
+      <DataTypeWorksheet Include="Logical Elements\DUT - ST_SP_RobotTypes.dt">
+         <Id>586aae63-edb3-4221-979f-60b4b69e7de1</Id>
+         <ParentIndex>8</ParentIndex>
+      </DataTypeWorksheet>
+      <DataTypeWorksheet Include="Logical Elements\DUT - ST_SP_VisionTypes.dt">
+         <Id>4e058fb6-2614-4c42-96d9-48ff453e6281</Id>
+         <ParentIndex>9</ParentIndex>
+      </DataTypeWorksheet>
+   </ItemGroup>
+   <ItemGroup>
+      <CockpitDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\eafc8c38-2832-478e-bf93-c23ca5310083.cockpit">
+         <Id>afafa9a1-8abf-4704-a0f6-be88db9c5642</Id>
+         <Visible>False</Visible>
+         <ParentIndex>8</ParentIndex>
+      </CockpitDocument>
+      <CockpitDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\eafc8c38-2832-478e-bf93-c23ca5310083.cockpitpciexpress">
+         <Id>e17dbda1-8d0b-446c-b29b-f04b2c9ef320</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </CockpitDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <ControllerStatisticDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\eafc8c38-2832-478e-bf93-c23ca5310083.statistic">
+         <Id>22d2b5a3-b516-406e-ad3c-efab13035065</Id>
+         <Visible>False</Visible>
+         <ParentIndex>7</ParentIndex>
+      </ControllerStatisticDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <DeviceInstanceDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\eafc8c38-2832-478e-bf93-c23ca5310083.ds">
+         <Id>9c0be974-bdd5-431b-a758-200893002861</Id>
+         <Visible>False</Visible>
+         <ParentIndex>5</ParentIndex>
+      </DeviceInstanceDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <DataList Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\DataList.dl">
+         <Id>265b9c32-bf9c-4999-9f25-da1e640f7c3d</Id>
+         <Visible>false</Visible>
+         <ParentIndex>9</ParentIndex>
+      </DataList>
+   </ItemGroup>
+   <ItemGroup>
+      <PlmConfiguration Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\PlmConfiguration.plmc">
+         <Id>757c0bd1-0ac3-425e-a71d-93c3574bb95e</Id>
+         <Visible>True</Visible>
+         <ParentIndex>4</ParentIndex>
+      </PlmConfiguration>
+   </ItemGroup>
+   <ItemGroup>
+      <PropertiesDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\eafc8c38-2832-478e-bf93-c23ca5310083.properties">
+         <Id>e1d4b1cf-d069-4c52-a0fc-e59b3509436d</Id>
+         <Visible>False</Visible>
+         <ParentIndex>3</ParentIndex>
+      </PropertiesDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <InstancePropertiesDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\eafc8c38-2832-478e-bf93-c23ca5310083.iprop">
+         <Id>bfa3aa1b-98cd-4df6-a1dd-b3f6df0f3c7a</Id>
+         <Visible>False</Visible>
+         <ParentIndex>2</ParentIndex>
+      </InstancePropertiesDocument>
+      <InstancePropertiesDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_F24BD8D50A414E6DAD59FF731CBFBD34\ResourceProperties.iprop">
+         <Id>467932cf-50ef-478c-84a3-d4508ff692ca</Id>
+         <Visible>false</Visible>
+         <ParentIndex>4</ParentIndex>
+      </InstancePropertiesDocument>
+      <InstancePropertiesDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\PN_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_4.iprop">
+         <Id>ae9bf241-6d90-40b3-bda7-654cbaa4f657</Id>
+         <Visible>False</Visible>
+         <ParentIndex>3</ParentIndex>
+      </InstancePropertiesDocument>
+      <InstancePropertiesDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_DE48841745634CC3B85BA13FDDDB0C2A\ResourceProperties.siprop">
+         <Id>8b39bea1-e4dc-46f4-a02f-6bbc04c61bbb</Id>
+         <Visible>false</Visible>
+         <ParentIndex>4</ParentIndex>
+      </InstancePropertiesDocument>
+      <InstancePropertiesDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\SliceBus_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_SliceBus.iprop">
+         <Id>87dd1090-994e-4dda-87c5-50248e4da3aa</Id>
+         <Visible>False</Visible>
+         <ParentIndex>2</ParentIndex>
+      </InstancePropertiesDocument>
+      <InstancePropertiesDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ETHERCAT_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_ecat.iprop">
+         <Id>c8dcd5de-1e6e-4d8f-8706-41c2f5ab1aa9</Id>
+         <Visible>False</Visible>
+         <ParentIndex>3</ParentIndex>
+      </InstancePropertiesDocument>
+      <InstancePropertiesDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\YasHmi_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_yashmi.iprop">
+         <Id>aca967a6-ecc4-4f91-bd88-5ca3ae7e6d69</Id>
+         <Visible>False</Visible>
+         <ParentIndex>4</ParentIndex>
+      </InstancePropertiesDocument>
+      <InstancePropertiesDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\MotionAxes_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_mca.iprop">
+         <Id>10ed2a5f-220f-4bdb-8ad1-e15066bdcc69</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </InstancePropertiesDocument>
+      <InstancePropertiesDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\MotionGroups_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_mcg.iprop">
+         <Id>0c233c83-8f79-4b23-88d4-f5a39456deaa</Id>
+         <Visible>False</Visible>
+         <ParentIndex>2</ParentIndex>
+      </InstancePropertiesDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <AlarmsDisplayNode Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\eafc8c38-2832-478e-bf93-c23ca5310083.alrm">
+         <Id>6dd900fb-f62d-405a-b209-6023d6530dd8</Id>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </AlarmsDisplayNode>
+   </ItemGroup>
+   <ItemGroup>
+      <DataLoggerDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\PLCnext\eafc8c38-2832-478e-bf93-c23ca5310083.L7_1.datalogger">
+         <Id>4c6b1a2e-72e0-4b6a-8af3-d8e8355dbaa2</Id>
+         <Visible>False</Visible>
+         <ParentIndex>3</ParentIndex>
+      </DataLoggerDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\PLCnext\DataList.dlr2pl">
+         <Id>1b0ead2e-b58c-4d35-8234-82c5bc1e8f07</Id>
+         <Visible>false</Visible>
+         <ParentIndex>2</ParentIndex>
+      </DataListReference>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_F24BD8D50A414E6DAD59FF731CBFBD34\DataList.dlr4var">
+         <Id>7e49f238-030c-4467-91dd-7fcace0f1404</Id>
+         <Visible>false</Visible>
+         <ParentIndex>0</ParentIndex>
+      </DataListReference>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\EIP_Master\DataList.dlr2pl4pd">
+         <Id>a5daff63-a6ba-462b-b57f-0cd306075caf</Id>
+         <Visible>false</Visible>
+         <ParentIndex>4</ParentIndex>
+      </DataListReference>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\EIP_Master\DataList.dlr4pd">
+         <Id>9fd12875-f609-42c2-ba61-1ae8fc0ba835</Id>
+         <Visible>false</Visible>
+         <ParentIndex>2</ParentIndex>
+      </DataListReference>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\PN_Master\DataList.dlr4pd">
+         <Id>246e13a6-7607-4686-b709-652e8ab1ed4a</Id>
+         <Visible>false</Visible>
+         <ParentIndex>6</ParentIndex>
+      </DataListReference>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\PN_Master\DataList.dlr2pl4pd">
+         <Id>dcd6f89a-7d4e-4aea-9ba4-097ec8cc17c7</Id>
+         <Visible>false</Visible>
+         <ParentIndex>5</ParentIndex>
+      </DataListReference>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_DE48841745634CC3B85BA13FDDDB0C2A\DataList.dlr4svar">
+         <Id>fd1a9cb6-e9b1-4111-a267-4ce7f5885e5b</Id>
+         <Visible>false</Visible>
+         <ParentIndex>0</ParentIndex>
+      </DataListReference>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\SliceBus_Master\DataList.dlr4pd">
+         <Id>47660816-a9ab-4382-971d-e41a15bb9151</Id>
+         <Visible>false</Visible>
+         <ParentIndex>4</ParentIndex>
+      </DataListReference>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\SliceBus_Master\DataList.dlr2pl4pd">
+         <Id>1f1ace9e-d4f3-4bb5-92cd-ecaf2b54c24d</Id>
+         <Visible>false</Visible>
+         <ParentIndex>3</ParentIndex>
+      </DataListReference>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ETHERCAT_Master\DataList.dlr4pd">
+         <Id>bb2961cf-f6a5-4587-8f47-05b6458a635d</Id>
+         <Visible>false</Visible>
+         <ParentIndex>5</ParentIndex>
+      </DataListReference>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ETHERCAT_Master\DataList.dlr2pl4pd">
+         <Id>1fbc99a4-356b-467d-b140-9d7c495d6c77</Id>
+         <Visible>false</Visible>
+         <ParentIndex>4</ParentIndex>
+      </DataListReference>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\YasHmi_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_yashmi.dlr4yashmi">
+         <Id>b4d24363-f089-4436-b515-e5da0e6057b2</Id>
+         <Visible>True</Visible>
+         <ParentIndex>2</ParentIndex>
+      </DataListReference>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\MotionAxes_Master\DataList.dlr4pd">
+         <Id>ec83d36a-4541-4867-b423-f578abc6c503</Id>
+         <Visible>false</Visible>
+         <ParentIndex>2</ParentIndex>
+      </DataListReference>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\MotionAxes_Master\DataList.dlr2pl4pd">
+         <Id>1e01513a-5717-4635-90ff-6e67cc20b2c4</Id>
+         <Visible>false</Visible>
+         <ParentIndex>1</ParentIndex>
+      </DataListReference>
+      <DataListReference Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\MotionGroups_Master\DataList.dlr4pd">
+         <Id>7657758d-67f2-4955-b65e-10ff6db35325</Id>
+         <Visible>false</Visible>
+         <ParentIndex>0</ParentIndex>
+      </DataListReference>
+   </ItemGroup>
+   <ItemGroup>
+      <EsmConfiguration Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\PLCnext\EsmConfiguration.esmc">
+         <Id>baca6a60-4728-4215-95e7-1266d9c025c0</Id>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </EsmConfiguration>
+   </ItemGroup>
+   <ItemGroup>
+      <PlcNextParameterDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\PLCnext\eafc8c38-2832-478e-bf93-c23ca5310083.L7_1.plcnextpar">
+         <Id>eebcd359-d5ac-4b32-8d46-9f3a9371f2c7</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </PlcNextParameterDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <IoConfigurationWorksheet Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_F24BD8D50A414E6DAD59FF731CBFBD34\IOConfiguration.ioc">
+         <Id>967230c1-c0e0-441f-9b6f-8e8e415b3d84</Id>
+         <ParentIndex>1</ParentIndex>
+      </IoConfigurationWorksheet>
+      <IoConfigurationWorksheet Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_DE48841745634CC3B85BA13FDDDB0C2A\IOConfiguration.ioc">
+         <Id>8fa5e2de-e2ac-47c1-bd58-3a57216b7bd0</Id>
+         <ParentIndex>1</ParentIndex>
+      </IoConfigurationWorksheet>
+   </ItemGroup>
+   <ItemGroup>
+      <ResourceSettings Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_F24BD8D50A414E6DAD59FF731CBFBD34\ResourceSettings.set">
+         <Id>e2f941b5-ac81-4771-9c30-bc63526247e0</Id>
+         <DisplayName>Task Configuration</DisplayName>
+         <ParentIndex>2</ParentIndex>
+      </ResourceSettings>
+      <ResourceSettings Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_DE48841745634CC3B85BA13FDDDB0C2A\ResourceSettings.set">
+         <Id>64b10ff0-3e94-456d-a473-d1eaa36c28f0</Id>
+         <DisplayName>Task Configuration</DisplayName>
+         <ParentIndex>2</ParentIndex>
+      </ResourceSettings>
+   </ItemGroup>
+   <ItemGroup>
+      <MetaLibrary Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Plc.Eclr.EclrComponent\Arp.Plc.Eclr.libmeta">
+         <Id>a94f19ff-c665-4906-801f-73fab83ad3e8</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </MetaLibrary>
+      <MetaLibrary Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Io.EthernetIP.ControllerComponent\Arp.Io.EthernetIP.libmeta">
+         <Id>c5fc8007-c459-440a-bd22-c85df8dd8717</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </MetaLibrary>
+      <MetaLibrary Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Io.Pn.ControllerComponent\Arp.Io.Pn.libmeta">
+         <Id>4c9090f6-a3dc-4b93-80d9-4d18a4efcaf7</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </MetaLibrary>
+      <MetaLibrary Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\SpnsProxy.Arp.Services.SpnsProxy\SpnsProxy.libmeta">
+         <Id>910fd9ca-499d-4980-adbf-6c648bc302b7</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </MetaLibrary>
+      <MetaLibrary Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Io.SliceBus.Arp.Io.SliceBus.ControllerComponent\Arp.Io.SliceBus.libmeta">
+         <Id>3df016d0-218a-49a5-844c-c84b63ada3be</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </MetaLibrary>
+      <MetaLibrary Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Plc.Ehmi.EhmiComponent\Arp.Plc.Ehmi.libmeta">
+         <Id>9f406e83-7002-4f6a-a364-b0d619d50415</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </MetaLibrary>
+      <MetaLibrary Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Services.FMK.ControllerComponent\Arp.Services.FMK.libmeta">
+         <Id>039a3bf8-acf4-4f67-bf87-6b1c009ff60e</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </MetaLibrary>
+   </ItemGroup>
+   <ItemGroup>
+      <MetaComponent Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Plc.Eclr.EclrComponent\EclrComponent.compmeta">
+         <Id>7bbfe105-71d7-4a65-a379-9681e0d673bc</Id>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </MetaComponent>
+      <MetaComponent Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Io.EthernetIP.ControllerComponent\ControllerComponent.compmeta">
+         <Id>04fb4f9f-ce08-4d6c-982f-f9ff7dd9d0d3</Id>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </MetaComponent>
+      <MetaComponent Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Io.Pn.ControllerComponent\ControllerComponent.compmeta">
+         <Id>896c3169-7b2d-4200-800c-55ed096768e2</Id>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </MetaComponent>
+      <MetaComponent Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\SpnsProxy.Arp.Services.SpnsProxy\Arp.Services.SpnsProxy.compmeta">
+         <Id>4d075ede-ef4f-4662-b499-fb0b50462473</Id>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </MetaComponent>
+      <MetaComponent Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Io.SliceBus.Arp.Io.SliceBus.ControllerComponent\Arp.Io.SliceBus.ControllerComponent.compmeta">
+         <Id>910641b2-fb2b-46e2-b396-19dda173b630</Id>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </MetaComponent>
+      <MetaComponent Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Plc.Ehmi.EhmiComponent\EhmiComponent.compmeta">
+         <Id>46d82c7a-b050-4e5f-ac69-6abe6b2c409c</Id>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </MetaComponent>
+      <MetaComponent Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\Arp.Services.FMK.ControllerComponent\ControllerComponent.compmeta">
+         <Id>b3e6b9d0-5c50-4b1c-be08-fd996bd9a152</Id>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </MetaComponent>
+   </ItemGroup>
+   <ItemGroup>
+      <AcfConfiguration Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_F24BD8D50A414E6DAD59FF731CBFBD34\Arp.Plc.Eclr.acf.config">
+         <Id>329e845a-a125-4e46-a73b-c1655cfbca84</Id>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </AcfConfiguration>
+      <AcfConfiguration Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\EIP_Master\Arp.Io.EthernetIPAdapter.acf.config">
+         <Id>c1f12626-1875-4f1f-aa80-c27c50b276ce</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </AcfConfiguration>
+      <AcfConfiguration Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\PN_Master\Arp.Io.PnC.acf.config">
+         <Id>627a483c-7511-496a-8b31-8b01ac05320f</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </AcfConfiguration>
+      <AcfConfiguration Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_DE48841745634CC3B85BA13FDDDB0C2A\Arp.Services.SpnsProxy.acf.config">
+         <Id>ae324572-3c17-4dc9-a257-fef1b720c9be</Id>
+         <Visible>False</Visible>
+         <ParentIndex>6</ParentIndex>
+      </AcfConfiguration>
+      <AcfConfiguration Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\SliceBus_Master\Arp.Io.SliceBus.acf.config">
+         <Id>2652fbd1-9184-476d-86d4-029433bf98c8</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </AcfConfiguration>
+      <AcfConfiguration Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\YasHmi_Master\Arp.Services.Ehmi.acf.config">
+         <Id>dcaf34d3-7ebd-4aba-8daa-f853edb14659</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </AcfConfiguration>
+      <AcfConfiguration Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\FMK_Master\Arp.Services.FMK.acf.config">
+         <Id>227decd3-4888-4bc3-b4cb-c0b40960b632</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </AcfConfiguration>
+   </ItemGroup>
+   <ItemGroup>
+      <StationDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\EIP_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_7_EIP_Master.station">
+         <Id>5801b42c-8e55-4dee-b8e2-ed81f2ac3c9b</Id>
+         <Visible>False</Visible>
+         <ParentIndex>3</ParentIndex>
+      </StationDocument>
+      <StationDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\PN_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_4_PN_Master.station">
+         <Id>4b1cc8ed-623f-4f9b-88e0-bca6c88aaea5</Id>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </StationDocument>
+      <StationDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\PN_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_4_InterfaceListDocument.station">
+         <Id>7146916b-d7c2-4c27-a071-b137d0b669aa</Id>
+         <Visible>False</Visible>
+         <ParentIndex>2</ParentIndex>
+      </StationDocument>
+      <StationDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\SliceBus_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_SliceBus_SliceBus_Master.station">
+         <Id>06db681d-6d67-4f7d-b2ae-d8894cfca0f4</Id>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </StationDocument>
+      <StationDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ETHERCAT_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_ecat_ETHERCAT_Master.station">
+         <Id>7c40822a-0ce4-45e7-a317-a409d2bf9d83</Id>
+         <Visible>False</Visible>
+         <ParentIndex>2</ParentIndex>
+      </StationDocument>
+      <StationDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\YasHmi_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_yashmi_YasHmi_Master.station">
+         <Id>60bc77a4-307b-42c7-bda4-65f891b6fc59</Id>
+         <Visible>False</Visible>
+         <ParentIndex>3</ParentIndex>
+      </StationDocument>
+      <StationDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\MotionGroups_Master\eafc8c38-2832-478e-bf93-c23ca5310083.L7_mcg_MotionGroups_Master.station">
+         <Id>d23adfe8-089a-4f9b-b9dc-4daeec201db4</Id>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </StationDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <EtherNetIPAdapterNode Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\EIP_Master\EtherNetIPAdapter.eipadapter">
+         <Id>6337c236-4241-460d-a567-65dc25ac653d</Id>
+         <Visible>True</Visible>
+         <ParentIndex>1</ParentIndex>
+      </EtherNetIPAdapterNode>
+   </ItemGroup>
+   <ItemGroup>
+      <OpcUaPubSubDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\OPCUA\eafc8c38-2832-478e-bf93-c23ca5310083.L7_5.pubsub">
+         <Id>a36da212-34b1-4e3d-8f10-2980a308cade</Id>
+         <Visible>False</Visible>
+         <ParentIndex>3</ParentIndex>
+      </OpcUaPubSubDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <OpcUAClientConnectionsDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\OPCUA\eafc8c38-2832-478e-bf93-c23ca5310083.L7_5.opcuaclicon">
+         <Id>ba8d9152-3bbe-4391-8767-8ee220f87b62</Id>
+         <Visible>False</Visible>
+         <ParentIndex>2</ParentIndex>
+      </OpcUAClientConnectionsDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <OpcUAServerSettingsDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\OPCUA\eafc8c38-2832-478e-bf93-c23ca5310083.L7_5.opcua">
+         <Id>6522effb-acc6-4d09-a944-ee0f14b6ed7d</Id>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </OpcUAServerSettingsDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <OpcUAClientModuleDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\OPCUA\eafc8c38-2832-478e-bf93-c23ca5310083.L7_5.opcuaclimod">
+         <Id>43938f4c-e27d-41a2-832f-15fe63d45367</Id>
+         <Visible>False</Visible>
+         <ParentIndex>0</ParentIndex>
+      </OpcUAClientModuleDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <MetaProgram Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ComponentTypes\SpnsProxy.Arp.Services.SpnsProxy\SpnsProxyProgram.progmeta">
+         <Id>2c9c2bc6-22e0-4428-8687-4ffa882953fb</Id>
+         <Visible>False</Visible>
+         <ParentIndex>2</ParentIndex>
+      </MetaProgram>
+   </ItemGroup>
+   <ItemGroup>
+      <EtherCatMasterOnlineNode Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ETHERCAT_Master\Master.ecatonl">
+         <Id>fd87510a-4f79-425e-8aa4-b60de218b53f</Id>
+         <Visible>True</Visible>
+         <ParentIndex>1</ParentIndex>
+      </EtherCatMasterOnlineNode>
+   </ItemGroup>
+   <ItemGroup>
+      <EtherCatAdvancedMasterSettingsNode Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\ETHERCAT_Master\Master.iproEcatMaster">
+         <Id>d751136f-c52b-4435-a44a-3c42c46b1e0a</Id>
+         <Visible>True</Visible>
+         <ParentIndex>0</ParentIndex>
+      </EtherCatAdvancedMasterSettingsNode>
+   </ItemGroup>
+   <ItemGroup>
+      <EtherCATAcontisData Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\EtherCATAcontisData.ecc">
+         <Id>a7eac42f-73f2-471a-ba91-8168f993052c</Id>
+         <Visible>True</Visible>
+         <ParentIndex>17</ParentIndex>
+      </EtherCATAcontisData>
+   </ItemGroup>
+   <ItemGroup>
+      <YasHmiOptionSettingsNode Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\YasHmi_Master\Slave.yasHmiOptionSettings">
+         <Id>1c2bc995-8f79-48b7-92a5-521e039c69e7</Id>
+         <Visible>True</Visible>
+         <ParentIndex>1</ParentIndex>
+      </YasHmiOptionSettingsNode>
+   </ItemGroup>
+   <ItemGroup>
+      <Document Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\YasHmi_Master\DataList.dlr4yashmi">
+         <Id>de515498-a008-4a42-a9e7-fdeb389a1552</Id>
+         <ParentIndex>5</ParentIndex>
+      </Document>
+   </ItemGroup>
+   <ItemGroup>
+      <HelpTemplateDocument Include="Logical Elements\HelpTemplate\collapse_toggle.png">
+         <Id>52b381b5-14e6-412b-9d18-7becb9801880</Id>
+         <Visible>false</Visible>
+         <HelpDocumentType>image</HelpDocumentType>
+         <ParentIndex>0</ParentIndex>
+      </HelpTemplateDocument>
+      <HelpTemplateDocument Include="Logical Elements\HelpTemplate\image.png">
+         <Id>990e124a-e4ba-4a5e-a40b-831dfd27a24e</Id>
+         <Visible>false</Visible>
+         <HelpDocumentType>image</HelpDocumentType>
+         <ParentIndex>1</ParentIndex>
+      </HelpTemplateDocument>
+      <HelpTemplateDocument Include="Logical Elements\HelpTemplate\Styles.css">
+         <Id>634c96b6-63b0-48ba-8a8f-e07b507b919b</Id>
+         <Visible>false</Visible>
+         <HelpDocumentType>stylesheet</HelpDocumentType>
+         <ParentIndex>2</ParentIndex>
+      </HelpTemplateDocument>
+      <HelpTemplateDocument Include="Logical Elements\HelpTemplate\TemplateFunction.htm">
+         <Id>6d90548d-5fcd-42c4-bc5a-ded95d3c9d14</Id>
+         <Visible>false</Visible>
+         <HelpDocumentType>page</HelpDocumentType>
+         <ParentIndex>3</ParentIndex>
+      </HelpTemplateDocument>
+      <HelpTemplateDocument Include="Logical Elements\HelpTemplate\TemplateFunctionBlock.htm">
+         <Id>e42f32e1-1734-4df4-8d74-af849ebc3f6a</Id>
+         <Visible>false</Visible>
+         <HelpDocumentType>page</HelpDocumentType>
+         <ParentIndex>4</ParentIndex>
+      </HelpTemplateDocument>
+      <HelpTemplateDocument Include="Logical Elements\HelpTemplate\TemplateOverview.htm">
+         <Id>d894b491-7063-424e-bd4b-d0da1bfe9ef7</Id>
+         <Visible>false</Visible>
+         <HelpDocumentType>page</HelpDocumentType>
+         <ParentIndex>5</ParentIndex>
+      </HelpTemplateDocument>
+   </ItemGroup>
+</Project>

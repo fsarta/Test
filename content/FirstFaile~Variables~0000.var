@@ -1,0 +1,7 @@
+{ CustomGroupDefinition('0f889eeb-4ec7-4556-bc95-0f8ce12736e6', '') }
+{ CustomGroupDefinition('c07521ba-ef25-422f-9312-43ce096fe0a1', 'VAR') }
+
+VAR
+    i : SINT { CustomGroupReference('c07521ba-ef25-422f-9312-43ce096fe0a1') } {Id('853e1b22-def5-4b7c-8a42-a97c60746efd')}; (*Job item scan index 1..4*)
+    iMax : SINT { CustomGroupReference('c07521ba-ef25-422f-9312-43ce096fe0a1') } {Id('14e7636c-5017-5197-9161-1ec87afdba4b')}; (*Clamped job item count 1..4*)
+END_VAR

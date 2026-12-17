@@ -1,0 +1,6 @@
+{ CustomGroupDefinition('bb4ad8c8-7bd3-44e0-b2d7-0cc85edfc103', '') }
+{ CustomGroupDefinition('19848ce4-0f0e-42d1-a2f1-0a8d775bac65', 'VAR') }
+
+VAR
+    i : SINT { CustomGroupReference('19848ce4-0f0e-42d1-a2f1-0a8d775bac65') } {Id('7db38283-6100-430c-8a61-8555491e0d48')}; (*Tool loop index 1..4*)
+END_VAR

@@ -1,0 +1,7 @@
+{ CustomGroupDefinition('d07858ca-5ec4-49a7-b2bd-35ddb841c0bb', '') }
+{ CustomGroupDefinition('a6ec1379-d55b-472a-8cda-ae4fc27c9b3f', 'VAR_INPUT') }
+
+VAR_INPUT
+    stVi : ST_SP_VisionItem { CustomGroupReference('a6ec1379-d55b-472a-8cda-ae4fc27c9b3f') } {Id('00aadcf9-d154-4fb3-9142-e0263294854a')}; (*Simulated vision item*)
+    iFeed : SINT { CustomGroupReference('a6ec1379-d55b-472a-8cda-ae4fc27c9b3f') } {Id('ea49bbf1-b9ee-46b4-8f3d-b3e5b2370799')}; (*Target feed index 1..8*)
+END_VAR

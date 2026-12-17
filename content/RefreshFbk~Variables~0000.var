@@ -1,0 +1,7 @@
+{ CustomGroupDefinition('b2b22c11-001b-4ebd-80b2-d4adb5bc4c4a', '') }
+{ CustomGroupDefinition('57a66910-e85e-4b14-a7a7-117a4823e728', 'VAR') }
+
+VAR
+    i : SINT { CustomGroupReference('57a66910-e85e-4b14-a7a7-117a4823e728') } {Id('91131a8a-ced7-4d3d-9aac-38de608edb43')}; (*Tool loop index 1..4*)
+    uiCh : UINT { CustomGroupReference('57a66910-e85e-4b14-a7a7-117a4823e728') } {Id('06c7b18b-1486-5f13-a788-95700f519b73')}; (*Resolved feedback channel*)
+END_VAR

@@ -1,0 +1,623 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<content>
+  <file_system name="Safety" id="Safety~0000" />
+  <file name="StorageProperties.xml" id="StorageProperties~0000.xml" />
+  <file name="StorageContent.xml" id="StorageContent~0000.xml" />
+  <folder name="PROJECT">
+    <file name="PROJECT.proj" id="PROJECT~PROJECT~0000.proj" />
+    <folder name="Hardware">
+      <file name="4afbfc37-8e90-4b34-9969-42f4a2e1e21d.DataLink" id="Hardware~4afbfc37-8e~0000.DataLink" />
+      <file name="4afbfc37-8e90-4b34-9969-42f4a2e1e21d.projset" id="Hardware~4afbfc37-8e~0001.projset" />
+      <file name="4afbfc37-8e90-4b34-9969-42f4a2e1e21d.Transport" id="Hardware~4afbfc37-8e~0002.Transport" />
+      <file name="Description.en.html" id="Hardware~Description~0000.html" />
+      <file name="VersionHistory.usermeta" id="Hardware~VersionHist~0000.usermeta" />
+      <folder name="CFG_3CB7D1678E0548D09CF547F5AB01A197">
+        <file name="DataList.dl" id="CFG_3CB7D16~DataList~0000.dl" />
+        <file name="eafc8c38-2832-478e-bf93-c23ca5310083.ds" id="CFG_3CB7D~eafc8c38-2~0000.ds" />
+        <file name="EtherCATAcontisData.ecc" id="CFG_3CB7D~EtherCATAc~0000.ecc" />
+        <file name="PlmConfiguration.plmc" id="CFG_3CB7D~PlmConfigu~0000.plmc" />
+        <folder name="EIP_Master">
+          <file name="Arp.Io.EthernetIPAdapter.acf.config" id="EIP_Maste~Arp.Io.Eth~0000.config" />
+          <file name="eafc8c38-2832-478e-bf93-c23ca5310083.L7_7_EIP_Master.station" id="EIP_Maste~eafc8c38-2~0000.station" />
+        </folder>
+        <folder name="ETHERCAT_Master">
+          <file name="eafc8c38-2832-478e-bf93-c23ca5310083.L7_ecat_ETHERCAT_Master.station" id="ETHERCAT_~eafc8c38-2~0000.station" />
+        </folder>
+        <folder name="FMK_Master">
+          <file name="Arp.Services.FMK.acf.config" id="FMK_Maste~Arp.Servic~0000.config" />
+        </folder>
+        <folder name="MotionGroups_Master">
+          <file name="eafc8c38-2832-478e-bf93-c23ca5310083.L7_mcg_MotionGroups_Master.station" id="MotionGro~eafc8c38-2~0000.station" />
+        </folder>
+        <folder name="PLCnext">
+          <file name="EsmConfiguration.esmc" id="PLCnext~EsmConfigura~0000.esmc" />
+        </folder>
+        <folder name="PN_Master">
+          <file name="Arp.Io.PnC.acf.config" id="PN_Master~Arp.Io.PnC~0000.config" />
+          <file name="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4_InterfaceListDocument.station" id="PN_Master~eafc8c38-2~0000.station" />
+          <file name="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4_PN_Master.station" id="PN_Master~eafc8c38-2~0001.station" />
+        </folder>
+        <folder name="RES_DE48841745634CC3B85BA13FDDDB0C2A">
+          <file name="Arp.Services.SpnsProxy.acf.config" id="RES_DE488~Arp.Servic~0000.config" />
+          <file name="DataList.dlr4svar" id="RES_DE48841~DataList~0000.dlr4svar" />
+          <file name="IOConfiguration.ioc" id="RES_DE488~IOConfigur~0000.ioc" />
+          <file name="ResourceSettings.set" id="RES_DE488~ResourceSe~0000.set" />
+        </folder>
+        <folder name="RES_F24BD8D50A414E6DAD59FF731CBFBD34">
+          <file name="Arp.Plc.Eclr.acf.config" id="RES_F24BD~Arp.Plc.Ec~0000.config" />
+          <file name="DataList.dlr4var" id="RES_F24BD8D~DataList~0000.dlr4var" />
+          <file name="GlobalVariables.var" id="RES_F24BD~GlobalVari~0000.var" />
+          <file name="IOConfiguration.ioc" id="RES_F24BD~IOConfigur~0000.ioc" />
+          <file name="ResourceSettings.set" id="RES_F24BD~ResourceSe~0000.set" />
+        </folder>
+        <folder name="SliceBus_Master">
+          <file name="Arp.Io.SliceBus.acf.config" id="SliceBus_~Arp.Io.Sli~0000.config" />
+          <file name="eafc8c38-2832-478e-bf93-c23ca5310083.L7_SliceBus_SliceBus_Master.station" id="SliceBus_~eafc8c38-2~0000.station" />
+        </folder>
+        <folder name="YasHmi_Master">
+          <file name="Arp.Services.Ehmi.acf.config" id="YasHmi_Ma~Arp.Servic~0000.config" />
+          <file name="DataList.dlr4yashmi" id="YasHmi_Mast~DataList~0000.dlr4yashmi" />
+          <file name="eafc8c38-2832-478e-bf93-c23ca5310083.L7_yashmi_YasHmi_Master.station" id="YasHmi_Ma~eafc8c38-2~0000.station" />
+        </folder>
+        <folder name="ComponentTypes">
+          <folder name="Arp.Io.EthernetIP.ControllerComponent">
+            <file name="Arp.Io.EthernetIP.libmeta" id="Arp.Io.Et~Arp.Io.Eth~0000.libmeta" />
+            <file name="ControllerComponent.compmeta" id="Arp.Io.Et~Controller~0000.compmeta" />
+          </folder>
+          <folder name="Arp.Io.Pn.ControllerComponent">
+            <file name="Arp.Io.Pn.libmeta" id="Arp.Io.Pn.~Arp.Io.Pn~0000.libmeta" />
+            <file name="ControllerComponent.compmeta" id="Arp.Io.Pn~Controller~0000.compmeta" />
+          </folder>
+          <folder name="Arp.Io.SliceBus.Arp.Io.SliceBus.ControllerComponent">
+            <file name="Arp.Io.SliceBus.ControllerComponent.compmeta" id="Arp.Io.Sl~Arp.Io.Sli~0000.compmeta" />
+            <file name="Arp.Io.SliceBus.libmeta" id="Arp.Io.Sl~Arp.Io.Sli~0001.libmeta" />
+          </folder>
+          <folder name="Arp.Plc.Eclr.EclrComponent">
+            <file name="Arp.Plc.Eclr.libmeta" id="Arp.Plc.E~Arp.Plc.Ec~0000.libmeta" />
+            <file name="EclrComponent.compmeta" id="Arp.Plc.E~EclrCompon~0000.compmeta" />
+          </folder>
+          <folder name="Arp.Plc.Ehmi.EhmiComponent">
+            <file name="Arp.Plc.Ehmi.libmeta" id="Arp.Plc.E~Arp.Plc.Eh~0000.libmeta" />
+            <file name="EhmiComponent.compmeta" id="Arp.Plc.E~EhmiCompon~0000.compmeta" />
+          </folder>
+          <folder name="Arp.Services.FMK.ControllerComponent">
+            <file name="Arp.Services.FMK.libmeta" id="Arp.Servi~Arp.Servic~0000.libmeta" />
+            <file name="ControllerComponent.compmeta" id="Arp.Servi~Controller~0000.compmeta" />
+          </folder>
+          <folder name="SpnsProxy.Arp.Services.SpnsProxy">
+            <file name="Arp.Services.SpnsProxy.compmeta" id="SpnsProxy~Arp.Servic~0000.compmeta" />
+            <file name="SpnsProxy.libmeta" id="SpnsProxy.~SpnsProxy~0000.libmeta" />
+            <file name="SpnsProxyProgram.progmeta" id="SpnsProxy~SpnsProxyP~0000.progmeta" />
+          </folder>
+        </folder>
+      </folder>
+    </folder>
+    <folder name="Logical Elements">
+      <file name="DataTypes.dt" id="Logical El~DataTypes~0000.dt" />
+      <file name="GeneratedDataTypes.dt" id="Logical E~GeneratedD~0000.dt" />
+      <file name="DUT - ST_SP_RobotTypes.dt" id="Logical E~DUT - ST_S~0000.dt" />
+      <file name="DUT - ST_SP_VisionTypes.dt" id="Logical E~DUT - ST_S~0001.dt" />
+      <folder name="HelpTemplate">
+        <file name="collapse_toggle.png" id="HelpTempl~collapse_t~0000.png" />
+        <file name="image.png" id="HelpTemplate~image~0000.png" />
+        <file name="Styles.css" id="HelpTemplate~Styles~0000.css" />
+        <file name="TemplateFunction.htm" id="HelpTempl~TemplateFu~0000.htm" />
+        <file name="TemplateFunctionBlock.htm" id="HelpTempl~TemplateFu~0001.htm" />
+        <file name="TemplateOverview.htm" id="HelpTempl~TemplateOv~0000.htm" />
+      </folder>
+      <folder name="Cyclic">
+        <folder name="HMI.pou">
+          <file name="Description.html" id="HMI.pou~Description~0000.html" />
+          <file name="Description.rtf" id="HMI.pou~Description~0001.rtf" />
+          <file name="Metadata.meta" id="HMI.pou~Metadata~0000.meta" />
+          <file name="User.locres" id="HMI.pou~User~0000.locres" />
+          <file name="Variables.var" id="HMI.pou~Variables~0000.var" />
+          <file name="Variables.var.locres" id="HMI.pou~Variables.va~0000.locres" />
+          <file name="VersionHistory.usermeta" id="HMI.pou~VersionHisto~0000.usermeta" />
+        </folder>
+        <folder name="IO.pou">
+          <file name="Description.html" id="IO.pou~Description~0000.html" />
+          <file name="Description.rtf" id="IO.pou~Description~0001.rtf" />
+          <file name="Metadata.meta" id="IO.pou~Metadata~0000.meta" />
+          <file name="User.locres" id="IO.pou~User~0000.locres" />
+          <file name="Variables.var" id="IO.pou~Variables~0000.var" />
+          <file name="Variables.var.locres" id="IO.pou~Variables.var~0000.locres" />
+          <file name="VersionHistory.usermeta" id="IO.pou~VersionHistor~0000.usermeta" />
+        </folder>
+        <folder name="Main.pou">
+          <file name="Description.html" id="Main.pou~Description~0000.html" />
+          <file name="Description.rtf" id="Main.pou~Description~0001.rtf" />
+          <file name="Metadata.meta" id="Main.pou~Metadata~0000.meta" />
+          <file name="Resources.locreslst" id="Main.pou~Resources~0000.locreslst" />
+          <file name="User.locres" id="Main.pou~User~0000.locres" />
+          <file name="Variables.var" id="Main.pou~Variables~0000.var" />
+          <file name="Variables.var.locres" id="Main.pou~Variables.v~0000.locres" />
+          <file name="VersionHistory.usermeta" id="Main.pou~VersionHist~0000.usermeta" />
+        </folder>
+        <folder name="PRG_SP_TaskMain.pou">
+          <file name="Metadata.meta" id="PRG_SP_Task~Metadata~0000.meta" />
+          <file name="Variables.var" id="PRG_SP_Tas~Variables~0000.var" />
+          <file name="VersionHistory.usermeta" id="PRG_SP_Ta~VersionHis~0000.usermeta" />
+          <file name="Description.html" id="PRG_SP_Ta~Descriptio~0000.html" />
+          <file name="Description.rtf" id="PRG_SP_Ta~Descriptio~0001.rtf" />
+          <file name="Variables.var.locres" id="PRG_SP_Ta~Variables.~0000.locres" />
+          <file name="Code.st" id="PRG_SP_TaskMain~Code~0000.st" />
+        </folder>
+      </folder>
+      <folder name="Initialize">
+        <folder name="InitColdStart.pou">
+          <file name="Description.html" id="InitColdS~Descriptio~0000.html" />
+          <file name="Description.rtf" id="InitColdS~Descriptio~0001.rtf" />
+          <file name="Metadata.meta" id="InitColdSta~Metadata~0000.meta" />
+          <file name="User.locres" id="InitColdStart.p~User~0000.locres" />
+          <file name="Variables.var" id="InitColdSt~Variables~0000.var" />
+          <file name="Variables.var.locres" id="InitColdS~Variables.~0000.locres" />
+          <file name="VersionHistory.usermeta" id="InitColdS~VersionHis~0000.usermeta" />
+        </folder>
+        <folder name="InitWarmStart.pou">
+          <file name="Description.html" id="InitWarmS~Descriptio~0000.html" />
+          <file name="Description.rtf" id="InitWarmS~Descriptio~0001.rtf" />
+          <file name="Metadata.meta" id="InitWarmSta~Metadata~0000.meta" />
+          <file name="User.locres" id="InitWarmStart.p~User~0000.locres" />
+          <file name="Variables.var" id="InitWarmSt~Variables~0000.var" />
+          <file name="Variables.var.locres" id="InitWarmS~Variables.~0000.locres" />
+          <file name="VersionHistory.usermeta" id="InitWarmS~VersionHis~0000.usermeta" />
+        </folder>
+      </folder>
+      <folder name="04_Vision">
+        <folder name="FB_SP_Socket.pou">
+          <file name="Metadata.meta" id="FB_SP_Socke~Metadata~0000.meta" />
+          <file name="Variables.var" id="FB_SP_Sock~Variables~0000.var" />
+          <file name="VersionHistory.usermeta" id="FB_SP_Soc~VersionHis~0000.usermeta" />
+          <file name="Description.html" id="FB_SP_Soc~Descriptio~0000.html" />
+          <file name="Description.rtf" id="FB_SP_Soc~Descriptio~0001.rtf" />
+          <file name="Variables.var.locres" id="FB_SP_Soc~Variables.~0000.locres" />
+          <file name="Code.st" id="FB_SP_Socket.po~Code~0000.st" />
+          <folder name="PollRx.method">
+            <file name="Metadata.meta" id="PollRx.meth~Metadata~0000.meta" />
+            <file name="Variables.var" id="PollRx.met~Variables~0000.var" />
+            <file name="Code.st" id="PollRx.method~Code~0000.st" />
+          </folder>
+          <folder name="RxCount.method">
+            <file name="Metadata.meta" id="RxCount.met~Metadata~0000.meta" />
+            <file name="Variables.var" id="RxCount.me~Variables~0000.var" />
+            <file name="Code.st" id="RxCount.method~Code~0000.st" />
+          </folder>
+          <folder name="RxOverflow.method">
+            <file name="Metadata.meta" id="RxOverflow.~Metadata~0000.meta" />
+            <file name="Variables.var" id="RxOverflow~Variables~0000.var" />
+            <file name="Code.st" id="RxOverflow.meth~Code~0000.st" />
+          </folder>
+          <folder name="TakeRx.method">
+            <file name="Metadata.meta" id="TakeRx.meth~Metadata~0000.meta" />
+            <file name="Variables.var" id="TakeRx.met~Variables~0000.var" />
+            <file name="Code.st" id="TakeRx.method~Code~0000.st" />
+          </folder>
+        </folder>
+        <folder name="FB_SP_DrvAscii.pou">
+          <file name="Metadata.meta" id="FB_SP_DrvAs~Metadata~0000.meta" />
+          <file name="Variables.var" id="FB_SP_DrvA~Variables~0000.var" />
+          <file name="VersionHistory.usermeta" id="FB_SP_Drv~VersionHis~0000.usermeta" />
+          <file name="Description.html" id="FB_SP_Drv~Descriptio~0000.html" />
+          <file name="Description.rtf" id="FB_SP_Drv~Descriptio~0001.rtf" />
+          <file name="Variables.var.locres" id="FB_SP_Drv~Variables.~0000.locres" />
+          <file name="Code.st" id="FB_SP_DrvAscii.~Code~0000.st" />
+          <folder name="Configure.method">
+            <file name="Metadata.meta" id="Configure.m~Metadata~0000.meta" />
+            <file name="Variables.var" id="Configure.~Variables~0000.var" />
+            <file name="Code.st" id="Configure.metho~Code~0000.st" />
+          </folder>
+          <folder name="ClearItems.method">
+            <file name="Metadata.meta" id="ClearItems.~Metadata~0000.meta" />
+            <file name="Variables.var" id="ClearItems~Variables~0000.var" />
+            <file name="Code.st" id="ClearItems.meth~Code~0000.st" />
+          </folder>
+          <folder name="GetItem.method">
+            <file name="Metadata.meta" id="GetItem.met~Metadata~0000.meta" />
+            <file name="Variables.var" id="GetItem.me~Variables~0000.var" />
+            <file name="Code.st" id="GetItem.method~Code~0000.st" />
+          </folder>
+          <folder name="m_ParseFields.method">
+            <file name="Metadata.meta" id="m_ParseFiel~Metadata~0000.meta" />
+            <file name="Variables.var" id="m_ParseFie~Variables~0000.var" />
+            <file name="Code.st" id="m_ParseFields.m~Code~0000.st" />
+          </folder>
+          <folder name="m_ParseLine.method">
+            <file name="Metadata.meta" id="m_ParseLine~Metadata~0000.meta" />
+            <file name="Variables.var" id="m_ParseLin~Variables~0000.var" />
+            <file name="Code.st" id="m_ParseLine.met~Code~0000.st" />
+          </folder>
+          <folder name="RespComplete.method">
+            <file name="Metadata.meta" id="RespComplet~Metadata~0000.meta" />
+            <file name="Variables.var" id="RespComple~Variables~0000.var" />
+            <file name="Code.st" id="RespComplete.me~Code~0000.st" />
+          </folder>
+          <folder name="BuildTrig.method">
+            <file name="Metadata.meta" id="BuildTrig.m~Metadata~0000.meta" />
+            <file name="Variables.var" id="BuildTrig.~Variables~0000.var" />
+            <file name="Code.st" id="BuildTrig.metho~Code~0000.st" />
+          </folder>
+        </folder>
+        <folder name="FB_SP_VisionCam.pou">
+          <file name="Metadata.meta" id="FB_SP_Visio~Metadata~0000.meta" />
+          <file name="Variables.var" id="FB_SP_Visi~Variables~0000.var" />
+          <file name="VersionHistory.usermeta" id="FB_SP_Vis~VersionHis~0000.usermeta" />
+          <file name="Description.html" id="FB_SP_Vis~Descriptio~0000.html" />
+          <file name="Description.rtf" id="FB_SP_Vis~Descriptio~0001.rtf" />
+          <file name="Variables.var.locres" id="FB_SP_Vis~Variables.~0000.locres" />
+          <file name="Code.st" id="FB_SP_VisionCam~Code~0000.st" />
+          <folder name="Configure.method">
+            <file name="Metadata.meta" id="Configure.m~Metadata~0001.meta" />
+            <file name="Variables.var" id="Configure.~Variables~0001.var" />
+            <file name="Code.st" id="Configure.metho~Code~0001.st" />
+          </folder>
+          <folder name="TriggerNow.method">
+            <file name="Metadata.meta" id="TriggerNow.~Metadata~0000.meta" />
+            <file name="Variables.var" id="TriggerNow~Variables~0000.var" />
+            <file name="Code.st" id="TriggerNow.meth~Code~0000.st" />
+          </folder>
+          <folder name="InjectItem.method">
+            <file name="Metadata.meta" id="InjectItem.~Metadata~0000.meta" />
+            <file name="Variables.var" id="InjectItem~Variables~0000.var" />
+            <file name="Code.st" id="InjectItem.meth~Code~0000.st" />
+          </folder>
+          <folder name="GetNextItem.method">
+            <file name="Metadata.meta" id="GetNextItem~Metadata~0000.meta" />
+            <file name="Variables.var" id="GetNextIte~Variables~0000.var" />
+            <file name="Code.st" id="GetNextItem.met~Code~0000.st" />
+          </folder>
+          <folder name="HarvestFromDrv.method">
+            <file name="Metadata.meta" id="HarvestFrom~Metadata~0000.meta" />
+            <file name="Variables.var" id="HarvestFro~Variables~0000.var" />
+            <file name="Code.st" id="HarvestFromDrv.~Code~0000.st" />
+          </folder>
+          <folder name="Fire.method">
+            <file name="Metadata.meta" id="Fire.method~Metadata~0000.meta" />
+            <file name="Variables.var" id="Fire.metho~Variables~0000.var" />
+            <file name="Code.st" id="Fire.method~Code~0000.st" />
+          </folder>
+          <folder name="PolicyEngine.method">
+            <file name="Metadata.meta" id="PolicyEngin~Metadata~0000.meta" />
+            <file name="Variables.var" id="PolicyEngi~Variables~0000.var" />
+            <file name="Code.st" id="PolicyEngine.me~Code~0000.st" />
+          </folder>
+          <folder name="ResetPolicy.method">
+            <file name="Metadata.meta" id="ResetPolicy~Metadata~0000.meta" />
+            <file name="Variables.var" id="ResetPolic~Variables~0000.var" />
+            <file name="Code.st" id="ResetPolicy.met~Code~0000.st" />
+          </folder>
+        </folder>
+        <folder name="FUN_SP_CamPreset.pou">
+          <file name="Metadata.meta" id="FUN_SP_CamP~Metadata~0000.meta" />
+          <file name="Variables.var" id="FUN_SP_Cam~Variables~0000.var" />
+          <file name="VersionHistory.usermeta" id="FUN_SP_Ca~VersionHis~0000.usermeta" />
+          <file name="Description.html" id="FUN_SP_Ca~Descriptio~0000.html" />
+          <file name="Description.rtf" id="FUN_SP_Ca~Descriptio~0001.rtf" />
+          <file name="Code.st" id="FUN_SP_CamPrese~Code~0000.st" />
+          <file name="Variables.var.locres" id="FUN_SP_Ca~Variables.~0000.locres" />
+        </folder>
+        <folder name="FB_SP_DrvGeneric.pou">
+          <file name="Metadata.meta" id="FB_SP_DrvGe~Metadata~0000.meta" />
+          <file name="Variables.var" id="FB_SP_DrvG~Variables~0000.var" />
+          <file name="VersionHistory.usermeta" id="FB_SP_Drv~VersionHis~0001.usermeta" />
+          <file name="Description.html" id="FB_SP_Drv~Descriptio~0002.html" />
+          <file name="Description.rtf" id="FB_SP_Drv~Descriptio~0003.rtf" />
+          <file name="Variables.var.locres" id="FB_SP_Drv~Variables.~0001.locres" />
+          <file name="Code.st" id="FB_SP_DrvGeneri~Code~0000.st" />
+          <folder name="ClearItems.method">
+            <file name="Metadata.meta" id="ClearItems.~Metadata~0001.meta" />
+            <file name="Variables.var" id="ClearItems~Variables~0001.var" />
+            <file name="Code.st" id="ClearItems.meth~Code~0001.st" />
+          </folder>
+          <folder name="GetItem.method">
+            <file name="Metadata.meta" id="GetItem.met~Metadata~0001.meta" />
+            <file name="Variables.var" id="GetItem.me~Variables~0001.var" />
+            <file name="Code.st" id="GetItem.method~Code~0001.st" />
+          </folder>
+          <folder name="Configure.method">
+            <file name="Metadata.meta" id="Configure.m~Metadata~0002.meta" />
+            <file name="Variables.var" id="Configure.~Variables~0002.var" />
+            <file name="Code.st" id="Configure.metho~Code~0002.st" />
+          </folder>
+        </folder>
+        <folder name="FB_SP_DrvCognex.pou">
+          <file name="Metadata.meta" id="FB_SP_DrvCo~Metadata~0000.meta" />
+          <file name="Variables.var" id="FB_SP_DrvC~Variables~0000.var" />
+          <file name="VersionHistory.usermeta" id="FB_SP_Drv~VersionHis~0002.usermeta" />
+          <file name="Description.html" id="FB_SP_Drv~Descriptio~0004.html" />
+          <file name="Description.rtf" id="FB_SP_Drv~Descriptio~0005.rtf" />
+          <file name="Variables.var.locres" id="FB_SP_Drv~Variables.~0002.locres" />
+          <file name="Code.st" id="FB_SP_DrvCognex~Code~0000.st" />
+          <folder name="ClearItems.method">
+            <file name="Metadata.meta" id="ClearItems.~Metadata~0002.meta" />
+            <file name="Variables.var" id="ClearItems~Variables~0002.var" />
+            <file name="Code.st" id="ClearItems.meth~Code~0002.st" />
+          </folder>
+          <folder name="GetItem.method">
+            <file name="Metadata.meta" id="GetItem.met~Metadata~0002.meta" />
+            <file name="Variables.var" id="GetItem.me~Variables~0002.var" />
+            <file name="Code.st" id="GetItem.method~Code~0002.st" />
+          </folder>
+          <folder name="Configure.method">
+            <file name="Metadata.meta" id="Configure.m~Metadata~0003.meta" />
+            <file name="Variables.var" id="Configure.~Variables~0003.var" />
+            <file name="Code.st" id="Configure.metho~Code~0003.st" />
+          </folder>
+        </folder>
+        <folder name="FB_SP_DrvKeyence.pou">
+          <file name="Metadata.meta" id="FB_SP_DrvKe~Metadata~0000.meta" />
+          <file name="Variables.var" id="FB_SP_DrvK~Variables~0000.var" />
+          <file name="VersionHistory.usermeta" id="FB_SP_Drv~VersionHis~0003.usermeta" />
+          <file name="Description.html" id="FB_SP_Drv~Descriptio~0006.html" />
+          <file name="Description.rtf" id="FB_SP_Drv~Descriptio~0007.rtf" />
+          <file name="Variables.var.locres" id="FB_SP_Drv~Variables.~0003.locres" />
+          <file name="Code.st" id="FB_SP_DrvKeyenc~Code~0000.st" />
+          <folder name="ClearItems.method">
+            <file name="Metadata.meta" id="ClearItems.~Metadata~0003.meta" />
+            <file name="Variables.var" id="ClearItems~Variables~0003.var" />
+            <file name="Code.st" id="ClearItems.meth~Code~0003.st" />
+          </folder>
+          <folder name="GetItem.method">
+            <file name="Metadata.meta" id="GetItem.met~Metadata~0003.meta" />
+            <file name="Variables.var" id="GetItem.me~Variables~0003.var" />
+            <file name="Code.st" id="GetItem.method~Code~0003.st" />
+          </folder>
+          <folder name="Configure.method">
+            <file name="Metadata.meta" id="Configure.m~Metadata~0004.meta" />
+            <file name="Variables.var" id="Configure.~Variables~0004.var" />
+            <file name="Code.st" id="Configure.metho~Code~0004.st" />
+          </folder>
+        </folder>
+      </folder>
+      <folder name="08_Robot">
+        <folder name="FB_SP_RobMotion.pou">
+          <file name="Metadata.meta" id="FB_SP_RobMo~Metadata~0000.meta" />
+          <file name="Variables.var" id="FB_SP_RobM~Variables~0000.var" />
+          <file name="VersionHistory.usermeta" id="FB_SP_Rob~VersionHis~0000.usermeta" />
+          <file name="Description.html" id="FB_SP_Rob~Descriptio~0000.html" />
+          <file name="Description.rtf" id="FB_SP_Rob~Descriptio~0001.rtf" />
+          <file name="Variables.var.locres" id="FB_SP_Rob~Variables.~0000.locres" />
+          <file name="Code.st" id="FB_SP_RobMotion~Code~0000.st" />
+          <folder name="SimBody.method">
+            <file name="Metadata.meta" id="SimBody.met~Metadata~0000.meta" />
+            <file name="Variables.var" id="SimBody.me~Variables~0000.var" />
+            <file name="Code.st" id="SimBody.method~Code~0000.st" />
+          </folder>
+        </folder>
+        <folder name="FB_SP_Robot.pou">
+          <file name="Metadata.meta" id="FB_SP_Robot~Metadata~0000.meta" />
+          <file name="Variables.var" id="FB_SP_Robo~Variables~0000.var" />
+          <file name="VersionHistory.usermeta" id="FB_SP_Rob~VersionHis~0001.usermeta" />
+          <file name="Description.html" id="FB_SP_Rob~Descriptio~0002.html" />
+          <file name="Description.rtf" id="FB_SP_Rob~Descriptio~0003.rtf" />
+          <file name="Variables.var.locres" id="FB_SP_Rob~Variables.~0001.locres" />
+          <file name="Code.st" id="FB_SP_Robot.pou~Code~0000.st" />
+          <folder name="Publish.method">
+            <file name="Metadata.meta" id="Publish.met~Metadata~0000.meta" />
+            <file name="Variables.var" id="Publish.me~Variables~0000.var" />
+            <file name="Code.st" id="Publish.method~Code~0000.st" />
+          </folder>
+          <folder name="FirstFailedPlace.method">
+            <file name="Metadata.meta" id="FirstFailed~Metadata~0000.meta" />
+            <file name="Variables.var" id="FirstFaile~Variables~0000.var" />
+            <file name="Code.st" id="FirstFailedPlac~Code~0000.st" />
+          </folder>
+          <folder name="Fsm.method">
+            <file name="Metadata.meta" id="Fsm.method~Metadata~0000.meta" />
+            <file name="Variables.var" id="Fsm.method~Variables~0000.var" />
+            <file name="Code.st" id="Fsm.method~Code~0000.st" />
+          </folder>
+          <folder name="CupHolding.method">
+            <file name="Metadata.meta" id="CupHolding.~Metadata~0000.meta" />
+            <file name="Variables.var" id="CupHolding~Variables~0000.var" />
+            <file name="Code.st" id="CupHolding.meth~Code~0000.st" />
+          </folder>
+          <folder name="SyncPlaceTry.method">
+            <file name="Metadata.meta" id="SyncPlaceTr~Metadata~0000.meta" />
+            <file name="Variables.var" id="SyncPlaceT~Variables~0000.var" />
+            <file name="Code.st" id="SyncPlaceTry.me~Code~0000.st" />
+          </folder>
+          <folder name="SyncPickPending.method">
+            <file name="Metadata.meta" id="SyncPickPen~Metadata~0000.meta" />
+            <file name="Variables.var" id="SyncPickPe~Variables~0000.var" />
+            <file name="Code.st" id="SyncPickPending~Code~0000.st" />
+          </folder>
+          <folder name="CompSyncPlaceTargets.method">
+            <file name="Metadata.meta" id="CompSyncPla~Metadata~0000.meta" />
+            <file name="Variables.var" id="CompSyncPl~Variables~0000.var" />
+            <file name="Code.st" id="CompSyncPlaceTa~Code~0000.st" />
+          </folder>
+          <folder name="CompSyncPickTargets.method">
+            <file name="Metadata.meta" id="CompSyncPic~Metadata~0000.meta" />
+            <file name="Variables.var" id="CompSyncPi~Variables~0000.var" />
+            <file name="Code.st" id="CompSyncPickTar~Code~0000.st" />
+          </folder>
+          <folder name="CloseJob.method">
+            <file name="Metadata.meta" id="CloseJob.me~Metadata~0000.meta" />
+            <file name="Variables.var" id="CloseJob.m~Variables~0000.var" />
+            <file name="Code.st" id="CloseJob.method~Code~0000.st" />
+          </folder>
+          <folder name="AdvancePlaceItem.method">
+            <file name="Metadata.meta" id="AdvancePlac~Metadata~0000.meta" />
+            <file name="Variables.var" id="AdvancePla~Variables~0000.var" />
+            <file name="Code.st" id="AdvancePlaceIte~Code~0000.st" />
+          </folder>
+          <folder name="AdvancePickItem.method">
+            <file name="Metadata.meta" id="AdvancePick~Metadata~0000.meta" />
+            <file name="Variables.var" id="AdvancePic~Variables~0000.var" />
+            <file name="Code.st" id="AdvancePickItem~Code~0000.st" />
+          </folder>
+          <folder name="CompPlaceTargets.method">
+            <file name="Metadata.meta" id="CompPlaceTa~Metadata~0000.meta" />
+            <file name="Variables.var" id="CompPlaceT~Variables~0000.var" />
+            <file name="Code.st" id="CompPlaceTarget~Code~0000.st" />
+          </folder>
+          <folder name="CompPickTargets.method">
+            <file name="Metadata.meta" id="CompPickTar~Metadata~0000.meta" />
+            <file name="Variables.var" id="CompPickTa~Variables~0000.var" />
+            <file name="Code.st" id="CompPickTargets~Code~0000.st" />
+          </folder>
+          <folder name="LoadOff.method">
+            <file name="Metadata.meta" id="LoadOff.met~Metadata~0000.meta" />
+            <file name="Variables.var" id="LoadOff.me~Variables~0000.var" />
+            <file name="Code.st" id="LoadOff.method~Code~0000.st" />
+          </folder>
+          <folder name="CupPose.method">
+            <file name="Metadata.meta" id="CupPose.met~Metadata~0000.meta" />
+            <file name="Variables.var" id="CupPose.me~Variables~0000.var" />
+            <file name="Code.st" id="CupPose.method~Code~0000.st" />
+          </folder>
+          <folder name="MvTo.method">
+            <file name="Metadata.meta" id="MvTo.method~Metadata~0000.meta" />
+            <file name="Variables.var" id="MvTo.metho~Variables~0000.var" />
+            <file name="Code.st" id="MvTo.method~Code~0000.st" />
+          </folder>
+          <folder name="LatchCmds.method">
+            <file name="Metadata.meta" id="LatchCmds.m~Metadata~0000.meta" />
+            <file name="Variables.var" id="LatchCmds.~Variables~0000.var" />
+            <file name="Code.st" id="LatchCmds.metho~Code~0000.st" />
+          </folder>
+          <folder name="MvToBelt.method">
+            <file name="Metadata.meta" id="MvToBelt.me~Metadata~0000.meta" />
+            <file name="Variables.var" id="MvToBelt.m~Variables~0000.var" />
+            <file name="Code.st" id="MvToBelt.method~Code~0000.st" />
+          </folder>
+          <folder name="CompBeltTargets.method">
+            <file name="Metadata.meta" id="CompBeltTar~Metadata~0000.meta" />
+            <file name="Variables.var" id="CompBeltTa~Variables~0000.var" />
+            <file name="Code.st" id="CompBeltTargets~Code~0000.st" />
+          </folder>
+          <folder name="SetBeltFrames.method">
+            <file name="Metadata.meta" id="SetBeltFram~Metadata~0000.meta" />
+            <file name="Variables.var" id="SetBeltFra~Variables~0000.var" />
+            <file name="Code.st" id="SetBeltFrames.m~Code~0000.st" />
+          </folder>
+          <folder name="EnterFault.method">
+            <file name="Metadata.meta" id="EnterFault.~Metadata~0000.meta" />
+            <file name="Variables.var" id="EnterFault~Variables~0000.var" />
+            <file name="Code.st" id="EnterFault.meth~Code~0000.st" />
+          </folder>
+          <folder name="ClearFault.method">
+            <file name="Metadata.meta" id="ClearFault.~Metadata~0000.meta" />
+            <file name="Variables.var" id="ClearFault~Variables~0000.var" />
+            <file name="Code.st" id="ClearFault.meth~Code~0000.st" />
+          </folder>
+          <folder name="MarkFault.method">
+            <file name="Metadata.meta" id="MarkFault.m~Metadata~0000.meta" />
+            <file name="Variables.var" id="MarkFault.~Variables~0000.var" />
+            <file name="Code.st" id="MarkFault.metho~Code~0000.st" />
+          </folder>
+          <folder name="CancelJob.method">
+            <file name="Metadata.meta" id="CancelJob.m~Metadata~0000.meta" />
+            <file name="Variables.var" id="CancelJob.~Variables~0000.var" />
+            <file name="Code.st" id="CancelJob.metho~Code~0000.st" />
+          </folder>
+          <folder name="OfferJob.method">
+            <file name="Metadata.meta" id="OfferJob.me~Metadata~0000.meta" />
+            <file name="Variables.var" id="OfferJob.m~Variables~0000.var" />
+            <file name="Code.st" id="OfferJob.method~Code~0000.st" />
+          </folder>
+          <folder name="Configure.method">
+            <file name="Metadata.meta" id="Configure.m~Metadata~0005.meta" />
+            <file name="Variables.var" id="Configure.~Variables~0005.var" />
+            <file name="Code.st" id="Configure.metho~Code~0005.st" />
+          </folder>
+        </folder>
+        <folder name="FB_SP_ToolCtl.pou">
+          <file name="Metadata.meta" id="FB_SP_ToolC~Metadata~0000.meta" />
+          <file name="Variables.var" id="FB_SP_Tool~Variables~0000.var" />
+          <file name="VersionHistory.usermeta" id="FB_SP_Too~VersionHis~0000.usermeta" />
+          <file name="Description.html" id="FB_SP_Too~Descriptio~0000.html" />
+          <file name="Description.rtf" id="FB_SP_Too~Descriptio~0001.rtf" />
+          <file name="Variables.var.locres" id="FB_SP_Too~Variables.~0000.locres" />
+          <file name="Code.st" id="FB_SP_ToolCtl.p~Code~0000.st" />
+          <folder name="ResetCounters.method">
+            <file name="Metadata.meta" id="ResetCounte~Metadata~0000.meta" />
+            <file name="Variables.var" id="ResetCount~Variables~0000.var" />
+            <file name="Code.st" id="ResetCounters.m~Code~0000.st" />
+          </folder>
+          <folder name="HoldingOf.method">
+            <file name="Metadata.meta" id="HoldingOf.m~Metadata~0000.meta" />
+            <file name="Variables.var" id="HoldingOf.~Variables~0000.var" />
+            <file name="Code.st" id="HoldingOf.metho~Code~0000.st" />
+          </folder>
+          <folder name="CaptureCups.method">
+            <file name="Metadata.meta" id="CaptureCups~Metadata~0000.meta" />
+            <file name="Variables.var" id="CaptureCup~Variables~0000.var" />
+            <file name="Code.st" id="CaptureCups.met~Code~0000.st" />
+          </folder>
+          <folder name="FbkCup.method">
+            <file name="Metadata.meta" id="FbkCup.meth~Metadata~0000.meta" />
+            <file name="Variables.var" id="FbkCup.met~Variables~0000.var" />
+            <file name="Code.st" id="FbkCup.method~Code~0000.st" />
+          </folder>
+          <folder name="RefreshFbk.method">
+            <file name="Metadata.meta" id="RefreshFbk.~Metadata~0000.meta" />
+            <file name="Variables.var" id="RefreshFbk~Variables~0000.var" />
+            <file name="Code.st" id="RefreshFbk.meth~Code~0000.st" />
+          </folder>
+          <folder name="AbortAll.method">
+            <file name="Metadata.meta" id="AbortAll.me~Metadata~0000.meta" />
+            <file name="Variables.var" id="AbortAll.m~Variables~0000.var" />
+            <file name="Code.st" id="AbortAll.method~Code~0000.st" />
+          </folder>
+          <folder name="PlaceStart.method">
+            <file name="Metadata.meta" id="PlaceStart.~Metadata~0000.meta" />
+            <file name="Variables.var" id="PlaceStart~Variables~0000.var" />
+            <file name="Code.st" id="PlaceStart.meth~Code~0000.st" />
+          </folder>
+          <folder name="GripSync.method">
+            <file name="Metadata.meta" id="GripSync.me~Metadata~0000.meta" />
+            <file name="Variables.var" id="GripSync.m~Variables~0000.var" />
+            <file name="Code.st" id="GripSync.method~Code~0000.st" />
+          </folder>
+          <folder name="GripStart.method">
+            <file name="Metadata.meta" id="GripStart.m~Metadata~0000.meta" />
+            <file name="Variables.var" id="GripStart.~Variables~0000.var" />
+            <file name="Code.st" id="GripStart.metho~Code~0000.st" />
+          </folder>
+          <folder name="FbkOk.method">
+            <file name="Metadata.meta" id="FbkOk.metho~Metadata~0000.meta" />
+            <file name="Variables.var" id="FbkOk.meth~Variables~0000.var" />
+            <file name="Code.st" id="FbkOk.method~Code~0000.st" />
+          </folder>
+          <folder name="WritePlace.method">
+            <file name="Metadata.meta" id="WritePlace.~Metadata~0000.meta" />
+            <file name="Variables.var" id="WritePlace~Variables~0000.var" />
+            <file name="Code.st" id="WritePlace.meth~Code~0000.st" />
+          </folder>
+          <folder name="WritePick.method">
+            <file name="Metadata.meta" id="WritePick.m~Metadata~0000.meta" />
+            <file name="Variables.var" id="WritePick.~Variables~0000.var" />
+            <file name="Code.st" id="WritePick.metho~Code~0000.st" />
+          </folder>
+          <folder name="ChFbk.method">
+            <file name="Metadata.meta" id="ChFbk.metho~Metadata~0000.meta" />
+            <file name="Variables.var" id="ChFbk.meth~Variables~0000.var" />
+            <file name="Code.st" id="ChFbk.method~Code~0000.st" />
+          </folder>
+          <folder name="ChPlace.method">
+            <file name="Metadata.meta" id="ChPlace.met~Metadata~0000.meta" />
+            <file name="Variables.var" id="ChPlace.me~Variables~0000.var" />
+            <file name="Code.st" id="ChPlace.method~Code~0000.st" />
+          </folder>
+          <folder name="ChPick.method">
+            <file name="Metadata.meta" id="ChPick.meth~Metadata~0000.meta" />
+            <file name="Variables.var" id="ChPick.met~Variables~0000.var" />
+            <file name="Code.st" id="ChPick.method~Code~0000.st" />
+          </folder>
+          <folder name="AutoCh.method">
+            <file name="Metadata.meta" id="AutoCh.meth~Metadata~0000.meta" />
+            <file name="Variables.var" id="AutoCh.met~Variables~0000.var" />
+            <file name="Code.st" id="AutoCh.method~Code~0000.st" />
+          </folder>
+          <folder name="Configure.method">
+            <file name="Metadata.meta" id="Configure.m~Metadata~0006.meta" />
+            <file name="Variables.var" id="Configure.~Variables~0006.var" />
+            <file name="Code.st" id="Configure.metho~Code~0006.st" />
+          </folder>
+        </folder>
+      </folder>
+    </folder>
+  </folder>
+</content>

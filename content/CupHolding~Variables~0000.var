@@ -1,0 +1,6 @@
+{ CustomGroupDefinition('475428bd-95c7-44b2-958c-155b4b8e35fb', '') }
+{ CustomGroupDefinition('7c4ec4f5-78b2-496b-88d1-37b40af63d2b', 'VAR_INPUT') }
+
+VAR_INPUT
+    iCup : SINT { CustomGroupReference('7c4ec4f5-78b2-496b-88d1-37b40af63d2b') } {Id('e1c12f40-40ee-4a8a-adab-2a5bb1f98b21')}; (*Cup index inside active tool 1..4*)
+END_VAR

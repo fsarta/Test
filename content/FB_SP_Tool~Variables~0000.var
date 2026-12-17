@@ -1,0 +1,42 @@
+{ CustomGroupDefinition('0fe33ab2-a014-44dc-9126-1e508a8d1cff', '') }
+{ CustomGroupDefinition('1b528f0c-24ea-4245-9b70-cc37e7c35e1b', 'VAR_INPUT') }
+{ CustomGroupDefinition('1a1b6bd6-a22a-410f-a33d-f92132675233', 'VAR_OUTPUT') }
+{ CustomGroupDefinition('45ea8481-7509-4d90-8dc0-07952ec385d4', 'VAR') }
+
+VAR_EXTERNAL CONSTANT
+    c_siTools : SINT { CustomGroupReference('0fe33ab2-a014-44dc-9126-1e508a8d1cff') } {Id('cc4b01ae-485f-4181-9b42-2d2af5bd634d')}; (*Maximum tools per robot*)
+    c_siRobots : SINT { CustomGroupReference('0fe33ab2-a014-44dc-9126-1e508a8d1cff') } {Id('4d284b3e-956a-4cea-99bb-3da11b03ab1c')}; (*Maximum robot count*)
+    c_siCups : SINT { CustomGroupReference('0fe33ab2-a014-44dc-9126-1e508a8d1cff') } {Id('072282ab-868e-40fb-b971-4e32b0fa1f9d')}; (*Maximum cups per tool*)
+    c_siIoChMax : SINT { CustomGroupReference('0fe33ab2-a014-44dc-9126-1e508a8d1cff') } {Id('4cc6f556-75fc-4b4b-8291-5daf7d9e8958')}; (*Digital tool I/O channel limit*)
+    c_uiIoChMax : UINT { CustomGroupReference('0fe33ab2-a014-44dc-9126-1e508a8d1cff') } {Id('a021c9b7-46ce-4748-812b-5bbcaf51f59b')}; (*Digital tool I/O channel upper bound*)
+END_VAR
+
+VAR_INPUT
+    bInhibit : BOOL { CustomGroupReference('1b528f0c-24ea-4245-9b70-cc37e7c35e1b') } {Id('6a192d46-16f6-4999-a129-e2a4f48dbef5')}; (*TRUE = dry-run mode (physical outputs forced OFF)*)
+    bVerifyPick : BOOL := FALSE { CustomGroupReference('1b528f0c-24ea-4245-9b70-cc37e7c35e1b') } {Id('5172939f-76c6-5d2a-998d-88fc3c53cdfa')}; (*TRUE = evaluate feedback for holding flag on grip*)
+    uiDtMs : UDINT { CustomGroupReference('1b528f0c-24ea-4245-9b70-cc37e7c35e1b') } {Id('4cfd1260-7b53-416a-b117-6eb9de7999ac')}; (*Fast task period [ms]*)
+    abToolFbkIn : ARR_SP_Bool16 { CustomGroupReference('1b528f0c-24ea-4245-9b70-cc37e7c35e1b') } {Id('f440050a-c94e-5dab-a722-94a003e89a50')}; (*Digital tool/cup feedback inputs 1..16*)
+END_VAR
+
+VAR_OUTPUT
+    astStat : ARR_SP_ToolStat4 { CustomGroupReference('1a1b6bd6-a22a-410f-a33d-f92132675233') } {Id('1aaabcc0-ff50-4613-be4b-03bda37e5ba8')}; (*Per-tool status telemetry 1..4*)
+    bAnyBusy : BOOL { CustomGroupReference('1a1b6bd6-a22a-410f-a33d-f92132675233') } {Id('a772e3ed-1ff9-441a-9d64-e82c512097eb')}; (*TRUE while a grip or release timer is active*)
+    bDone : BOOL { CustomGroupReference('1a1b6bd6-a22a-410f-a33d-f92132675233') } {Id('714efdbe-3c98-4c73-b305-ea6c023f4332')}; (*One-scan pulse: active tool sequence completed*)
+    abPickOut : ARR_SP_Bool16 { CustomGroupReference('1a1b6bd6-a22a-410f-a33d-f92132675233') } {Id('9235796e-9c66-5bcb-8fbc-990d8021af19')}; (*Commanded pick/suction outputs 1..16*)
+    abPickMask : ARR_SP_Bool16 { CustomGroupReference('1a1b6bd6-a22a-410f-a33d-f92132675233') } {Id('7f3fca65-b24f-5944-b367-bb3c2fa1b6b7')}; (*Channel ownership mask for abPickOut 1..16*)
+    abPlaceOut : ARR_SP_Bool16 { CustomGroupReference('1a1b6bd6-a22a-410f-a33d-f92132675233') } {Id('31f1fefb-d85e-57f6-b407-e2b17060db9c')}; (*Commanded place/blow-off outputs 1..16*)
+    abPlaceMask : ARR_SP_Bool16 { CustomGroupReference('1a1b6bd6-a22a-410f-a33d-f92132675233') } {Id('f6f94fad-bc99-5fa9-8a10-e129571efc4c')}; (*Channel ownership mask for abPlaceOut 1..16*)
+END_VAR
+
+VAR
+    m_iRob : SINT := SINT#1 { CustomGroupReference('45ea8481-7509-4d90-8dc0-07952ec385d4') } {Id('f83f4cb9-46e9-4260-8087-5bd7cb181c2d')}; (*Owning robot identifier 1..4*)
+    m_astCfg : ARR_SP_ToolCfg4 { CustomGroupReference('45ea8481-7509-4d90-8dc0-07952ec385d4') } {Id('5035ce91-b47e-479b-a41e-e9d8eea1866e')}; (*Configured tool table 1..4*)
+    m_bCfgOk : BOOL { CustomGroupReference('45ea8481-7509-4d90-8dc0-07952ec385d4') } {Id('26710d31-0920-4f2d-99e9-b95712875834')}; (*TRUE after a valid Configure() call*)
+    m_bInhibit : BOOL { CustomGroupReference('45ea8481-7509-4d90-8dc0-07952ec385d4') } {Id('3451effb-791b-447b-8b1e-d0420f78bf23')}; (*Latched dry-run inhibition flag*)
+    m_eOp : SINT := SINT#0 { CustomGroupReference('45ea8481-7509-4d90-8dc0-07952ec385d4') } {Id('0278c3bf-cf6c-4638-b089-c4bd1616e122')}; (*Active operation: 0 = Idle, 1 = Grip, 2 = Release*)
+    m_iTool : SINT := SINT#1 { CustomGroupReference('45ea8481-7509-4d90-8dc0-07952ec385d4') } {Id('34bc720b-4ee1-4323-89a9-8865c9d733d2')}; (*Active tool index 1..4*)
+    m_uiT : UDINT { CustomGroupReference('45ea8481-7509-4d90-8dc0-07952ec385d4') } {Id('2aa9fc51-da19-4f95-9ab8-39da07439b60')}; (*Elapsed sequence time [ms]*)
+    m_uiDur : UDINT { CustomGroupReference('45ea8481-7509-4d90-8dc0-07952ec385d4') } {Id('f7cd619e-6fe8-4514-9334-a2700814755b')}; (*Target sequence duration [ms]*)
+    m_bSync : BOOL { CustomGroupReference('45ea8481-7509-4d90-8dc0-07952ec385d4') } {Id('dd939c7a-691a-4285-968b-4826f1d24e1e')}; (*TRUE while a synchronized multi-cup grip runs*)
+    m_uiSyncCups : UINT { CustomGroupReference('45ea8481-7509-4d90-8dc0-07952ec385d4') } {Id('1bba9f0f-91c3-481c-9af3-8bd5f1b65892')}; (*Active cup count for synchronized grip 1..4*)
+END_VAR

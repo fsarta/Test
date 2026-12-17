@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Metadata>
+   <FolderType>MethodFolder</FolderType>
+   <Kind>Method</Kind>
+   <ContentType>Method</ContentType>
+   <ReturnType>UDINT</ReturnType>
+   <AccessSpecifier>PUBLIC</AccessSpecifier>
+   <Id>654b169b-dea9-47fa-b7a8-ced68cee2170</Id>
+   <ItemGroup>
+      <VariableWorksheet>
+         <Id>b08d6627-567e-4c7b-9cc8-3a75c57a0727</Id>
+      </VariableWorksheet>
+      <CodeWorksheet Include="Code.st">
+         <Id>ea6cd1ee-a8a3-4351-a580-616cf132a8f6</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>0</ParentIndex>
+      </CodeWorksheet>
+   </ItemGroup>
+</Metadata>

@@ -1,0 +1,108 @@
+{ CustomGroupDefinition('6b76f247-e10f-4af0-9f0d-403110ec09ad', '') }
+{ CustomGroupDefinition('a7e5b1ab-eb54-43ef-814f-efac1732b287', 'VAR_INPUT') }
+{ CustomGroupDefinition('d8c5933e-e854-42e4-aa9a-9d5e22ddffbd', 'VAR_IN_OUT') }
+{ CustomGroupDefinition('a6d7cd29-2d30-46be-9eea-224d4cf0905a', 'VAR_OUTPUT') }
+{ CustomGroupDefinition('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae', 'VAR') }
+
+VAR_EXTERNAL CONSTANT
+    c_siCups : SINT { CustomGroupReference('6b76f247-e10f-4af0-9f0d-403110ec09ad') } {Id('1964093c-bae8-4e5e-b049-6e38009a9f65')}; (*Maximum cups per tool*)
+    c_siTools : SINT { CustomGroupReference('6b76f247-e10f-4af0-9f0d-403110ec09ad') } {Id('71da9ee0-fc24-4c04-a868-1fea9701aa8a')}; (*Maximum tools per robot*)
+    c_siRobots : SINT { CustomGroupReference('6b76f247-e10f-4af0-9f0d-403110ec09ad') } {Id('f3ee9569-3859-4529-b3b7-b4237b8cf99a')}; (*Maximum robot count*)
+    c_siFeeds : SINT { CustomGroupReference('6b76f247-e10f-4af0-9f0d-403110ec09ad') } {Id('5604a539-75ee-4dcf-b0e4-5b9c6b68a772')}; (*Max conveyor feeds*)
+    c_siTypes : SINT { CustomGroupReference('6b76f247-e10f-4af0-9f0d-403110ec09ad') } {Id('73c690f9-38a8-487a-a8dc-645b66c3dd29')}; (*Maximum product types*)
+END_VAR
+
+VAR_INPUT
+    bSysRun : BOOL { CustomGroupReference('a7e5b1ab-eb54-43ef-814f-efac1732b287') } {Id('df68e038-fe0b-4396-afa5-a4fff1ff3fc2')}; (*System running permission for automatic production*)
+    bSim : BOOL { CustomGroupReference('a7e5b1ab-eb54-43ef-814f-efac1732b287') } {Id('434488b5-2d29-4fbb-870b-8aab80fd0e73')}; (*TRUE = simulated kinematics without firmware calls*)
+    uiDtMs : UDINT { CustomGroupReference('a7e5b1ab-eb54-43ef-814f-efac1732b287') } {Id('6e3daa65-e34e-4691-9557-905fd381eae4')}; (*Fast task period [ms]*)
+    bFwReady : BOOL { CustomGroupReference('a7e5b1ab-eb54-43ef-814f-efac1732b287') } {Id('95f81fef-7e58-43a2-859b-b5527f2ee301')}; (*Hardware group ready status input*)
+    bFwRef : BOOL { CustomGroupReference('a7e5b1ab-eb54-43ef-814f-efac1732b287') } {Id('65dd3063-1611-4397-98d0-dd937434e7d6')}; (*Hardware group referenced/homed status input*)
+    bZoneOk : BOOL := TRUE { CustomGroupReference('a7e5b1ab-eb54-43ef-814f-efac1732b287') } {Id('e14138e2-5b34-49e2-a0e9-107d6e8d53fd')}; (*FALSE freezes active job while zone is denied*)
+    rVelScale : LREAL := LREAL#1.0 { CustomGroupReference('a7e5b1ab-eb54-43ef-814f-efac1732b287') } {Id('17f9ebb5-5ef7-409f-b418-b6fcd247cc3c')}; (*Live velocity scale [0.1..1.0] from collision guard*)
+    stCmd : ST_SP_RobCmd { CustomGroupReference('a7e5b1ab-eb54-43ef-814f-efac1732b287') } {Id('e3c5a1d7-453f-46ce-9c54-8fdc9f8bb456')}; (*Supervisory command structure*)
+    stFw : DUT_SP_Fw { CustomGroupReference('a7e5b1ab-eb54-43ef-814f-efac1732b287') } {Id('5d196911-77fe-58ac-ae41-1f79f4cf97c2')}; (*Firmware status/tracking policy configuration*)
+    abToolFbkIn : ARR_SP_Bool16 { CustomGroupReference('a7e5b1ab-eb54-43ef-814f-efac1732b287') } {Id('1fcfe926-11d3-55e7-964b-64cbe66c35bd')}; (*Digital tool/cup feedback inputs 1..16*)
+END_VAR
+
+VAR_IN_OUT
+    ioGrp : AXES_GROUP_REF { CustomGroupReference('d8c5933e-e854-42e4-aa9a-9d5e22ddffbd') } {Id('65b2ab49-a235-4e78-9ada-f4dd0960347c')}; (*PLCopen Part 4 kinematic axes group reference*)
+    ioaBelt : DUT_g_aAxisEnc { CustomGroupReference('d8c5933e-e854-42e4-aa9a-9d5e22ddffbd') } {Id('7d0afc6e-d4b0-4b75-8c1d-1fccf8d176c4')}; (*Conveyor belt encoder axis references 1..8*)
+END_VAR
+
+VAR_OUTPUT
+    stOut : ST_SP_RobStat { CustomGroupReference('a6d7cd29-2d30-46be-9eea-224d4cf0905a') } {Id('6d9266a5-83c9-4350-af4e-7a77edf6b093')}; (*Published robot status for HMI, balancer, and guard*)
+    bJobDone : BOOL { CustomGroupReference('a6d7cd29-2d30-46be-9eea-224d4cf0905a') } {Id('b038e38a-d9c2-4c9e-af0a-fd96226a05fa')}; (*One-scan pulse: job execution completed*)
+    m_stJobRes : ST_SP_Job { CustomGroupReference('a6d7cd29-2d30-46be-9eea-224d4cf0905a') } {Id('9fcd0b23-f66a-4529-890f-aae1f31aef1e')}; (*Completed job result snapshot (per-item flags)*)
+    stCfg : ST_SP_RobCfg { CustomGroupReference('a6d7cd29-2d30-46be-9eea-224d4cf0905a') } {Id('d48bcd85-f30b-4ca6-9371-43f7f714b755')}; (*Active robot configuration snapshot*)
+    abPickOut : ARR_SP_Bool16 { CustomGroupReference('a6d7cd29-2d30-46be-9eea-224d4cf0905a') } {Id('435008eb-5c05-5df2-8e4e-5907da79b468')}; (*Commanded pick/suction outputs 1..16*)
+    abPickMask : ARR_SP_Bool16 { CustomGroupReference('a6d7cd29-2d30-46be-9eea-224d4cf0905a') } {Id('60cf2882-6cf0-52c2-ba0e-2a4823e1a83a')}; (*Channel ownership mask for abPickOut 1..16*)
+    abPlaceOut : ARR_SP_Bool16 { CustomGroupReference('a6d7cd29-2d30-46be-9eea-224d4cf0905a') } {Id('7b5f39fe-3ab1-5b63-8cc1-fec9ed76d993')}; (*Commanded place/blow-off outputs 1..16*)
+    abPlaceMask : ARR_SP_Bool16 { CustomGroupReference('a6d7cd29-2d30-46be-9eea-224d4cf0905a') } {Id('20db2045-ae2b-508b-ad65-40cda816bef5')}; (*Channel ownership mask for abPlaceOut 1..16*)
+END_VAR
+
+VAR
+    m_iRob : SINT := SINT#1 { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('9f2747a4-74d2-405b-80d0-f060e1f34c7f')}; (*Bound robot identifier 1..4*)
+    m_bCfgOk : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('a7a968e6-1469-4152-903f-dd5b294431f7')}; (*TRUE after a valid Configure() call*)
+    m_Mot : FB_SP_RobMotion { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('32652fe3-636a-4e4a-83e0-eefd995a9b4a')}; (*Firmware motion adapter (called exclusively in body)*)
+    m_Tool : FB_SP_ToolCtl { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('798f3284-9154-441c-a695-c355e8520e2b')}; (*Tool valve and feedback sequencer*)
+    m_stJob : ST_SP_Job { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('8e19d543-5a58-4b34-90d0-476c62393e58')}; (*Active job record*)
+    m_bJobVld : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('a3c4df37-da1f-4507-aa95-ae3736c2cd66')}; (*TRUE while a job is admitted and active*)
+    m_iItem : SINT := SINT#1 { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('1767f109-eed3-447f-abaa-42829b90462d')}; (*Active job item index 1..4*)
+    m_uiRetry : UINT { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('4480d807-ea81-4c23-a8e4-1b87be4a38d6')}; (*Current retry count for single-cup pick/place*)
+    m_bPickNg : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('704ec6aa-efe0-4d57-94a0-dcfa2ce51f12')}; (*TRUE if at least one pick failed in active job*)
+    m_bPlaceNg : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('3036f8c4-4c68-4705-b1bf-30212383dbf9')}; (*TRUE if at least one place failed in active job*)
+    m_udiMvSeq : UDINT { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('0e3b102f-3c7c-4308-af23-56775daa50e6')}; (*Monotonic motion request sequence counter*)
+    m_eMv : ET_SP_MvKind { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('e7129970-a963-4d9d-81f4-1892530e7d8e')}; (*Armed motion kind*)
+    m_stTarget : VECTOR { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('f79f5fbf-48ee-4f7c-8445-01b1885ec04e')}; (*Armed world/MCS 6-DOF target pose*)
+    m_rVel : LREAL := LREAL#500.0 { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('62e48d82-1d1e-4d9f-840c-0d9529731f97')}; (*Armed motion speed [mm/s]*)
+    m_rZone : LREAL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('2b1a88ef-fc11-4ecf-a166-7aabe4828a30')}; (*Armed blending zone radius [mm]*)
+    m_stOff : ST_SP_PathOff { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('2f652e97-08e8-4f48-ac3c-71989674347e')}; (*Active 3-point path offsets*)
+    m_stApp : VECTOR { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('79d315bf-9742-4238-9afb-75815fd57ba2')}; (*Computed 6-DOF approach pose (MCS)*)
+    m_stPt : VECTOR { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('33835809-1160-4b0c-a617-a5a045944d79')}; (*Computed 6-DOF pick/place point pose (MCS)*)
+    m_stDep : VECTOR { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('7bcc600e-7427-4ca4-9f2d-f1dfb2580986')}; (*Computed 6-DOF depart/retreat pose (MCS)*)
+    m_eSt : ET_SP_RobState { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('6425316f-b1f3-40fe-baad-7a780e45bf01')}; (*Current robot state machine state*)
+    m_eStPrev : ET_SP_RobState { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('b3bf5d90-d2cd-4897-b01d-5cc4fb796b2f')}; (*Previous-scan state for entry-edge detection*)
+    m_eStPaused : ET_SP_RobState { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('5c68fd0c-b089-441b-b673-c317af37225f')}; (*State saved on pause or zone hold*)
+    m_bEnter : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('3bdbb3e0-a9f7-4c0f-b0e5-556cce74bb49')}; (*TRUE on the first scan of a state entry*)
+    m_bPauseReq : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('25e395cd-9504-4474-8d48-a130f9772745')}; (*Latched operator pause request*)
+    m_bResumeReq : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('0976989a-e389-470a-99c2-7d78cbafe913')}; (*Latched operator resume request*)
+    m_bZoneHold : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('e48dee75-79a7-4727-a064-f1a15db43acd')}; (*TRUE while frozen by collision/zone guard*)
+    m_bFault : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('f2491a7b-3ece-4a9b-9a0a-6ded0943979d')}; (*Latched robot fault flag*)
+    m_bDryRun : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('6981ccab-94b9-4ece-b921-1f91022d982a')}; (*Latched trial-run mode flag*)
+    m_bCmdHome : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('8e6f1b8d-4329-4970-bba0-e710c8185b54')}; (*Latched homing command*)
+    m_bCmdStop : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('8feec672-468a-4035-a789-583d097bf05a')}; (*Latched controlled-stop command*)
+    m_bCmdReset : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('7db029cf-5d09-4825-8abb-5ef2988b650c')}; (*Latched fault-reset command*)
+    m_bHomePwr : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('c479bd2e-f2ac-5e2c-a7a4-584ec1e1b24e')}; (*Sustains group power during manual Standby homing*)
+    m_bSysRunPrev : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('32ed3bdd-923e-5249-9926-3fe5eca3a8c4')}; (*Previous scan bSysRun level for falling-edge detection*)
+    m_iTool : SINT := SINT#1 { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('d4414d2a-c080-4649-84b4-ac31f4d7ec73')}; (*Active tool index 1..4*)
+    m_uiToolTo : UDINT { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('e08cf18f-29dd-4d69-8dd3-c6e38ecd80c5')}; (*Grip/release watchdog accumulator [ms]*)
+    m_uiHomeMs : UDINT { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('42627ad6-4359-5edb-83ed-bb08d09cdc2d')}; (*Homing supervision elapsed timer [ms]*)
+    m_bPicking : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('3aff92f9-eb83-4a76-b069-88a3b5592917')}; (*TRUE during pick phase, FALSE during place phase*)
+    m_uiCycles : UDINT { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('77f05ab2-eee3-4d6d-a0a6-c05abbbef683')}; (*Completed job cycles counter*)
+    m_uiErrId : UINT { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('3056febc-c8d2-4326-b924-f196bfa8be76')}; (*Active fault error identifier (0 = healthy)*)
+    m_bSync : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('0f48d6b6-6e6f-4385-b66a-d52358c5ceb6')}; (*TRUE when job uses synchronized cluster pick*)
+    m_bRegrip : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('2c9d53f9-68f9-4ad4-9c4a-f0186c5d1ee3')}; (*TRUE while re-gripping one failed cup individually*)
+    m_bEvalArm : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('c7c5eacb-2341-4ee1-af56-f2e7bedb5cb8')}; (*One-shot arm to freeze synchronized cup picture*)
+    m_abCupOk : ARR_SP_Bool4 { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('a0398a51-ec2b-4a33-b818-f70ae72b5e2f')}; (*Per-item grip confirmation flags 1..4*)
+    m_auiCupRetry : ARR_SP_Uint4 { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('545ee33c-cc6a-4cbb-b14d-bc4001cca8cf')}; (*Per-item retry counters 1..4*)
+    m_bSyncPlaceRun : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('91e7ca41-ff25-49ba-9764-1d3fade097e0')}; (*TRUE while synchronized cluster place is running*)
+    m_bSyncPlaceDone : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('b0a16d78-53f8-43d1-a09f-8c0a0c1a7d3c')}; (*TRUE after one-shot synchronized place attempt*)
+    m_bSyncPlaceOk : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('abb65673-ff2f-4fb4-841f-c370eb1a3479')}; (*TRUE when cluster place geometry fit succeeded*)
+    m_astBelt : ARR_ST_SP_BeltFrame { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('8ba9b4cc-b465-42e9-bf76-e8ebc33ed1e2')}; (*Per-feed belt coordinate frames 1..8*)
+    m_bTrkReq : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('d93a38f3-a199-4f8c-9355-35e2e41f973b')}; (*TRUE when armed TrackAbs uses native belt tracking*)
+    m_bTrkPl : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('6f144f76-b358-4df8-ade5-e218a79d943c')}; (*TRUE when current place uses native belt tracking*)
+    m_stBeltOrg : MC_CARTESIAN_REF { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('548d1cdc-4cea-4f69-8549-9ab617200aa2')}; (*Belt CS origin in MCS passed to motion adapter*)
+    m_stObjBelt : MC_CARTESIAN_REF { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('e3d2e189-ce89-4c90-a0ca-a9f50d133f7e')}; (*Object pose in belt CS at capture*)
+    m_rEncCap : LREAL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('815e63f5-4286-53d5-b2f9-b528b9c8bb2f')}; (*Belt encoder position recorded at capture [mm]*)
+    m_rSyncDist : LREAL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('16939336-fe38-4332-b366-ebf13cb6d649')}; (*Sync-in conveyor distance [mm]*)
+    m_iFeedNow : DINT := DINT#1 { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('87d75b72-99b1-46f7-8265-d7a6bf7f84ba')}; (*Requested belt feed index 1..8*)
+    m_iTrkBelt : DINT := DINT#1 { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('54926fa5-69e5-5ad6-a501-6ff9fa1b73fa')}; (*Latched belt axis index 1..8 while tracking session is open*)
+    m_stTargetBelt : VECTOR { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('3bf9c364-8847-4161-aae8-bee688c7eeda')}; (*Armed 6-DOF PCS target pose*)
+    m_stAppBelt : VECTOR { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('0c445dae-bab1-46ae-afef-a90213a89816')}; (*Computed 6-DOF PCS approach pose*)
+    m_stPtBelt : VECTOR { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('e0f5189c-134d-4356-968f-a8101740540f')}; (*Computed 6-DOF PCS pick/place point pose*)
+    m_stDepBelt : VECTOR { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('8bdb1820-176e-41e2-b1b9-027861c0f6ed')}; (*Computed 6-DOF PCS depart/retreat pose*)
+    m_stNextJob : ST_SP_Job { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('5a89c2fc-c2f0-4c4d-962d-e94002aa3c5b')}; (*Lookahead pipelined next job record*)
+    m_bNextJobVld : BOOL { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('d991ba03-1973-456f-a992-aa167589f853')}; (*TRUE when a lookahead next job is buffered*)
+    eStBefore : ET_SP_RobState { CustomGroupReference('8521d8e9-818b-4e8a-81d0-9b26a9b9bbae') } {Id('3a62fbad-27de-5a10-aca6-ed1872792067')}; (*Pre-step state snapshot for exact m_bEnter detection*)
+END_VAR

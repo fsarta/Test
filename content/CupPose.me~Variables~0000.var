@@ -1,0 +1,14 @@
+{ CustomGroupDefinition('15d25554-55fa-465b-a047-d719049cce9a', '') }
+{ CustomGroupDefinition('38de2fd5-6e6d-4ce9-9a7d-bdc33b8561f1', 'VAR_INPUT') }
+{ CustomGroupDefinition('2661c1ef-3d06-4070-bbe5-4b7f2184b742', 'VAR') }
+
+VAR_INPUT
+    p3 : MC_CARTESIAN_REF { CustomGroupReference('38de2fd5-6e6d-4ce9-9a7d-bdc33b8561f1') } {Id('1ac220d9-e2c0-48b4-8209-196ff13d102f')}; (*World item/slot pose [mm, deg]*)
+    uiTool : UINT { CustomGroupReference('38de2fd5-6e6d-4ce9-9a7d-bdc33b8561f1') } {Id('35477b6b-2d11-4785-8f8c-b12449a240c6')}; (*Tool index 1..4*)
+    uiCup : UINT { CustomGroupReference('38de2fd5-6e6d-4ce9-9a7d-bdc33b8561f1') } {Id('2cc9c7a7-2d22-46ae-8a75-d55d81e050fc')}; (*Cup index inside tool 1..4*)
+END_VAR
+
+VAR
+    stCup : MC_CARTESIAN_REF { CustomGroupReference('2661c1ef-3d06-4070-bbe5-4b7f2184b742') } {Id('9a96d6f0-aa55-442f-8a9d-71bb5d19a87e')}; (*Cup offset from TCP*)
+    stRes : MC_CARTESIAN_REF { CustomGroupReference('2661c1ef-3d06-4070-bbe5-4b7f2184b742') } {Id('bee74ec8-33eb-458c-8f74-3b7dbd60c995')}; (*Computed TCP pose*)
+END_VAR

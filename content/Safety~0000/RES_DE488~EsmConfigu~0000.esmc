@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EsmConfiguration id="55c49682-fd6a-481b-80be-840759203587" version="2" importRevision="1">
+	<Esms />
+	<Tasks>
+		<Task id="dc7e9c97-64fd-4c6e-be32-aaafe6c7bb50" name="SafetyTask" taskType="CyclicTask" priority="0" intervalTime="5000000" watchdogTime="100000000" executionTimeThreshold="0" coreAffinity="0" stackSize="0" taskBuffer="None" comment="" readonly="False">
+			<ProgramInstances>
+				<ProgramInstance id="81c1da4b-b462-496a-8b4a-bda67422795f" name="S_Main" programType="S_Main" componentId="00000000-0000-0000-0000-000000000000" libraryName="Arp.Plc.Eclr" componentName="Arp.Plc.Eclr" componentType="EclrComponent" comment="" readonly="False" groupName="" />
+			</ProgramInstances>
+		</Task>
+	</Tasks>
+</EsmConfiguration>

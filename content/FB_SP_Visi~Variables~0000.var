@@ -1,0 +1,68 @@
+{ CustomGroupDefinition('c003aed3-0976-4e76-8539-2fa0f83de673', '') }
+{ CustomGroupDefinition('4447ae9c-d80e-45ef-aec7-0f1a79bf636b', 'VAR_INPUT') }
+{ CustomGroupDefinition('a7bcd8c9-4c8a-4669-90ba-b05e3a2368be', 'VAR_OUTPUT') }
+{ CustomGroupDefinition('b92de6b2-2b94-4af2-9bd4-d0e2671a4305', 'VAR') }
+
+VAR_EXTERNAL CONSTANT
+    c_iHarvMax : INT { CustomGroupReference('c003aed3-0976-4e76-8539-2fa0f83de673') } {Id('0ca16b85-b9e4-4391-8916-94d9e8284b45')}; (*Bounded per-scan driver harvest iterations*)
+END_VAR
+
+VAR_INPUT
+    bEnable : BOOL { CustomGroupReference('4447ae9c-d80e-45ef-aec7-0f1a79bf636b') } {Id('1246e1f4-b97c-48f7-8d9b-79df3b902bd4')}; (*Camera enabled by cell supervisor*)
+    rBeltPos : LREAL { CustomGroupReference('4447ae9c-d80e-45ef-aec7-0f1a79bf636b') } {Id('16a412c4-6b89-44b8-8548-6b492b6f5fcf')}; (*Primary reference belt encoder position [mm]*)
+    rBeltSpeed : LREAL { CustomGroupReference('4447ae9c-d80e-45ef-aec7-0f1a79bf636b') } {Id('008250b6-5d42-4637-acad-a1489334a7ea')}; (*Primary reference signed belt speed [mm/s]*)
+    bExtTrig : BOOL { CustomGroupReference('4447ae9c-d80e-45ef-aec7-0f1a79bf636b') } {Id('fa853183-7259-477d-bd56-62bd0ee1cd27')}; (*External hardware trigger input (rising edge)*)
+    rDtSec : LREAL { CustomGroupReference('4447ae9c-d80e-45ef-aec7-0f1a79bf636b') } {Id('74e39f3d-1e11-43a3-bddd-3e1d8d4695a6')}; (*Caller task scan period [s]*)
+    udiTickMs : UDINT { CustomGroupReference('4447ae9c-d80e-45ef-aec7-0f1a79bf636b') } {Id('95968615-b4d9-492d-a559-5d4efd28513f')}; (*Monotonic millisecond tick from GVL_SP_Rtc*)
+    abiFeedFree : ARR_SP_Bool8 { CustomGroupReference('4447ae9c-d80e-45ef-aec7-0f1a79bf636b') } {Id('34a404dc-add4-4068-90a5-84af9ac96e06')}; (*Per-feed queue capacity flag 1..8 (TRUE = space available)*)
+    bUseFeedArrays : BOOL := FALSE { CustomGroupReference('4447ae9c-d80e-45ef-aec7-0f1a79bf636b') } {Id('ffe99375-40f7-5502-9cea-710db4d93c4a')}; (*TRUE = use per-feed arBeltPos / arBeltSpeed arrays*)
+    arBeltPos : ARR_SP_LReal8 { CustomGroupReference('4447ae9c-d80e-45ef-aec7-0f1a79bf636b') } {Id('0fb677af-6eec-59ad-92c0-043f5506e585')}; (*Per-feed belt encoder positions [mm] 1..8*)
+    arBeltSpeed : ARR_SP_LReal8 { CustomGroupReference('4447ae9c-d80e-45ef-aec7-0f1a79bf636b') } {Id('98647592-1e79-55da-9d40-3455fb198e34')}; (*Per-feed signed belt speeds [mm/s] 1..8*)
+    abLatchValid : ARR_SP_Bool8 { CustomGroupReference('4447ae9c-d80e-45ef-aec7-0f1a79bf636b') } {Id('87eb4ec9-4526-4327-9f5b-4e1e84e2052e')}; (*Hardware TouchProbe/sensor latch valid flags 1..8*)
+    arLatchPos : ARR_SP_LReal8 { CustomGroupReference('4447ae9c-d80e-45ef-aec7-0f1a79bf636b') } {Id('46f0d6c8-5a2e-40d8-a64f-1c45256ab950')}; (*Hardware-latched belt positions [mm] 1..8*)
+END_VAR
+
+VAR_OUTPUT
+    stOut : ST_SP_VisionStat { CustomGroupReference('a7bcd8c9-4c8a-4669-90ba-b05e3a2368be') } {Id('6203b083-7887-47fc-a492-1f1d5da95df0')}; (*Published camera telemetry and status*)
+    out_iFeed : DINT { CustomGroupReference('a7bcd8c9-4c8a-4669-90ba-b05e3a2368be') } {Id('199f0c48-16d4-4f01-94e3-abfec3aad849')}; (*Destination feed index (1..8) of drained item*)
+    out_stItem : ST_SP_VisionItem { CustomGroupReference('a7bcd8c9-4c8a-4669-90ba-b05e3a2368be') } {Id('872fb7ff-2782-44ba-85b3-6d1fc827cfba')}; (*Drained vision item with unique ID and feed belt stamp*)
+    bTrigOut : BOOL { CustomGroupReference('a7bcd8c9-4c8a-4669-90ba-b05e3a2368be') } {Id('adbb0ad3-b3ca-46da-af86-951e359b9bde')}; (*Physical hardware camera trigger/strobe output*)
+END_VAR
+
+VAR
+    stCfg : ST_SP_VisionCfg { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('3f46e750-9a97-4504-9e81-88b455429e5c')}; (*Active camera configuration*)
+    m_bCfgOk : BOOL { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('b329e267-48d4-4a92-b6d5-17d711dff56b')}; (*TRUE after valid Configure()*)
+    m_iCam : SINT { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('ca8674d7-b26f-4c1a-9712-7017c58f4f2c')}; (*Camera index 1..2*)
+    m_DrvCx : FB_SP_DrvCognex { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('bed93d68-baca-4192-bf0d-96f0a78b6138')}; (*Cognex driver instance*)
+    m_DrvKx : FB_SP_DrvKeyence { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('f8a54127-8715-439b-900a-63075b0a86db')}; (*Keyence driver instance*)
+    m_DrvGen : FB_SP_DrvGeneric { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('7cf68af9-300a-444b-ae21-46eb965284a6')}; (*Generic TCP driver instance*)
+    m_bTrigReq : BOOL { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('82b820f6-9054-4825-90c7-a86aa6400f0d')}; (*Trigger policy request latch*)
+    m_bTrigPulse : BOOL { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('6d4881a5-4747-499e-ad62-2fc6647ed0c3')}; (*One-cycle trigger pulse sent to active driver*)
+    m_bExtPrev : BOOL { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('9a2064e9-635b-47ff-998f-1e080698a6d4')}; (*Previous external trigger level*)
+    m_bInit : BOOL { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('8643751e-e441-4e02-8265-c11458385fe3')}; (*TRUE once initial belt reference positions are latched*)
+    m_udiLastInt : UDINT { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('c2bbb774-8d85-401f-8527-dd3bd7070f79')}; (*Last interval trigger timestamp [ms]*)
+    m_fbDelay : TON { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('3a431316-3983-4696-aea8-df1362ea3301')}; (*Delayed acquisition timer*)
+    m_bDelayRun : BOOL { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('cfacf86b-c465-4785-9522-ba1cd63b3bdf')}; (*TRUE while delayed acquisition timer is active*)
+    m_bDelayDone : BOOL { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('0b2472c9-117a-452e-9832-95835b93fe20')}; (*Delayed acquisition timer elapsed*)
+    m_arTrigBeltPos : ARR_SP_LReal8 { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('dc39911e-6b8f-5c15-8587-96675187fdf7')}; (*Per-feed belt encoder latched at Fire() [mm]*)
+    m_uiTrigHold : UINT { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('9cf24ca2-fe2c-43a1-a300-537489c8bc91')}; (*Physical bTrigOut pulse stretch scan counter*)
+    m_arExtLatch : ARR_SP_LReal8 { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('ccd02564-762f-4ef3-8b33-c4319e23c89a')}; (*Pre-delay belt positions latched at trigger edge [mm]*)
+    m_bHasExtLatch : BOOL { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('8e9bebeb-ad92-4f5f-a298-e0822bc6e5c6')}; (*TRUE when m_arExtLatch holds a pre-delay snapshot*)
+    m_astQ : ARR_SP_VisionItem200 { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('0756e91f-0662-48fb-a763-c0190e989185')}; (*Harvested item output queue 1..32*)
+    m_aiQFeed : ARRAY[1..200] OF DINT { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('b6edc90b-4d39-4ae2-ac51-ca096aa0a383')}; (*Destination feed per queued item*)
+    m_iQCnt : UINT { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('159044ae-9a3b-40df-a04f-22a70c2f8a47')}; (*Queued item count*)
+    m_iQRd : UINT { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('60e4acc4-7a56-4caa-8c1a-44e7f93c0139')}; (*Read cursor for GetNextItem()*)
+    m_bHarvest : BOOL { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('b3ad4ff4-db62-40a7-9611-5d7de0c42999')}; (*Driver completed response pulse*)
+    m_bDrvErr : BOOL { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('67ce1ce8-0dae-57d3-94d0-05d4b03dc30c')}; (*Driver error pulse*)
+    m_uiDrvErr : UINT { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('8fc79b88-ef11-51fc-8ff9-ff01e796480b')}; (*Driver error code*)
+    m_udiDrvRspMs : UDINT { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('859e8eb4-d90e-5418-a766-fd17aae722da')}; (*Driver response latency [ms]*)
+    m_udiIdGen : UDINT { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('ea876aeb-bfe0-45f1-b27f-129c262f4a5a')}; (*Per-camera monotonic item ID counter*)
+    m_udiDrop : UDINT { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('c852f4cc-0649-4e7f-9278-e1f825b2efc4')}; (*Dropped items (unmapped region or full queue)*)
+END_VAR
+
+VAR_EXTERNAL CONSTANT
+    c_siCamsMax : SINT { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('ef06ebca-ff78-5ff3-93db-aa8ee57c6513')}; (*Max supported cameras*)
+    c_siFeedsMax : SINT { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('4df1bb83-6dbb-51b9-a3c5-afc67ea5fb91')}; (*Max supported feeds*)
+    c_uiOutQMax : UINT { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('f738ea03-eeea-5e1d-86c6-c1ee19732cb3')}; (*Harvest output queue capacity*)
+    c_rRealMax : LREAL { CustomGroupReference('b92de6b2-2b94-4af2-9bd4-d0e2671a4305') } {Id('c167e425-1d0b-510f-975d-b880754423c5')}; (*Upper clamp bound*)
+END_VAR

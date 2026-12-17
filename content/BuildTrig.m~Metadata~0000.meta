@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Metadata>
+   <FolderType>MethodFolder</FolderType>
+   <Kind>Method</Kind>
+   <ContentType>Method</ContentType>
+   <ReturnType>STRING_128</ReturnType>
+   <AccessSpecifier>PRIVATE</AccessSpecifier>
+   <Id>e478898b-8827-4ef8-bf46-afa6916b2015</Id>
+   <ItemGroup>
+      <VariableWorksheet>
+         <Id>66edb79b-1826-4498-8842-a54593ea18a9</Id>
+      </VariableWorksheet>
+      <CodeWorksheet Include="Code.st">
+         <Id>63b453f3-d6d0-44d5-929e-4c606d5c6097</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>0</ParentIndex>
+      </CodeWorksheet>
+   </ItemGroup>
+</Metadata>

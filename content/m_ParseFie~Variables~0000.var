@@ -1,0 +1,21 @@
+{ CustomGroupDefinition('f1ce230d-51db-44a1-af9c-7187adeaba55', '') }
+{ CustomGroupDefinition('7ce0089c-5525-4d66-9114-c28643ccd1ad', 'VAR_INPUT') }
+{ CustomGroupDefinition('dcc410a7-82bb-4b24-8df9-8368adca6365', 'VAR') }
+
+VAR_INPUT
+    sLine : STRING[128] { CustomGroupReference('7ce0089c-5525-4d66-9114-c28643ccd1ad') } {Id('2ff41e95-1555-48c0-a1fc-d80cb5dacf3c')}; (*Single trimmed line to parse*)
+END_VAR
+
+VAR
+    sTokT : STRING[128] { CustomGroupReference('dcc410a7-82bb-4b24-8df9-8368adca6365') } {Id('839de7dc-9e68-5d2f-86cf-c44cb8a0da86')}; (*Extracted type token*)
+    sTokX : STRING[128] { CustomGroupReference('dcc410a7-82bb-4b24-8df9-8368adca6365') } {Id('c7220587-3190-5830-b36e-8943d0722bf2')}; (*Extracted X token*)
+    sTokY : STRING[128] { CustomGroupReference('dcc410a7-82bb-4b24-8df9-8368adca6365') } {Id('2b849db5-a7e5-5c5b-b640-b87f1bc2b04f')}; (*Extracted Y token*)
+    sTokTh : STRING[128] { CustomGroupReference('dcc410a7-82bb-4b24-8df9-8368adca6365') } {Id('8c307f90-198b-5c88-8fef-75b19bca0a0d')}; (*Extracted theta token*)
+    sTokSc : STRING[128] { CustomGroupReference('dcc410a7-82bb-4b24-8df9-8368adca6365') } {Id('3976592e-7ab0-5ded-858a-45aa68544924')}; (*Extracted score token*)
+    sC1 : STRING[1] { CustomGroupReference('dcc410a7-82bb-4b24-8df9-8368adca6365') } {Id('62d8cf60-a80b-560c-8de4-2bd40630edf3')}; (*Leading character for numeric guard*)
+    uiType : UINT { CustomGroupReference('dcc410a7-82bb-4b24-8df9-8368adca6365') } {Id('0eb3b47c-08c9-40fe-a194-1099ce38d1eb')}; (*Parsed product type ID*)
+    X : LREAL { CustomGroupReference('dcc410a7-82bb-4b24-8df9-8368adca6365') } {Id('1ca0bc40-a8ff-48b9-b7b8-0dfb77c43519')}; (*Parsed X coordinate [mm]*)
+    Y : LREAL { CustomGroupReference('dcc410a7-82bb-4b24-8df9-8368adca6365') } {Id('92ef0b58-be03-45e9-b419-3f2b633e0836')}; (*Parsed Y coordinate [mm]*)
+    Rz : LREAL { CustomGroupReference('dcc410a7-82bb-4b24-8df9-8368adca6365') } {Id('0e605169-4a16-44a5-9b59-fb83461485e9')}; (*Parsed orientation [deg]*)
+    rSc : LREAL { CustomGroupReference('dcc410a7-82bb-4b24-8df9-8368adca6365') } {Id('03f8d2b8-f79e-46ba-9733-9896f4da9e94')}; (*Parsed match score [0..1]*)
+END_VAR

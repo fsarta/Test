@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Metadata>
+   <FolderType>PouFolder</FolderType>
+   <ContentType>Function</ContentType>
+   <Kind>Function</Kind>
+   <ReturnType>ST_SP_VisionCfg</ReturnType>
+   <Usings></Usings>
+   <Id>7815bd57-6847-4441-8d91-5027b2a52f28</Id>
+   <ItemGroup>
+      <VariableWorksheet>
+         <Id>e829f80b-0b7d-446f-b567-317840e659c3</Id>
+      </VariableWorksheet>
+      <CodeWorksheet Include="Code.st">
+         <Id>0e5992b5-9764-477b-84be-96325177521a</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>0</ParentIndex>
+      </CodeWorksheet>
+   </ItemGroup>
+</Metadata>

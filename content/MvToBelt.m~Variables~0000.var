@@ -1,0 +1,9 @@
+{ CustomGroupDefinition('9085f015-e5e6-475c-a93b-d08663881884', '') }
+{ CustomGroupDefinition('f4456dec-25ce-4834-9a4a-7abef88da0bb', 'VAR_INPUT') }
+
+VAR_INPUT
+    stT : VECTOR { CustomGroupReference('f4456dec-25ce-4834-9a4a-7abef88da0bb') } {Id('b7816046-f30b-4097-ae8a-38e6383c0186')}; (*6-DOF world/MCS fallback target pose*)
+    stB : VECTOR { CustomGroupReference('f4456dec-25ce-4834-9a4a-7abef88da0bb') } {Id('3f71b300-ec1d-4d2c-913d-bb58a2d0cc9f')}; (*6-DOF belt/PCS target pose*)
+    rVel : LREAL { CustomGroupReference('f4456dec-25ce-4834-9a4a-7abef88da0bb') } {Id('93d19a0c-2b76-4bb0-b286-1c93a002ed4a')}; (*Path velocity [mm/s]*)
+    ePrec : ET_SP_Precision { CustomGroupReference('f4456dec-25ce-4834-9a4a-7abef88da0bb') } {Id('364ddef7-04b2-4c39-8b38-03ed57e26498')}; (*Blending precision mode*)
+END_VAR

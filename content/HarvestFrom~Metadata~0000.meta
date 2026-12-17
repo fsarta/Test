@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Metadata>
+   <FolderType>MethodFolder</FolderType>
+   <Kind>Method</Kind>
+   <ContentType>Method</ContentType>
+   <ReturnType>SINT</ReturnType>
+   <AccessSpecifier>PRIVATE</AccessSpecifier>
+   <Id>260e4ffd-df0c-4b9c-afd7-15cd6c3c0b44</Id>
+   <ItemGroup>
+      <VariableWorksheet>
+         <Id>78d331f0-f21a-43ba-a32b-283a6880ef46</Id>
+      </VariableWorksheet>
+      <CodeWorksheet Include="Code.st">
+         <Id>04390291-d0cf-40fa-8fb8-2d5c775394f8</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>0</ParentIndex>
+      </CodeWorksheet>
+   </ItemGroup>
+</Metadata>

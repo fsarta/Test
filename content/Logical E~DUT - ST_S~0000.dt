@@ -1,0 +1,310 @@
+(* =============================================================================
+   SmartPick_iC - Vision-Guided High-Speed Picking Suite
+   Target: Yaskawa iC 9226M-EC (iCube Engineer v2026.6) | IEC 61131-3 ST
+   -----------------------------------------------------------------------------
+   Module    : 08_Robot
+   Worksheet : DUT - ST_SP_RobotTypes
+   -----------------------------------------------------------------------------
+   Purpose   : Robot layer data model: belt tracking frames, multi-cup tool
+               configs, 3-point path offsets, robot configuration, job records,
+               and live status telemetry.
+   -----------------------------------------------------------------------------
+   Version   : 2.0.0 - Full IEC 61131-3 / iCube 2026.6 compliance refactoring
+   ============================================================================= *)
+
+TYPE
+    ET_SP_MvKind :
+    (
+        None      := 0,       (* No motion request *)
+        Home      := 1,       (* Homing sequence *)
+        LinearAbs := 2,       (* Absolute linear move to static target (MCS) *)
+        TrackAbs  := 3,       (* Tracked move to belt-synchronized target (PCS) *)
+        DirectAbs := 4,       (* Fast point-to-point move to static target (MCS) *)
+        PathMove  := 5        (* Multi-segment continuous path via FB_SP_PathExec / MC_MovePath *)
+    );
+END_TYPE
+
+TYPE
+    ARR_CARTESIAN_REF16 : ARRAY[1..16] OF MC_CARTESIAN_REF;
+END_TYPE
+
+TYPE
+    ST_SP_PathPt : STRUCT
+        iSegKind   : SINT;             (* 0 = Line, 1 = Arc, 2 = Spline *)
+        stPose     : MC_CARTESIAN_REF; (* 6-DOF waypoint relative to path origin [mm, deg] *)
+        stAux      : MC_CARTESIAN_REF; (* Optional arc intermediate/center pose [mm, deg] *)
+        rVelFactor : LREAL;            (* Segment speed factor [0.05..1.0], 0 = 1.0 *)
+        rBlendRad  : LREAL;            (* Corner blending radius at waypoint [mm] *)
+    END_STRUCT;
+END_TYPE
+
+TYPE
+    ARR_SP_PathPt16 : ARRAY[1..16] OF ST_SP_PathPt;
+END_TYPE
+
+TYPE
+    ST_SP_PathDef : STRUCT
+        bUsed       : BOOL;            (* Path slot enabled *)
+        sName       : STRING[16];      (* Human-readable path name *)
+        uiExtPathId : UINT;            (* Optional external firmware path ID for MC_MovePath *)
+        uiNumPts    : UINT;            (* Active waypoints 1..16 *)
+        rPathVel    : LREAL;           (* Nominal tangential speed [mm/s] *)
+        rPathAcc    : LREAL;           (* Path acceleration/deceleration [mm/s2], 0 = robot rAcc *)
+        eEndPrec    : ET_SP_Precision; (* Blending precision at end of path *)
+        astPts      : ARR_SP_PathPt16; (* Waypoint table 1..16 *)
+    END_STRUCT;
+END_TYPE
+
+TYPE
+    ARR_SP_PathDef8 : ARRAY[1..8] OF ST_SP_PathDef;
+END_TYPE
+
+TYPE
+    ST_SP_BeltFrame : STRUCT
+        bUsed     : BOOL;           (* Feed wired for native tracking *)
+        stWorld   : ST_SP_Transf2D; (* Feed -> world frame transform *)
+        iDir      : SINT;           (* Belt travel sign (+1 / -1) *)
+        rOrgX     : LREAL;          (* Belt CS origin X in world/MCS [mm] *)
+        rOrgY     : LREAL;          (* Belt CS origin Y in world/MCS [mm] *)
+        rOrgZ     : LREAL;          (* Belt CS origin Z in world/MCS [mm] *)
+        rPhi      : LREAL;          (* Belt CS rotation in world [deg], +X downstream *)
+        rRx       : LREAL;          (* Belt CS roll Rx in world [deg] *)
+        rRy       : LREAL;          (* Belt CS pitch Ry in world [deg] *)
+        rSyncDist : LREAL;          (* Sync-in conveyor distance [mm] (> 0) *)
+        rZBelt    : LREAL;          (* Belt surface height in world [mm] *)
+    END_STRUCT;
+END_TYPE
+
+TYPE
+    ARR_ST_SP_BeltFrame : ARRAY[1..8] OF ST_SP_BeltFrame;
+END_TYPE
+
+TYPE
+    ST_SP_TrkSyncIn : STRUCT
+        ConveyorDistance : LREAL;   (* Sync-in conveyor distance [mm], > 0 *)
+    END_STRUCT;
+END_TYPE
+
+TYPE
+    ST_SP_TrkOpt : STRUCT
+        SyncIn : ST_SP_TrkSyncIn;   (* Sync-in window parameters *)
+    END_STRUCT;
+END_TYPE
+
+TYPE
+    ST_SP_ToolCfg : STRUCT
+        bUsed        : BOOL;            (* Tool present *)
+        sName        : STRING[16];      (* Human-readable tool name *)
+        bSuction     : BOOL;            (* TRUE = suction, FALSE = mechanical grip *)
+        rMaxWeight   : REAL;            (* Payload capacity [g], 0 = unlimited *)
+        uiPickOutCh  : UINT;            (* Pick output channel (0 = auto) *)
+        uiPlaceOutCh : UINT;            (* Place output channel (0 = auto) *)
+        uiFbkInCh    : UINT;            (* Feedback input channel (0 = auto) *)
+        tGrip        : TIME;            (* Grip duration before motion release *)
+        tRelease     : TIME;            (* Release duration before departure *)
+        rAdvance     : LREAL;           (* Advance timing distance [mm] *)
+        uiCups       : UINT;            (* Active cups 1..4 *)
+        bSingleType  : BOOL;               (* Tool holds one type per cycle *)
+        astCups      : ARR_CARTESIAN_REF4; (* Cup 6-DOF offsets relative to TCP [mm, deg] *)
+        auiCupFbkCh  : ARR_SP_Uint4;       (* Per-cup feedback channels (0 = tool fbk) *)
+        rMatchTol    : LREAL;              (* Cluster cup-to-item match tolerance [mm] *)
+        rTiltTol     : LREAL;              (* Cluster Rx/Ry tilt tolerance [deg], 0 = ignore *)
+        rCapCog      : LREAL;              (* Max CoG offset from TCP [mm], 0 = off *)
+        bHasProcHead : BOOL;               (* TRUE = dual-head EOAT with dedicated process/dispense head *)
+        stProcTcp    : MC_CARTESIAN_REF;   (* Process head 6-DOF offset relative to master TCP/flange [mm, deg] *)
+        rProcAppDz   : LREAL;              (* Approach/lift Z clearance above path start/end [mm] *)
+    END_STRUCT;
+END_TYPE
+
+TYPE
+    ARR_SP_ToolCfg4 : ARRAY[1..4] OF ST_SP_ToolCfg;
+END_TYPE
+
+TYPE
+    ST_SP_ToolStat : STRUCT
+        bGripping : BOOL;         (* Grip sequence running *)
+        bHolding  : BOOL;         (* Part held *)
+        bFbk      : BOOL;         (* Raw feedback input *)
+        udiPicks  : UDINT;        (* Completed picks *)
+        udiPlaces : UDINT;        (* Completed releases *)
+        abCupFbk  : ARR_SP_Bool4; (* Per-cup feedback snapshot *)
+        uiCupOk   : UINT;         (* Cups confirmed holding *)
+    END_STRUCT;
+END_TYPE
+
+TYPE
+    ARR_SP_ToolStat4 : ARRAY[1..4] OF ST_SP_ToolStat;
+END_TYPE
+
+TYPE
+    ST_SP_PathOff : STRUCT
+        rAppDx        : LREAL;    (* Approach X offset [mm] *)
+        rAppDy        : LREAL;    (* Approach Y offset [mm] *)
+        rAppDz        : LREAL;    (* Approach Z offset above point [mm] *)
+        rAppDrx       : LREAL;    (* Approach Rx delta [deg] *)
+        rAppDry       : LREAL;    (* Approach Ry delta [deg] *)
+        rAppDrz       : LREAL;    (* Approach Rz delta [deg] *)
+        rDepDx        : LREAL;    (* Depart X offset [mm] *)
+        rDepDy        : LREAL;    (* Depart Y offset [mm] *)
+        rDepDz        : LREAL;    (* Depart Z offset [mm] *)
+        rDepDrx       : LREAL;    (* Depart Rx delta [deg] *)
+        rDepDry       : LREAL;    (* Depart Ry delta [deg] *)
+        rDepDrz       : LREAL;    (* Depart Rz delta [deg] *)
+        rPtDz         : LREAL;    (* Point Z correction [mm] *)
+        rPtDrx        : LREAL;    (* Point Rx correction [deg] *)
+        rPtDry        : LREAL;    (* Point Ry correction [deg] *)
+        rPtDrz        : LREAL;    (* Point Rz correction [deg] *)
+        bAppToolFrame : BOOL;     (* TRUE = apply approach/depart XYZ in tool frame *)
+        uiPrePathId   : UINT;     (* 1..8 = PrePickPath on infeed or PrePlacePath on outfeed; 0 = off *)
+        uiPostPathId  : UINT;     (* 1..8 = StationPath after infeed pick or PostPlacePath after outfeed release; 0 = off *)
+    END_STRUCT;
+END_TYPE
+
+TYPE
+    ARR_SP_PathOff32 : ARRAY[1..32] OF ST_SP_PathOff;
+END_TYPE
+
+TYPE
+    ARR_SP_PathOff8x32 : ARRAY[1..8] OF ARR_SP_PathOff32;
+END_TYPE
+
+TYPE
+    ST_SP_CycleAct : STRUCT
+        bEnable      : BOOL;          (* Action rule active *)
+        eState       : ET_SP_RobState;(* Robot FSM state where rule is evaluated *)
+        eTrig        : ET_SP_ActTrig; (* Trigger condition *)
+        eKind        : ET_SP_ActKind; (* Output action kind *)
+        eSafe        : ET_SP_ActSafe; (* Behavior on Stop / Pause / Fault *)
+        uiOutCh      : UINT;          (* Aux DO channel 1..32 or AO channel 1..16 *)
+        uiTypeFilter : UINT;          (* Product type filter 1..32, 0 = all *)
+        uiToolFilter : UINT;          (* Tool index filter 1..4, 0 = all *)
+        bFireOnce    : BOOL;          (* TRUE = once per state visit; FALSE = modulate *)
+        rTrigParam   : LREAL;         (* Trigger threshold [mm] or [ms] *)
+        rValA        : LREAL;         (* Target AO value or pulse width [ms] *)
+        rValB        : LREAL;         (* Start AO value / Safe value / velocity gain *)
+        rBlend       : LREAL;         (* Smoothing distance/time or velocity range *)
+    END_STRUCT;
+END_TYPE
+
+TYPE
+    ARR_SP_CycleAct16 : ARRAY[1..16] OF ST_SP_CycleAct;
+END_TYPE
+
+TYPE
+    ST_SP_RobCfg : STRUCT
+        bUsed        : BOOL;               (* Robot enabled in cell layout *)
+        sName        : STRING[16];         (* Human-readable robot name *)
+        uiGroup      : UINT;               (* Firmware kinematic group index *)
+        stBase       : MC_CARTESIAN_REF;   (* Robot MCS base 6-DOF pose in WCS [mm, deg] *)
+        uiNumTools   : UINT;               (* Configured tools 1..4 *)
+        astTools     : ARR_SP_ToolCfg4;    (* Tool configuration table 1..4 *)
+        rVelApp      : LREAL;              (* Approach/depart velocity [mm/s] *)
+        rVelTrack    : LREAL;              (* Tracking pick velocity [mm/s] *)
+        rVelPlace    : LREAL;              (* Place velocity [mm/s] *)
+        rAcc         : LREAL;              (* Acceleration [mm/s2] *)
+        rDec         : LREAL;              (* Deceleration [mm/s2] *)
+        ePrecApp     : ET_SP_Precision;    (* Approach/depart blending mode *)
+        ePrecPick    : ET_SP_Precision;    (* Pick blending mode *)
+        ePrecPlace   : ET_SP_Precision;    (* Place blending mode *)
+        rZoneTight   : LREAL;              (* ZoneTight blending radius [mm] *)
+        rZoneWide    : LREAL;              (* ZoneWide blending radius [mm] *)
+        rZSafe       : LREAL;              (* Safe travel height above belt [mm] *)
+        tHomeTimeout : TIME;               (* Homing supervision timeout *)
+        eGripMode    : ET_SP_GripMode;     (* Sync / Partial / Async *)
+        uiMaxGrip    : UINT;               (* Max parts per cycle 1..4 *)
+        bVerifyPick  : BOOL;               (* Verify grip feedback at pick *)
+        bVerifyPlace : BOOL;               (* Verify vacuum drop at release *)
+        bDeferVerify : BOOL;               (* Deferred holding check before close *)
+        uiRetries    : UINT;               (* Retry count before NG *)
+        abiCamOwner  : ARR_SP_Bool2;       (* Camera ownership eligibility 1..2 *)
+        astOff       : ARR_SP_PathOff8x32; (* Path offsets 8 feeds x 32 types *)
+        uiNumAct     : UINT;               (* Active in-cycle action rules 0..16 *)
+        astAct       : ARR_SP_CycleAct16;  (* In-cycle action rule table 1..16 *)
+        astPaths     : ARR_SP_PathDef8;    (* Process path definitions 1..8 *)
+        stStationOrg : MC_CARTESIAN_REF;   (* Stationary process tool WCS origin for StationPath [mm, deg] *)
+    END_STRUCT;
+END_TYPE
+
+TYPE
+    ST_SP_JobItem : STRUCT
+        stItem          : ST_SP_TrkItem;    (* Reserved source item *)
+        iIdx            : INT;              (* Pick feed queue index 1..200 *)
+        iIdxPlace       : INT;              (* Outfeed target queue index 1..200, 0 = none *)
+        iFeedPick       : SINT;             (* Pick feed 1..8 (0 for place-only) *)
+        iFeedPlace      : SINT;             (* Place feed 1..8 (0 for pick-only) *)
+        stTgt           : ST_SP_TrkItem;    (* Placement target snapshot *)
+        uiTool          : UINT;             (* Tool index 1..4 *)
+        uiCup           : UINT;             (* Cup index 1..4 *)
+        p3Pick          : MC_CARTESIAN_REF; (* World 6-DOF pick pose [mm, deg] *)
+        p3Place         : MC_CARTESIAN_REF; (* World 6-DOF place pose [mm, deg] *)
+        bPick           : BOOL;             (* Job includes pick *)
+        bPlace          : BOOL;             (* Job includes place *)
+        bPicked         : BOOL;             (* Pick completed *)
+        bPlaced         : BOOL;             (* Place completed *)
+        bVerified       : BOOL;             (* Deferred verification passed *)
+        bNg             : BOOL;             (* Item failed *)
+        uiPrePickPath   : UINT;             (* Per-job override for PrePickPath 1..8 (0 = use astOff) *)
+        uiStationPath   : UINT;             (* Per-job override for StationPath 1..8 (0 = use astOff) *)
+        uiPrePlacePath  : UINT;             (* Per-job override for PrePlacePath 1..8 (0 = use astOff) *)
+        uiPostPlacePath : UINT;             (* Per-job override for PostPlacePath 1..8 (0 = use astOff) *)
+    END_STRUCT;
+END_TYPE
+
+TYPE
+    ARR_SP_JobItem4 : ARRAY[1..4] OF ST_SP_JobItem;
+END_TYPE
+
+TYPE
+    ST_SP_Job : STRUCT
+        eKind      : ET_SP_JobKind;   (* Pick / Place / PickPlace *)
+        iRobot     : SINT;            (* Assigned robot 1..4 *)
+        uiCount    : UINT;            (* Valid items 1..4 *)
+        astItems   : ARR_SP_JobItem4; (* Job items 1..4 *)
+        eExec      : ET_SP_GripExec;   (* AsyncCup / SyncAll *)
+        stSyncPick : MC_CARTESIAN_REF; (* Cluster TCP 6-DOF pose at pick event *)
+    END_STRUCT;
+END_TYPE
+
+TYPE
+    ARR_SP_Job4 : ARRAY[1..4] OF ST_SP_Job;
+END_TYPE
+
+TYPE
+    ST_SP_RobCmd : STRUCT
+        bHome   : BOOL;             (* Start homing sequence *)
+        bStop   : BOOL;             (* Immediate controlled stop *)
+        bReset  : BOOL;             (* Fault reset *)
+        bPause  : BOOL;             (* Freeze job *)
+        bResume : BOOL;             (* Resume from freeze *)
+        bDryRun : BOOL;             (* Trial run lock: no grip, raised Z *)
+    END_STRUCT;
+END_TYPE
+
+TYPE
+    ST_SP_RobStat : STRUCT
+        eState         : ET_SP_RobState; (* Robot state machine state *)
+        bOnline        : BOOL;           (* Group enabled and homed *)
+        bReady         : BOOL;           (* Accepting new jobs *)
+        bBusy          : BOOL;           (* Executing a job *)
+        bFault         : BOOL;           (* Latched robot fault *)
+        bPaused        : BOOL;           (* Frozen by pause or zone guard *)
+        bHolding       : BOOL;           (* Any tool holding *)
+        bDryRun        : BOOL;           (* Dry-run active *)
+        uiCurTool      : UINT;           (* Active tool index *)
+        uiCurFeed      : DINT;           (* Active pick feed (0 when idle) *)
+        uiCurPlaceFeed : UINT;           (* Active place feed (0 when idle) *)
+        bTrkPlace      : BOOL;           (* Native tracked place armed *)
+        uiJobCnt       : UINT;           (* Items in current job *)
+        uiToolMask     : UINT;             (* Bit i-1 = tool i idle *)
+        p2Now          : MC_CARTESIAN_REF; (* Live TCP 6-DOF world pose [mm, deg] *)
+        udiCycles      : UDINT;            (* Completed cycles *)
+        udiPicks       : UDINT;            (* Lifetime picks *)
+        udiPlaces      : UDINT;            (* Lifetime placements *)
+        rLoadPct       : LREAL;            (* Estimated load [0..1] *)
+        uiErrId        : UINT;             (* Active error code (0 = healthy) *)
+        udiActFired    : UDINT;            (* Completed in-cycle action triggers *)
+        uiActivePath   : UINT;             (* Currently executing process path ID 1..8 (0 = none) *)
+        uiPathSeg      : UINT;             (* Active path segment index 1..16 *)
+        rPathProgPct   : LREAL;            (* Active path completion percentage [0..100] *)
+    END_STRUCT;
+END_TYPE

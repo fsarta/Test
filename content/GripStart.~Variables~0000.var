@@ -1,0 +1,10 @@
+{ CustomGroupDefinition('c4273e12-7019-403a-a7c4-22280539a10b', '') }
+{ CustomGroupDefinition('1eec2e2f-3a29-4d1c-a6cd-bbae98e0fad1', 'VAR_INPUT') }
+
+VAR_INPUT
+    iTool : SINT { CustomGroupReference('1eec2e2f-3a29-4d1c-a6cd-bbae98e0fad1') } {Id('44a07c7a-d761-435d-9e9e-6ea6baa629e5')}; (*Tool selector 1..4*)
+END_VAR
+
+VAR
+    diMs : DINT { CustomGroupReference('c4273e12-7019-403a-a7c4-22280539a10b') } {Id('954aaf8d-0055-53b4-b9c0-a3a05a1e8d1c')}; (*Configured grip time [ms]*)
+END_VAR

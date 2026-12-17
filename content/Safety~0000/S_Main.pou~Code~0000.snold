@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<body xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<LD>
+</LD>
+<addData>
+<data name="docInformation" handleUnknown="preserve">
+<docInformation xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<version>2.999.999.999.999:A2.0</version>
+</docInformation>
+</data>
+</addData>
+</body>

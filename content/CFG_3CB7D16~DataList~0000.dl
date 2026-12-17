@@ -1,0 +1,2865 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataListDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="DataList.xsd" Version="1.3">
+  <DataList Id="ff86dee0-2287-44c9-b309-9730a76320ad" ConfigurationUri="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/3cb7d167-8e05-48d0-9cf5-47f5ab01a197" PlcIdentifier="eafc8c38-2832-478e-bf93-c23ca5310083" TargetAttributes="PlcNext,ResourceGlobalPorts,Safety" TargetVersion="xx/2026.6.0" UICulture="en-US">
+    <Datum Uuid="87dc9907-9ff6-4035-b325-a4c3a3cfae86">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="8c79e8f4-4dd8-45b2-95a4-2e17fd65779c" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Higher level PLC in RUN</Comment>
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PND_S1_PLC_RUN</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="0" ObjectId="/PDList/PD[@uid=pndpd1]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PND_S1_PLC_RUN</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="0f6f2c1c-8247-4b7d-9823-e4bd40e4f44f">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="d89f9f08-d357-41c0-9ea2-3985b0b617a9" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Connection to Profinet-Controller</Comment>
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PND_S1_VALID_DATA_CYCLE</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="1" ObjectId="/PDList/PD[@uid=pndpd2]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PND_S1_VALID_DATA_CYCLE</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="33edbf53-1013-4f09-94f2-acf7612b6cb7">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="8171aeb3-4f17-4ded-96c5-63c76ee80ca1" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>IOP status of the higher-level control system</Comment>
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PND_S1_OUTPUT_STATUS_GOOD</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="2" ObjectId="/PDList/PD[@uid=pndpd3]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PND_S1_OUTPUT_STATUS_GOOD</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="59441de2-3e11-41a6-830c-ad501adf4e93">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="d067768e-f04b-4324-8682-2c2fb5f6e653" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>IOC status of the higher-level control system</Comment>
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PND_S1_INPUT_STATUS_GOOD</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="3" ObjectId="/PDList/PD[@uid=pndpd4]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PND_S1_INPUT_STATUS_GOOD</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="7a3c8df6-6a14-4663-8816-d4a7d1e89cc6">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="672a0e04-4833-45f1-ac9d-5deee10d788b" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Process data length</Comment>
+        <DataType>WORD</DataType>
+        <InitValue>WORD#16#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PND_S1_DATA_LENGTH</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="4" ObjectId="/PDList/PD[@uid=pndpd5]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>Bitstring16</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PND_S1_DATA_LENGTH</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="3a76386a-def4-4664-8d80-21e883c5a867">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="3e31dd68-5508-435a-a328-15ece0a93d69" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Output process data</Comment>
+        <DataType>PND_IO_512</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PND_S1_OUTPUTS</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="5" ObjectId="/PDList/PD[@uid=pndpd6]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Write</Access>
+        <DataType>Octetstring[512]</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PND_S1_OUTPUTS</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="732a6ac8-5a2a-4ad3-a22e-c309902e57b1">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="f552b07c-3831-42a0-a1df-08e83246d32e" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Input process data</Comment>
+        <DataType>PND_IO_512</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PND_S1_INPUTS</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="6" ObjectId="/PDList/PD[@uid=pndpd7]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>Octetstring[512]</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PND_S1_INPUTS</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="e5e23ee6-a5ef-4684-aa83-5513174a7ac2">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="da919c3f-c441-4ca7-8180-f701126e961d" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>INT</DataType>
+        <InitValue>INT#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PND_IO_DRIVEN_BY_PLC</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="7" ObjectId="/PDList/PD[@uid=pndpd8]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>Signed16</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PND_IO_DRIVEN_BY_PLC</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="052917ea-730e-4438-824a-93b12ce36c79">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="cfcdb3b3-e898-4c20-8940-c09f03507ce3" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>ESM_DAT</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>ESM_DATA</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="0" ObjectId="/PDList/PD[@uid=pdesm1]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_1">
+        <Access>Read</Access>
+        <DataType>ESM_DAT</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>ESM_DATA</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="deaa8729-377f-4f1d-b44c-a7d319564a03">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="2c547199-3f91-4a2f-938e-fc525b5bb052" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>RTC_TYPE</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>RTC</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="1" ObjectId="/PDList/PD[@uid=pddi1]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_1">
+        <Access>Read</Access>
+        <DataType>RTC_TYPE</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>RTC</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="bcf61aca-3e69-415f-be18-16429de07cc3">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="82ca7f74-293c-4b9f-a058-66a678a8e7a7" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>DEVICE_STATE_TYPE</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>DEVICE_STATE</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="2" ObjectId="/PDList/PD[@uid=pddi2]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_1">
+        <Access>Read</Access>
+        <DataType>DEVICE_STATE_TYPE</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>DEVICE_STATE</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="d9e21b10-fb80-41c7-9f69-8cdc2581a96b">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="edf17729-b3a3-45dc-bb7e-f41b9890f3c1" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>PARTITION_INFO</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>USER_PARTITION</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="3" ObjectId="/PDList/PD[@uid=pddi4]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_1">
+        <Access>Read</Access>
+        <DataType>PARTITION_INFO</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>USER_PARTITION</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="bc8b317e-0b42-48cb-9c4c-7642d57156c7">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="8ab39bc9-1800-4b4e-add5-9127c18ac410" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PNIO_SYSTEM_BF</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="8" ObjectId="/PDList/PD[@uid=pncpd1]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PNIO_SYSTEM_BF</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="1d336d1f-3213-4791-b455-2f3b4f2a0e92">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="06812cb3-0beb-4aaa-b16e-763305d5c599" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PNIO_SYSTEM_SF</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="9" ObjectId="/PDList/PD[@uid=pncpd2]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PNIO_SYSTEM_SF</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="abd82c29-5879-46c9-b7eb-5e3ca6028f70">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="e602bb1a-e4e0-41e8-b031-f342542cd0d6" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PNIO_MAINTENANCE_DEMANDED</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="10" ObjectId="/PDList/PD[@uid=pncpd3]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PNIO_MAINTENANCE_DEMANDED</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="07b349b6-d593-4471-8303-401ce153de88">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="bc5c1452-694c-4218-b80f-5e455fb87a91" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PNIO_MAINTENANCE_REQUIRED</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="11" ObjectId="/PDList/PD[@uid=pncpd4]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PNIO_MAINTENANCE_REQUIRED</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="5daa0926-5e50-405d-aac2-b1ab16cc9bd7">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="57dded77-b4a7-4944-8f6f-38708969f0e4" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PNIO_DIAG_AVAILABLE</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="12" ObjectId="/PDList/PD[@uid=pncpd11]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PNIO_DIAG_AVAILABLE</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="5ea2b20c-8ec0-4de5-a910-2fc5de484abc">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="0432679f-df17-49a9-9abb-a1930921633e" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>WORD</DataType>
+        <InitValue>WORD#16#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PNIO_CONFIG_STATUS</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="13" ObjectId="/PDList/PD[@uid=pncpd5]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>Bitstring16</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PNIO_CONFIG_STATUS</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="3914f72d-0ad4-4849-b17b-302266fcb4ce">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="dadc6eb7-69f0-4d7e-8fbb-f55a55b0adb1" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PNIO_CONFIG_STATUS_ACTIVE</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="14" ObjectId="/PDList/PD[@uid=pncpd6]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PNIO_CONFIG_STATUS_ACTIVE</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="4d00fe56-cafa-4b9b-b8c4-e199ac2f1c35">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="dc9cb465-8f99-4b56-870c-73a193c06974" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PNIO_CONFIG_STATUS_READY</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="15" ObjectId="/PDList/PD[@uid=pncpd7]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PNIO_CONFIG_STATUS_READY</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="215c158e-65fb-4431-979d-c35970205166">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="e3100e4f-fbdd-4b1c-b30c-a6a2d90b8fa4" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PNIO_CONFIG_STATUS_CFG_FAULT</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="16" ObjectId="/PDList/PD[@uid=pncpd8]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PNIO_CONFIG_STATUS_CFG_FAULT</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="94aefb78-83d6-435a-a3ef-32d05617bd2a">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="7a6efc38-6b66-4000-ad1e-29a0707bc124" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PNIO_FORCE_FAILSAFE</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="17" ObjectId="/PDList/PD[@uid=pncpd9]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Write</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PNIO_FORCE_FAILSAFE</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="f6af22b3-88b7-4b4d-8222-e2fa472d222b">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="1be694cb-06b3-4371-98ed-cba580eb2b5c" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PNIO_FORCE_PRIMARY</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="18" ObjectId="/PDList/PD[@uid=pncpd10]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_4">
+        <Access>Write</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>PNIO_FORCE_PRIMARY</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="2a54081a-0f7b-4702-93a2-fbe70a30ab8f">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="79577ad0-9101-423b-b233-40fa4becb827" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address>%MW1.30000</Address>
+        <Comment />
+        <DataType>UINT</DataType>
+        <InitValue>UINT#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>IP_ACTIVE_SOCKETS</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+        <Constraint TypeName="Ade.DataList.Constraints.Unconnectable, Ade.DataListImpl" Parameters="ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="e8bbfd2a-6494-4a94-a030-cb6cbaf8ce0e">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="ce45405f-ac1d-4f7f-94e9-2cf974d90400" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address>%MW1.30100</Address>
+        <Comment />
+        <DataType>UINT</DataType>
+        <InitValue>UINT#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>TLS_ACTIVE_SOCKETS</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+        <Constraint TypeName="Ade.DataList.Constraints.Unconnectable, Ade.DataListImpl" Parameters="ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="8d326848-d150-4bef-8158-a1b22ceaacf3">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="8e464d59-e00d-4862-b005-96de4fd6c0fc" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>SPNSV2_TYPE</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>SPLC</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="0" ObjectId="/PDList/PD[@uid=spnspd160]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_11">
+        <Access>Read</Access>
+        <DataType>SPNSV2_TYPE</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>SPLC</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="9cbd5dde-7cdd-4557-9b75-07ecbef7a72a">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="f1b6cf25-571d-49ec-836b-42cc90e5f3e7" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>SPLC_CONTROL_TYPE</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>SPLC_CONTROL_COMMAND</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="1" ObjectId="/PDList/PD[@uid=spnspd201]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_11">
+        <Access>Write</Access>
+        <DataType>SPLC_CONTROL_TYPE</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>SPLC_CONTROL_COMMAND</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="a124fbe9-a74b-49c1-9c67-ad30332f603d">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="280ed613-e4d5-4c73-98b9-2ac1869ec77f" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>SPLC_CONTROL_TYPE</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>SPLC_CONTROL_CONFIRM</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="2" ObjectId="/PDList/PD[@uid=spnspd202]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_11">
+        <Access>Read</Access>
+        <DataType>SPLC_CONTROL_TYPE</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>SPLC_CONTROL_CONFIRM</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="cbd413a3-6dad-4ced-b34b-b2be77790902">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="5318d6b9-0771-4605-afda-2112e878d968" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>EtherCAT master state</Comment>
+        <DataType>UDINT</DataType>
+        <InitValue>UDINT#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>EC_MASTER_STATE</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="0" ObjectId="/PDList/PD[@uid=ecatComVar1]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_ecat">
+        <Access>Read</Access>
+        <DataType>Unsigned32</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>EC_MASTER_STATE</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="3c0df335-ba1b-43a6-9f30-3929365170c4">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="f992472c-a2d8-4351-a4de-ac0f30125736" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>EtherCAT topology ok</Comment>
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>EC_TOPOLOGY_OK</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="1" ObjectId="/PDList/PD[@uid=ecatComVar2]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_ecat">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>EC_TOPOLOGY_OK</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="93cb94d7-1f34-4220-93b1-2e3948564fa7">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="1d3fc31b-65e9-4b1e-a894-d523caf89b02" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>EtherCAT DC in sync</Comment>
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>EC_DC_IN_SYNC</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="2" ObjectId="/PDList/PD[@uid=ecatComVar3]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_ecat">
+        <Access>Read</Access>
+        <DataType>Boolean</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>EC_DC_IN_SYNC</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="218150b3-461d-42c6-96ec-53c25523c9e4">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="4a7af692-b16c-476a-9447-5b5ae5b34780" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>EtherCAT slaves state</Comment>
+        <DataType>EC_ByteArray513</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>EC_SLAVE_STATE</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="3" ObjectId="/PDList/PD[@uid=ecatComVar4]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_ecat">
+        <Access>Read</Access>
+        <DataType>EC_ByteArray513</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>EC_SLAVE_STATE</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="6216c56c-3942-4cbe-9b85-cbfc675fb517">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="2b3d3615-e7a6-43fa-be66-73ccb512f97f" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>EtherCAT slaves last al status code</Comment>
+        <DataType>EC_WordArray513</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>EC_SLAVE_LAST_AL_STATUS_CODE</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="4" ObjectId="/PDList/PD[@uid=ecatComVar5]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_ecat">
+        <Access>Read</Access>
+        <DataType>EC_WordArray513</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>EC_SLAVE_LAST_AL_STATUS_CODE</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="a0d84efc-855e-40b1-af16-a01896a6db09">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="452ca523-34b5-4981-85e8-20cdd6be10b3" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>EtherCAT Number of frames lost in cyclic communication</Comment>
+        <DataType>UDINT</DataType>
+        <InitValue>UDINT#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>EC_CYCLIC_LOST_FRAMES</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="5" ObjectId="/PDList/PD[@uid=ecatComVar6]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_ecat">
+        <Access>Read</Access>
+        <DataType>Unsigned32</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>EC_CYCLIC_LOST_FRAMES</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="979f2c69-6493-4a38-b1d1-fb35d653dd3d">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="1f7f3704-28a0-4b95-8c59-2c5775cc4395" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Array with station addresses of all configured slaves</Comment>
+        <DataType>EC_WordArray513</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>EC_SLAVE_STATION_ADDRESS</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="6" ObjectId="/PDList/PD[@uid=ecatComVar7]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_ecat">
+        <Access>Read</Access>
+        <DataType>EC_WordArray513</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>EC_SLAVE_STATION_ADDRESS</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="5ff09eba-84d0-418a-bcd5-86a438c2f2e9">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="3d4985ff-60b5-4f37-8554-ed3bee6f2323" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>The SliceBus data exchange is active</Comment>
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>SB_DATA_VALID</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="0" ObjectId="/PDList/PD[@uid=slice001]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_SliceBus">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>SB_DATA_VALID</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="f33ed4b9-80c7-42b5-aae2-229b25a363bb">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="e5f5b809-a072-4705-8a01-53d0055057d7" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>The SliceBus topology is valid.</Comment>
+        <DataType>BOOL</DataType>
+        <InitValue>FALSE</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>SB_TOPOLOGY_OK</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="1" ObjectId="/PDList/PD[@uid=slice002]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_SliceBus">
+        <Access>Read</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>SB_TOPOLOGY_OK</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="31a6edfb-0a66-4c66-a927-2a07c7908019">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="516f84d3-dec2-4ce3-8882-10fc41787543" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>SliceBus diagnostic state for each module.</Comment>
+        <DataType>ULINT</DataType>
+        <InitValue>ULINT#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>SB_DIAG_ALARM_STATUS</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="2" ObjectId="/PDList/PD[@uid=slice003]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_SliceBus">
+        <Access>Read</Access>
+        <DataType>Unsigned64</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>SB_DIAG_ALARM_STATUS</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="bc3ec4fa-b1df-436f-a28d-689a581b467c">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="c19b8dc3-1d5b-4ee2-bc0e-f6f27491cbdd" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>SliceBus diagnostic alarm acknowledge state for each module.</Comment>
+        <DataType>ULINT</DataType>
+        <InitValue>ULINT#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>SB_DIAG_ALARM_ACK_PENDING</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+      <Role TypeName="ProcessDatum" ObjectIndex="3" ObjectId="/PDList/PD[@uid=slice004]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_SliceBus">
+        <Access>Read</Access>
+        <DataType>Unsigned64</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>SB_DIAG_ALARM_ACK_PENDING</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="9190eaa4-27f6-4350-b927-55c919a8c13a">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="7484d47e-f66e-4e1e-8fac-ddecf32c0989" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address>%ML1.10000</Address>
+        <Comment />
+        <DataType>ULINT</DataType>
+        <InitValue>ULINT#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PLC_CRC_PRJ</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+        <Constraint TypeName="Ade.DataList.Constraints.Unconnectable, Ade.DataListImpl" Parameters="ProcessDatum" />
+      </Role>
+    </Datum>
+    <Datum Uuid="e5852f6e-cb40-49dd-8749-6922b9103a4e">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="877ea983-3fda-4a3c-9ec8-70234e49541a" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment />
+        <DataType>PLC_STATE_TYPE</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>PLC_STATE</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.Uncopyable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.Undeletable, Ade.DataListImpl" Parameters="" />
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Comment,IsOpc,IsHmi,IsProficloud" />
+      </Role>
+    </Datum>
+    <Datum Uuid="064fde01-1518-46d8-9858-dbd0ff169012">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="75e9edf6-c47e-497d-a0e1-10118736e502" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>UINT</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_SERVO</Name>
+        <PortDataType>UINT</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="4ef378e3-9673-4492-9358-e3677e4caa7b">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="75e9edf6-c47e-497d-a0e1-10118736e502" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>UINT</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_SERVO</Name>
+        <PortDataType>UINT</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="a605f9b5-9dd6-4e0f-92bc-4d25b8642222">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="7ac4cbbd-8f2f-4964-9bd6-c360ad74b7b7" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>UINT</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_EXTERNAL</Name>
+        <PortDataType>UINT</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="d9830802-3f24-4c46-9721-8af7e7c29e76">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="7ac4cbbd-8f2f-4964-9bd6-c360ad74b7b7" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>UINT</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_EXTERNAL</Name>
+        <PortDataType>UINT</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="78641c54-f72b-4e1b-86d4-d20ed0eb2798">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="205c2c23-1eae-4adc-8bfa-5d38ec310210" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>UINT</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_VIRTUAL</Name>
+        <PortDataType>UINT</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="848fe879-a9f4-4cbc-a198-dafd03ffe1ff">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="205c2c23-1eae-4adc-8bfa-5d38ec310210" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>UINT</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_VIRTUAL</Name>
+        <PortDataType>UINT</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="6aef6bce-c23c-45bf-841a-83b5e06734b0">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="bff58c19-e644-4f91-842c-3d173de2b265" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>UINT</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_OTHER</Name>
+        <PortDataType>UINT</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="4ea71045-81ca-46fe-b5c7-6054a96f6111">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="bff58c19-e644-4f91-842c-3d173de2b265" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>UINT</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_OTHER</Name>
+        <PortDataType>UINT</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="3b042a83-a401-4c30-a47e-1f5e5611f041">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="6888cd88-d684-42ed-a7f9-bba69e1aab2f" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>UINT</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_TOTAL</Name>
+        <PortDataType>UINT</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="c354346e-a27b-48e6-9b90-eb73bee4963b">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="6888cd88-d684-42ed-a7f9-bba69e1aab2f" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>UINT</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_TOTAL</Name>
+        <PortDataType>UINT</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="4b3a1b61-d668-46f0-be8c-c8eedca183ce">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="cc022332-18f6-4a2b-a900-bf53840f857d" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>FMK_MOTIONSCAN_TYPE</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_MOTIONSCAN_INFO</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="91d95b57-1137-4897-ba2b-6566ddfacec4">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="cc022332-18f6-4a2b-a900-bf53840f857d" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>FMK_MOTIONSCAN_TYPE</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_MOTIONSCAN_INFO</Name>
+        <PortDataType>FMK_MOTIONSCAN_TYPE</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="eddd31be-cf1b-4fee-b9c8-5eaba9bbacb5">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="cc022332-18f6-4a2b-a900-bf53840f857d" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>FMK_MOTIONSCAN_TYPE</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_MOTIONSCAN_INFO</Name>
+        <PortDataType>FMK_MOTIONSCAN_TYPE</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="4e9d5044-948a-4b73-945a-0b1b4c33789e">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="0" ObjectId="/PDList/PD[@uid=fmkExtComVar1]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Read</Access>
+        <DataType>Unsigned16</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>Y_FMK_AXISCOUNT_SERVO</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="75e9edf6-c47e-497d-a0e1-10118736e502" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>UINT</DataType>
+        <InitValue>UINT#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_SERVO</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="dc03f105-63cd-4092-a0db-727e4fe10b5d">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="1" ObjectId="/PDList/PD[@uid=fmkExtComVar2]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Read</Access>
+        <DataType>Unsigned16</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>Y_FMK_AXISCOUNT_VIRTUAL</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="205c2c23-1eae-4adc-8bfa-5d38ec310210" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>UINT</DataType>
+        <InitValue>UINT#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_VIRTUAL</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="cd221946-376a-4e61-bf12-13a7afd7fcff">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="2" ObjectId="/PDList/PD[@uid=fmkExtComVar3]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Read</Access>
+        <DataType>Unsigned16</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>Y_FMK_AXISCOUNT_EXTERNAL</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="7ac4cbbd-8f2f-4964-9bd6-c360ad74b7b7" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>UINT</DataType>
+        <InitValue>UINT#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_EXTERNAL</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="de5ef44e-7d5e-4b0c-8db4-51b261239987">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="3" ObjectId="/PDList/PD[@uid=fmkExtComVar4]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Read</Access>
+        <DataType>Unsigned16</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>Y_FMK_AXISCOUNT_OTHER</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="bff58c19-e644-4f91-842c-3d173de2b265" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>UINT</DataType>
+        <InitValue>UINT#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_OTHER</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="1033b24e-bc59-41f9-b899-79cdea829645">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="4" ObjectId="/PDList/PD[@uid=fmkExtComVar5]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Read</Access>
+        <DataType>Unsigned16</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>Y_FMK_AXISCOUNT_TOTAL</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="6888cd88-d684-42ed-a7f9-bba69e1aab2f" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>UINT</DataType>
+        <InitValue>UINT#0</InitValue>
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_AXISCOUNT_TOTAL</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="b795e38e-e813-4078-aba6-c83d74527d90">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="5" ObjectId="/PDList/PD[@uid=motionScanVar1]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Write</Access>
+        <DataType>Signed64</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>MOTIONSCAN_EXEC_TIME_THRESHOLD</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="cc022332-18f6-4a2b-a900-bf53840f857d" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e" MemberId=".EXEC_TIME_THRESHOLD">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>LINT</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_MOTIONSCAN_INFO.EXEC_TIME_THRESHOLD</Name>
+        <RootDataType>FMK_MOTIONSCAN_TYPE</RootDataType>
+        <RootMultiplicity>1</RootMultiplicity>
+        <Usage>Global</Usage>
+      </Role>
+    </Datum>
+    <Datum Uuid="e4ed31ce-72d2-459e-9b73-9aa82418caaa">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="6" ObjectId="/PDList/PD[@uid=motionScanVar2]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Write</Access>
+        <DataType>BOOL</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>MOTIONSCAN_METRICS_RESET</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="cc022332-18f6-4a2b-a900-bf53840f857d" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e" MemberId=".METRICS_RESET">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>BOOL</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_MOTIONSCAN_INFO.METRICS_RESET</Name>
+        <RootDataType>FMK_MOTIONSCAN_TYPE</RootDataType>
+        <RootMultiplicity>1</RootMultiplicity>
+        <Usage>Global</Usage>
+      </Role>
+    </Datum>
+    <Datum Uuid="b6e0d5f7-31cf-4a4f-93c1-6c74e4dce595">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="7" ObjectId="/PDList/PD[@uid=motionScanVar3]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Read</Access>
+        <DataType>Signed64</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>MOTIONSCAN_INTERVAL</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="cc022332-18f6-4a2b-a900-bf53840f857d" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e" MemberId=".INTERVAL">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>LINT</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_MOTIONSCAN_INFO.INTERVAL</Name>
+        <RootDataType>FMK_MOTIONSCAN_TYPE</RootDataType>
+        <RootMultiplicity>1</RootMultiplicity>
+        <Usage>Global</Usage>
+      </Role>
+    </Datum>
+    <Datum Uuid="c8c73527-690b-41b9-92a5-82de5e1cec35">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="8" ObjectId="/PDList/PD[@uid=motionScanVar4]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Read</Access>
+        <DataType>Signed64</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>MOTIONSCAN_LAST_EXEC_DURATION</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="cc022332-18f6-4a2b-a900-bf53840f857d" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e" MemberId=".LAST_EXEC_DURATION">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>LINT</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_MOTIONSCAN_INFO.LAST_EXEC_DURATION</Name>
+        <RootDataType>FMK_MOTIONSCAN_TYPE</RootDataType>
+        <RootMultiplicity>1</RootMultiplicity>
+        <Usage>Global</Usage>
+      </Role>
+    </Datum>
+    <Datum Uuid="1f0bba63-2304-4981-b6f9-791ba847cdb2">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="9" ObjectId="/PDList/PD[@uid=motionScanVar5]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Read</Access>
+        <DataType>Signed64</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>MOTIONSCAN_MIN_EXEC_DURATION</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="cc022332-18f6-4a2b-a900-bf53840f857d" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e" MemberId=".MIN_EXEC_DURATION">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>LINT</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_MOTIONSCAN_INFO.MIN_EXEC_DURATION</Name>
+        <RootDataType>FMK_MOTIONSCAN_TYPE</RootDataType>
+        <RootMultiplicity>1</RootMultiplicity>
+        <Usage>Global</Usage>
+      </Role>
+    </Datum>
+    <Datum Uuid="46b9af8e-03ed-4868-a24c-a82c2e45777e">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="10" ObjectId="/PDList/PD[@uid=motionScanVar6]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Read</Access>
+        <DataType>Signed64</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>MOTIONSCAN_MAX_EXEC_DURATION</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="cc022332-18f6-4a2b-a900-bf53840f857d" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e" MemberId=".MAX_EXEC_DURATION">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>LINT</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_MOTIONSCAN_INFO.MAX_EXEC_DURATION</Name>
+        <RootDataType>FMK_MOTIONSCAN_TYPE</RootDataType>
+        <RootMultiplicity>1</RootMultiplicity>
+        <Usage>Global</Usage>
+      </Role>
+    </Datum>
+    <Datum Uuid="1185561c-57be-4673-98a8-711acbab0437">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="11" ObjectId="/PDList/PD[@uid=motionScanVar7]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Read</Access>
+        <DataType>Signed64</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>MOTIONSCAN_LAST_ACTIVATION_DELAY</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="cc022332-18f6-4a2b-a900-bf53840f857d" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e" MemberId=".LAST_ACTIVATION_DELAY">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>LINT</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_MOTIONSCAN_INFO.LAST_ACTIVATION_DELAY</Name>
+        <RootDataType>FMK_MOTIONSCAN_TYPE</RootDataType>
+        <RootMultiplicity>1</RootMultiplicity>
+        <Usage>Global</Usage>
+      </Role>
+    </Datum>
+    <Datum Uuid="893e70f2-7484-43af-892e-a4f61fc7f2be">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="12" ObjectId="/PDList/PD[@uid=motionScanVar8]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Read</Access>
+        <DataType>Signed64</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>MOTIONSCAN_MIN_ACTIVATION_DELAY</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="cc022332-18f6-4a2b-a900-bf53840f857d" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e" MemberId=".MIN_ACTIVATION_DELAY">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>LINT</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_MOTIONSCAN_INFO.MIN_ACTIVATION_DELAY</Name>
+        <RootDataType>FMK_MOTIONSCAN_TYPE</RootDataType>
+        <RootMultiplicity>1</RootMultiplicity>
+        <Usage>Global</Usage>
+      </Role>
+    </Datum>
+    <Datum Uuid="659617a4-3759-41e6-b4af-bce1a77f844c">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="13" ObjectId="/PDList/PD[@uid=motionScanVar9]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Read</Access>
+        <DataType>Signed64</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>MOTIONSCAN_MAX_ACTIVATION_DELAY</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="cc022332-18f6-4a2b-a900-bf53840f857d" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e" MemberId=".MAX_ACTIVATION_DELAY">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>LINT</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_MOTIONSCAN_INFO.MAX_ACTIVATION_DELAY</Name>
+        <RootDataType>FMK_MOTIONSCAN_TYPE</RootDataType>
+        <RootMultiplicity>1</RootMultiplicity>
+        <Usage>Global</Usage>
+      </Role>
+    </Datum>
+    <Datum Uuid="ad2bce82-fc2c-485b-a221-300b01452dc4">
+      <FunctionText />
+      <Role TypeName="ProcessDatum" ObjectIndex="14" ObjectId="/PDList/PD[@uid=motionScanVar10]" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083">
+        <Access>Read</Access>
+        <DataType>Unsigned32</DataType>
+        <IsSafe>False</IsSafe>
+        <Label>MOTIONSCAN_EXEC_TIME_THRESHOLD_CNT</Label>
+        <Offset />
+        <Constraint TypeName="Ade.DataList.Constraints.Unsplitable, Ade.DataListImpl" Parameters="Variable|ProcessDatum" />
+      </Role>
+      <Role TypeName="Variable" ObjectId="cc022332-18f6-4a2b-a900-bf53840f857d" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e" MemberId=".EXEC_TIME_THRESHOLD_CNT">
+        <Address />
+        <Comment> (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)</Comment>
+        <DataType>UDINT</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>Y_FMK_MOTIONSCAN_INFO.EXEC_TIME_THRESHOLD_CNT</Name>
+        <RootDataType>FMK_MOTIONSCAN_TYPE</RootDataType>
+        <RootMultiplicity>1</RootMultiplicity>
+        <Usage>Global</Usage>
+      </Role>
+    </Datum>
+    <Datum Uuid="2225a1c0-3b93-4277-bff7-9fc51ff2743d">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="e17150b9-523f-4a5d-a8aa-c4c808011080" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Max batch definitions</Comment>
+        <DataType>SINT</DataType>
+        <InitValue>SINT#0</InitValue>
+        <IsConstant>True</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GC_BATCHES</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="49eea3ef-a557-4cdc-8885-4fd2d442074b">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="ef2099ae-9c36-4245-86e8-e8f632788096" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Max robots / kinematic groups</Comment>
+        <DataType>SINT</DataType>
+        <InitValue>SINT#0</InitValue>
+        <IsConstant>True</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GC_ROBOTS</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="e075e346-ff0e-44bf-ad34-43a4bac051ff">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="cf8277e4-ec01-4264-a689-72e195b47871" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Max place patterns</Comment>
+        <DataType>SINT</DataType>
+        <InitValue>SINT#0</InitValue>
+        <IsConstant>True</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GC_PATT</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="218f482c-ccb4-4bbb-b7c3-78935c4b5f5e">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="d00360e4-5969-46b2-ba88-07d400601bd7" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Max conveyor feeds</Comment>
+        <DataType>SINT</DataType>
+        <InitValue>SINT#0</InitValue>
+        <IsConstant>True</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GC_FEEDS</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="fb6e7b89-8143-4aa3-89b4-a407815d067c">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="dec8c640-c0de-4427-b580-57a28ce90a3d" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Max tools per robot</Comment>
+        <DataType>SINT</DataType>
+        <InitValue>SINT#0</InitValue>
+        <IsConstant>True</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GC_TOOLS</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="27a3616a-7479-4196-8b0b-154c33af36b4">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="dd3c2645-dd3a-46aa-8d26-c1a9f7bfc9ac" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Capacity of inter-task statistics event ring buffer</Comment>
+        <DataType>UDINT</DataType>
+        <InitValue>UDINT#0</InitValue>
+        <IsConstant>True</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GC_STAT_RING</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="69fa1f24-c03b-48f7-bb03-f4d20bd60af4">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="8c2ac70c-6cf8-4b3b-8b9d-845ffa7aea2b" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>HMI command and mirror hub</Comment>
+        <DataType>DUT_SP_Hmi</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GVL_SP_Hmi</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="c24e7ce4-1b3e-4904-be6c-41eb4ef2951b">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="86b2c9f1-0fb3-4ef0-bce8-0f4b9cbbcaf2" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Inter-task synchronization mailboxes</Comment>
+        <DataType>DUT_SP_Sync</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GVL_SP_Sync</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="b772a01b-c2c6-4c89-aedb-1a6df0584518">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="7ada9e3f-9d77-4b80-a597-dd2f7d3b9598" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Dispatcher instance owned by TaskMain</Comment>
+        <DataType>FB_SP_Dispatch</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_Disp</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="5ec5854f-c389-455d-97da-8e12ebb5de33">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="fab48aae-281f-4117-999c-b31fd5649a1e" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Dispatcher response mailbox from TaskFast</Comment>
+        <DataType>ST_SP_DispMbxIn</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_stDispMbxIn</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="8bd0bce9-99f4-4ec4-942e-21adc4be37f6">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="0e85415b-092e-448d-b147-914fa9b868e1" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>System orchestrator instance owned by TaskMain</Comment>
+        <DataType>FB_SP_System</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_Sys</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="f7a60377-124c-4556-8c97-82fea0e5c2c8">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="43e08550-3f40-46ed-b1e2-0a6f835a3909" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Physical I/O process-image mirror</Comment>
+        <DataType>DUT_SP_Io</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GVL_SP_Io</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="2995b4fb-3215-4cd2-9622-4c556c8fe951">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="386d3fdb-8cb3-497a-8a98-706050d44b1e" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Place pattern definitions 1..8</Comment>
+        <DataType>DUT_g_astPatt</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astPatt</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="42b05913-6e81-4d2d-a69f-7ef35fe58500">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="adf59d48-638d-4af4-bbd4-5dca966fb231" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Camera ownership candidate matrix 2 x 4</Comment>
+        <DataType>DUT_g_abCamOwnerCfg</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_abCamOwnerCfg</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="60d3bb35-c847-418f-8f0c-16876d409f59">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="c5c919a3-7c9d-4864-932e-a777f8ffaa85" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Active camera owner IDs 1..2</Comment>
+        <DataType>ARR_SP_Sint2</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_aiCamOwner</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="d0d71401-9702-45bb-bc71-1ceef24d2df0">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="2125add6-ff53-4a7b-8a93-8fa4110e9276" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Robot configuration table 1..4</Comment>
+        <DataType>DUT_g_astRobCfg</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astRobCfg</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="40ee6569-5dcd-4091-8010-904d5065ac92">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="a8cefda2-2d45-49a2-a650-b7cea4bceaea" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Tracking feed configuration table 1..8</Comment>
+        <DataType>DUT_g_astFeedCfg</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astFeedCfg</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="c45e2add-ee6e-4b9d-90e1-4e0fccdf7407">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="2eb32710-d44d-4761-858d-5d8aed67ac1e" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Live tracking feed status mirrors 1..8</Comment>
+        <DataType>DUT_g_astFeedIo</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astFeedIo</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="64efb74f-c4d6-4e26-9445-f710a5bcfc67">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="8dce0a75-ebf1-480a-9e47-20df8bc7ab0c" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Live robot status mirrors 1..4</Comment>
+        <DataType>DUT_g_astRobStat</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astRobStat</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="648ed283-f51d-4547-95f2-de570466cc94">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="5c46f54b-034b-47e8-8f72-0b4914cc2fda" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Batch definitions 1..8</Comment>
+        <DataType>DUT_g_astBatchDef</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astBatchDef</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="983d0144-9099-47cd-a017-afacb47b1885">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="989d0c36-3205-423b-b0bf-1597cd2cdfe5" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>Load sharing configuration</Comment>
+        <DataType>ST_SP_ShareCfg</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_stShareCfg</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="6cae821b-aadf-4ac5-8b5f-6a6b177c1a83">
+      <FunctionText />
+      <Role TypeName="Variable" ObjectId="a6994672-6a38-43e7-a086-1e8b3119c4cc" SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e">
+        <Address />
+        <Comment>System supervisor policy</Comment>
+        <DataType>ST_SP_SysCfg</DataType>
+        <InitValue />
+        <IsConstant>False</IsConstant>
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_stSysCfg</Name>
+        <Usage>Global</Usage>
+        <Constraint TypeName="Ade.DataList.Constraints.EditableAttributes, Ade.DataListImpl" Parameters="Name,Usage,DataType,InitValue,IsRetain,Comment,IsOpc,IsConstant,IsHmi,IsProficloud,IsRedundant" />
+      </Role>
+    </Datum>
+    <Datum Uuid="0832d549-c771-4910-bc4a-a9be5a8e57da">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="8c2ac70c-6cf8-4b3b-8b9d-845ffa7aea2b" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_SP_Hmi</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GVL_SP_Hmi</Name>
+        <PortDataType>DUT_SP_Hmi</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="cf748f9a-974f-4a81-9221-34e0ede1cf14">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="86b2c9f1-0fb3-4ef0-bce8-0f4b9cbbcaf2" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_SP_Sync</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GVL_SP_Sync</Name>
+        <PortDataType>DUT_SP_Sync</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="64d1598a-16a6-4f6c-8d3b-815b0aee0c0e">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="7ada9e3f-9d77-4b80-a597-dd2f7d3b9598" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>FB_SP_Dispatch</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_Disp</Name>
+        <PortDataType>FB_SP_Dispatch</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="a2d50cba-b431-43f1-93a0-113460876b15">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="fab48aae-281f-4117-999c-b31fd5649a1e" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>ST_SP_DispMbxIn</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_stDispMbxIn</Name>
+        <PortDataType>ST_SP_DispMbxIn</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="2b6fbf8b-1860-4b53-bdc7-ca2d7e388a85">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="0e85415b-092e-448d-b147-914fa9b868e1" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>FB_SP_System</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_Sys</Name>
+        <PortDataType>FB_SP_System</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="c2f49eaa-2d90-43a2-941c-07e6315100dc">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="43e08550-3f40-46ed-b1e2-0a6f835a3909" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_SP_Io</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GVL_SP_Io</Name>
+        <PortDataType>DUT_SP_Io</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="b22bb692-f2dd-4dc3-b8e2-ded5a2af69ad">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="386d3fdb-8cb3-497a-8a98-706050d44b1e" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_g_astPatt</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astPatt</Name>
+        <PortDataType>DUT_g_astPatt</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="bef48478-035a-4aa1-afe8-145a9ea83d35">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="adf59d48-638d-4af4-bbd4-5dca966fb231" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_g_abCamOwnerCfg</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_abCamOwnerCfg</Name>
+        <PortDataType>DUT_g_abCamOwnerCfg</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="526524af-7b5d-4dce-a7df-de3915373489">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="c5c919a3-7c9d-4864-932e-a777f8ffaa85" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>ARR_SP_Sint2</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_aiCamOwner</Name>
+        <PortDataType>ARR_SP_Sint2</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="356ea2e8-b0a3-499e-a08f-2a075c20c5cf">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="2125add6-ff53-4a7b-8a93-8fa4110e9276" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_g_astRobCfg</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astRobCfg</Name>
+        <PortDataType>DUT_g_astRobCfg</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="c6a76da0-8ce3-4996-9f06-61a92cfa2efe">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="a8cefda2-2d45-49a2-a650-b7cea4bceaea" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_g_astFeedCfg</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astFeedCfg</Name>
+        <PortDataType>DUT_g_astFeedCfg</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="c302bda4-9c4d-489b-8a8a-697f36a4d45f">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="2eb32710-d44d-4761-858d-5d8aed67ac1e" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_g_astFeedIo</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astFeedIo</Name>
+        <PortDataType>DUT_g_astFeedIo</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="39fa44d2-c758-4c2d-be40-aa72ca13673e">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="8dce0a75-ebf1-480a-9e47-20df8bc7ab0c" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_g_astRobStat</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astRobStat</Name>
+        <PortDataType>DUT_g_astRobStat</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="68fe3399-f4b1-43e1-8371-cb39bf2aad0a">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="5c46f54b-034b-47e8-8f72-0b4914cc2fda" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_g_astBatchDef</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astBatchDef</Name>
+        <PortDataType>DUT_g_astBatchDef</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="ede2b2b1-6b9c-4193-92fc-e213f31b9622">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="989d0c36-3205-423b-b0bf-1597cd2cdfe5" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>ST_SP_ShareCfg</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_stShareCfg</Name>
+        <PortDataType>ST_SP_ShareCfg</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="b0eb9ba3-b741-491c-96a6-485e8fd40943">
+      <FunctionText />
+      <Role TypeName="InPort" ObjectId="a6994672-6a38-43e7-a086-1e8b3119c4cc" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>ST_SP_SysCfg</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_stSysCfg</Name>
+        <PortDataType>ST_SP_SysCfg</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="b147fb36-93d5-4a77-b5bf-2e3713363880">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="8c2ac70c-6cf8-4b3b-8b9d-845ffa7aea2b" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_SP_Hmi</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GVL_SP_Hmi</Name>
+        <PortDataType>DUT_SP_Hmi</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="b355c756-1cc0-4fea-ba76-10985d73823b">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="86b2c9f1-0fb3-4ef0-bce8-0f4b9cbbcaf2" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_SP_Sync</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GVL_SP_Sync</Name>
+        <PortDataType>DUT_SP_Sync</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="26d82de8-fc57-43d7-b5ed-642d2df9c89c">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="7ada9e3f-9d77-4b80-a597-dd2f7d3b9598" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>FB_SP_Dispatch</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_Disp</Name>
+        <PortDataType>FB_SP_Dispatch</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="f260ac26-50a5-4902-a18f-5152ccd62476">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="fab48aae-281f-4117-999c-b31fd5649a1e" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>ST_SP_DispMbxIn</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_stDispMbxIn</Name>
+        <PortDataType>ST_SP_DispMbxIn</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="dd0d6aa2-3b86-4559-97d4-27f662172913">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="0e85415b-092e-448d-b147-914fa9b868e1" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>FB_SP_System</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_Sys</Name>
+        <PortDataType>FB_SP_System</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="78bf14f7-3700-4014-bb53-93c8be4daada">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="43e08550-3f40-46ed-b1e2-0a6f835a3909" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_SP_Io</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>GVL_SP_Io</Name>
+        <PortDataType>DUT_SP_Io</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="36ecdef5-ecdc-415d-b1bd-985658124d94">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="386d3fdb-8cb3-497a-8a98-706050d44b1e" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_g_astPatt</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astPatt</Name>
+        <PortDataType>DUT_g_astPatt</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="9871b1e6-7f8e-4c7a-bd60-6a84f87d9682">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="adf59d48-638d-4af4-bbd4-5dca966fb231" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_g_abCamOwnerCfg</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_abCamOwnerCfg</Name>
+        <PortDataType>DUT_g_abCamOwnerCfg</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="c943fe23-de82-4ef2-b765-3c9309e99edc">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="c5c919a3-7c9d-4864-932e-a777f8ffaa85" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>ARR_SP_Sint2</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_aiCamOwner</Name>
+        <PortDataType>ARR_SP_Sint2</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="d48a8052-1e23-4b39-9b37-e24c43d364a6">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="2125add6-ff53-4a7b-8a93-8fa4110e9276" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_g_astRobCfg</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astRobCfg</Name>
+        <PortDataType>DUT_g_astRobCfg</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="5220e42b-1f9d-408d-984e-e309720f2fb3">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="a8cefda2-2d45-49a2-a650-b7cea4bceaea" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_g_astFeedCfg</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astFeedCfg</Name>
+        <PortDataType>DUT_g_astFeedCfg</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="88246e29-b007-47d5-ab1d-8d6f9791904b">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="2eb32710-d44d-4761-858d-5d8aed67ac1e" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_g_astFeedIo</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astFeedIo</Name>
+        <PortDataType>DUT_g_astFeedIo</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="f6937958-8b36-482a-af9e-4e25472d99a2">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="8dce0a75-ebf1-480a-9e47-20df8bc7ab0c" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_g_astRobStat</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astRobStat</Name>
+        <PortDataType>DUT_g_astRobStat</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="86278576-14f9-402c-990f-138a65610e6c">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="5c46f54b-034b-47e8-8f72-0b4914cc2fda" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>DUT_g_astBatchDef</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_astBatchDef</Name>
+        <PortDataType>DUT_g_astBatchDef</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="7c3353fc-6026-45d2-aa63-257809858bc3">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="989d0c36-3205-423b-b0bf-1597cd2cdfe5" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>ST_SP_ShareCfg</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_stShareCfg</Name>
+        <PortDataType>ST_SP_ShareCfg</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <Datum Uuid="d84172ac-eecf-44d2-8f97-35c0a402021c">
+      <FunctionText />
+      <Role TypeName="OutPort" ObjectId="a6994672-6a38-43e7-a086-1e8b3119c4cc" SourceId="eafc8c38-2832-478e-bf93-c23ca5310083.L7_2">
+        <ComponentInstance>Arp.Plc.Eclr</ComponentInstance>
+        <DataType>ST_SP_SysCfg</DataType>
+        <Index />
+        <IsHmi>False</IsHmi>
+        <IsOpc>False</IsOpc>
+        <IsProficloud>False</IsProficloud>
+        <IsRedundant>False</IsRedundant>
+        <IsRetain>False</IsRetain>
+        <Name>g_stSysCfg</Name>
+        <PortDataType>ST_SP_SysCfg</PortDataType>
+        <PortDataTypeDomain>Iec</PortDataTypeDomain>
+        <PortMultiplicity>1</PortMultiplicity>
+        <Program>Arp.Plc.Eclr / </Program>
+        <ProgramInstance />
+      </Role>
+    </Datum>
+    <RoleGroupList RoleTypeName="Variable">
+      <RoleGroup SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e" ObjectId="fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24" DisplayName="Default" IsReadOnly="False">
+        <RoleDatumUuid>2225a1c0-3b93-4277-bff7-9fc51ff2743d</RoleDatumUuid>
+        <RoleDatumUuid>49eea3ef-a557-4cdc-8885-4fd2d442074b</RoleDatumUuid>
+        <RoleDatumUuid>e075e346-ff0e-44bf-ad34-43a4bac051ff</RoleDatumUuid>
+        <RoleDatumUuid>218f482c-ccb4-4bbb-b7c3-78935c4b5f5e</RoleDatumUuid>
+        <RoleDatumUuid>fb6e7b89-8143-4aa3-89b4-a407815d067c</RoleDatumUuid>
+        <RoleDatumUuid>27a3616a-7479-4196-8b0b-154c33af36b4</RoleDatumUuid>
+        <RoleDatumUuid>69fa1f24-c03b-48f7-bb03-f4d20bd60af4</RoleDatumUuid>
+        <RoleDatumUuid>c24e7ce4-1b3e-4904-be6c-41eb4ef2951b</RoleDatumUuid>
+        <RoleDatumUuid>b772a01b-c2c6-4c89-aedb-1a6df0584518</RoleDatumUuid>
+        <RoleDatumUuid>5ec5854f-c389-455d-97da-8e12ebb5de33</RoleDatumUuid>
+        <RoleDatumUuid>8bd0bce9-99f4-4ec4-942e-21adc4be37f6</RoleDatumUuid>
+        <RoleDatumUuid>f7a60377-124c-4556-8c97-82fea0e5c2c8</RoleDatumUuid>
+        <RoleDatumUuid>2995b4fb-3215-4cd2-9622-4c556c8fe951</RoleDatumUuid>
+        <RoleDatumUuid>42b05913-6e81-4d2d-a69f-7ef35fe58500</RoleDatumUuid>
+        <RoleDatumUuid>60d3bb35-c847-418f-8f0c-16876d409f59</RoleDatumUuid>
+        <RoleDatumUuid>d0d71401-9702-45bb-bc71-1ceef24d2df0</RoleDatumUuid>
+        <RoleDatumUuid>40ee6569-5dcd-4091-8010-904d5065ac92</RoleDatumUuid>
+        <RoleDatumUuid>c45e2add-ee6e-4b9d-90e1-4e0fccdf7407</RoleDatumUuid>
+        <RoleDatumUuid>64efb74f-c4d6-4e26-9445-f710a5bcfc67</RoleDatumUuid>
+        <RoleDatumUuid>648ed283-f51d-4547-95f2-de570466cc94</RoleDatumUuid>
+        <RoleDatumUuid>983d0144-9099-47cd-a017-afacb47b1885</RoleDatumUuid>
+        <RoleDatumUuid>6cae821b-aadf-4ac5-8b5f-6a6b177c1a83</RoleDatumUuid>
+      </RoleGroup>
+      <RoleGroup SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e" ObjectId="971398c9-e054-4349-a1d9-e00a1840c9f4" DisplayName="System Variables" IsReadOnly="True">
+        <RoleDatumUuid>87dc9907-9ff6-4035-b325-a4c3a3cfae86</RoleDatumUuid>
+        <RoleDatumUuid>0f6f2c1c-8247-4b7d-9823-e4bd40e4f44f</RoleDatumUuid>
+        <RoleDatumUuid>33edbf53-1013-4f09-94f2-acf7612b6cb7</RoleDatumUuid>
+        <RoleDatumUuid>59441de2-3e11-41a6-830c-ad501adf4e93</RoleDatumUuid>
+        <RoleDatumUuid>7a3c8df6-6a14-4663-8816-d4a7d1e89cc6</RoleDatumUuid>
+        <RoleDatumUuid>3a76386a-def4-4664-8d80-21e883c5a867</RoleDatumUuid>
+        <RoleDatumUuid>732a6ac8-5a2a-4ad3-a22e-c309902e57b1</RoleDatumUuid>
+        <RoleDatumUuid>e5e23ee6-a5ef-4684-aa83-5513174a7ac2</RoleDatumUuid>
+        <RoleDatumUuid>052917ea-730e-4438-824a-93b12ce36c79</RoleDatumUuid>
+        <RoleDatumUuid>deaa8729-377f-4f1d-b44c-a7d319564a03</RoleDatumUuid>
+        <RoleDatumUuid>bcf61aca-3e69-415f-be18-16429de07cc3</RoleDatumUuid>
+        <RoleDatumUuid>d9e21b10-fb80-41c7-9f69-8cdc2581a96b</RoleDatumUuid>
+        <RoleDatumUuid>bc8b317e-0b42-48cb-9c4c-7642d57156c7</RoleDatumUuid>
+        <RoleDatumUuid>1d336d1f-3213-4791-b455-2f3b4f2a0e92</RoleDatumUuid>
+        <RoleDatumUuid>abd82c29-5879-46c9-b7eb-5e3ca6028f70</RoleDatumUuid>
+        <RoleDatumUuid>07b349b6-d593-4471-8303-401ce153de88</RoleDatumUuid>
+        <RoleDatumUuid>5daa0926-5e50-405d-aac2-b1ab16cc9bd7</RoleDatumUuid>
+        <RoleDatumUuid>5ea2b20c-8ec0-4de5-a910-2fc5de484abc</RoleDatumUuid>
+        <RoleDatumUuid>3914f72d-0ad4-4849-b17b-302266fcb4ce</RoleDatumUuid>
+        <RoleDatumUuid>4d00fe56-cafa-4b9b-b8c4-e199ac2f1c35</RoleDatumUuid>
+        <RoleDatumUuid>215c158e-65fb-4431-979d-c35970205166</RoleDatumUuid>
+        <RoleDatumUuid>94aefb78-83d6-435a-a3ef-32d05617bd2a</RoleDatumUuid>
+        <RoleDatumUuid>f6af22b3-88b7-4b4d-8222-e2fa472d222b</RoleDatumUuid>
+        <RoleDatumUuid>2a54081a-0f7b-4702-93a2-fbe70a30ab8f</RoleDatumUuid>
+        <RoleDatumUuid>e8bbfd2a-6494-4a94-a030-cb6cbaf8ce0e</RoleDatumUuid>
+        <RoleDatumUuid>8d326848-d150-4bef-8158-a1b22ceaacf3</RoleDatumUuid>
+        <RoleDatumUuid>9cbd5dde-7cdd-4557-9b75-07ecbef7a72a</RoleDatumUuid>
+        <RoleDatumUuid>a124fbe9-a74b-49c1-9c67-ad30332f603d</RoleDatumUuid>
+        <RoleDatumUuid>cbd413a3-6dad-4ced-b34b-b2be77790902</RoleDatumUuid>
+        <RoleDatumUuid>3c0df335-ba1b-43a6-9f30-3929365170c4</RoleDatumUuid>
+        <RoleDatumUuid>93cb94d7-1f34-4220-93b1-2e3948564fa7</RoleDatumUuid>
+        <RoleDatumUuid>218150b3-461d-42c6-96ec-53c25523c9e4</RoleDatumUuid>
+        <RoleDatumUuid>6216c56c-3942-4cbe-9b85-cbfc675fb517</RoleDatumUuid>
+        <RoleDatumUuid>a0d84efc-855e-40b1-af16-a01896a6db09</RoleDatumUuid>
+        <RoleDatumUuid>979f2c69-6493-4a38-b1d1-fb35d653dd3d</RoleDatumUuid>
+        <RoleDatumUuid>5ff09eba-84d0-418a-bcd5-86a438c2f2e9</RoleDatumUuid>
+        <RoleDatumUuid>f33ed4b9-80c7-42b5-aae2-229b25a363bb</RoleDatumUuid>
+        <RoleDatumUuid>31a6edfb-0a66-4c66-a927-2a07c7908019</RoleDatumUuid>
+        <RoleDatumUuid>bc3ec4fa-b1df-436f-a28d-689a581b467c</RoleDatumUuid>
+        <RoleDatumUuid>9190eaa4-27f6-4350-b927-55c919a8c13a</RoleDatumUuid>
+        <RoleDatumUuid>e5852f6e-cb40-49dd-8749-6922b9103a4e</RoleDatumUuid>
+        <RoleDatumUuid>4e9d5044-948a-4b73-945a-0b1b4c33789e</RoleDatumUuid>
+        <RoleDatumUuid>cd221946-376a-4e61-bf12-13a7afd7fcff</RoleDatumUuid>
+        <RoleDatumUuid>dc03f105-63cd-4092-a0db-727e4fe10b5d</RoleDatumUuid>
+        <RoleDatumUuid>de5ef44e-7d5e-4b0c-8db4-51b261239987</RoleDatumUuid>
+        <RoleDatumUuid>1033b24e-bc59-41f9-b899-79cdea829645</RoleDatumUuid>
+        <RoleDatumUuid>4b3a1b61-d668-46f0-be8c-c8eedca183ce</RoleDatumUuid>
+      </RoleGroup>
+      <RoleGroup SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/f90b15ef-24a8-4a7f-a7de-6bee6fc5d21e" ObjectId="c51fc5a0-9ca2-415c-b7f5-78ee252c625a" DisplayName="Connected Fields" IsReadOnly="True">
+        <RoleDatumUuid>b795e38e-e813-4078-aba6-c83d74527d90</RoleDatumUuid>
+        <RoleDatumUuid>e4ed31ce-72d2-459e-9b73-9aa82418caaa</RoleDatumUuid>
+        <RoleDatumUuid>b6e0d5f7-31cf-4a4f-93c1-6c74e4dce595</RoleDatumUuid>
+        <RoleDatumUuid>c8c73527-690b-41b9-92a5-82de5e1cec35</RoleDatumUuid>
+        <RoleDatumUuid>1f0bba63-2304-4981-b6f9-791ba847cdb2</RoleDatumUuid>
+        <RoleDatumUuid>46b9af8e-03ed-4868-a24c-a82c2e45777e</RoleDatumUuid>
+        <RoleDatumUuid>1185561c-57be-4673-98a8-711acbab0437</RoleDatumUuid>
+        <RoleDatumUuid>893e70f2-7484-43af-892e-a4f61fc7f2be</RoleDatumUuid>
+        <RoleDatumUuid>659617a4-3759-41e6-b4af-bce1a77f844c</RoleDatumUuid>
+        <RoleDatumUuid>ad2bce82-fc2c-485b-a221-300b01452dc4</RoleDatumUuid>
+      </RoleGroup>
+    </RoleGroupList>
+    <RoleGroupList RoleTypeName="SafetyVariable">
+      <RoleGroup SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/74df1524-75e4-4d3b-9838-e27324c1b784" ObjectId="fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24" DisplayName="Default" IsReadOnly="False" />
+      <RoleGroup SourceId="adeprojectref:///e639c0f9-db09-46f4-abf7-50216a13f220/606e2993-1c57-411c-b0d2-c57a13c52bbf/74df1524-75e4-4d3b-9838-e27324c1b784" ObjectId="971398c9-e054-4349-a1d9-e00a1840c9f4" DisplayName="System Variables" IsReadOnly="True" />
+    </RoleGroupList>
+  </DataList>
+</DataListDocument>

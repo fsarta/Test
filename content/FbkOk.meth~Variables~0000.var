@@ -1,0 +1,10 @@
+{ CustomGroupDefinition('852dcf8b-1db2-4920-8a91-bf48c9b955cf', '') }
+{ CustomGroupDefinition('db92fb75-ef4d-42e4-b3d8-bfef01362f56', 'VAR_INPUT') }
+
+VAR_INPUT
+    iTool : SINT { CustomGroupReference('db92fb75-ef4d-42e4-b3d8-bfef01362f56') } {Id('634035d8-5f41-4e3b-bf52-b1d454b30a06')}; (*Tool selector 1..4*)
+END_VAR
+
+VAR
+    uiCh : UINT { CustomGroupReference('852dcf8b-1db2-4920-8a91-bf48c9b955cf') } {Id('7fdfa67b-c770-5f5d-a1bd-0141f6775d97')}; (*Resolved feedback channel*)
+END_VAR

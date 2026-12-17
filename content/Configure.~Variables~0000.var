@@ -1,0 +1,6 @@
+{ CustomGroupDefinition('2926c327-b880-4888-8291-32294a614b82', '') }
+{ CustomGroupDefinition('0220ce37-55c9-46ad-ba3f-dc4dbb9591fd', 'VAR_INPUT') }
+
+VAR_INPUT
+    stIn : ST_SP_VisionCfg { CustomGroupReference('0220ce37-55c9-46ad-ba3f-dc4dbb9591fd') } {Id('6f3e8cb4-7149-41c2-b2c0-24ecbba257b1')}; (*Protocol configuration to validate and store*)
+END_VAR

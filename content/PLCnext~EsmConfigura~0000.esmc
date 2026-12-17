@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EsmConfiguration id="fe0d0368-1fee-48f2-b7c3-72c8d8171769" version="2" importRevision="1">
+	<Esms>
+		<Esm id="031ea331-cf56-42d4-ab75-f172a5a5a003" name="ESM1" cpuAffinity="1" timerInterval="500000" taskSchedulerMode="" comment="" readonly="False" />
+	</Esms>
+	<Tasks>
+		<Task id="72921d25-ceb3-471a-8f21-a8cf1013765a" name="FastTask" taskType="CyclicTask" priority="0" intervalTime="8000000" watchdogTime="8000000" executionTimeThreshold="0" coreAffinity="0" stackSize="0" taskBuffer="None" comment="" esmId="031ea331-cf56-42d4-ab75-f172a5a5a003" readonly="False">
+			<ProgramInstances>
+				<ProgramInstance id="570581b8-7779-47e7-89ee-62289f2933bc" name="IO1" programType="IO" componentId="00000000-0000-0000-0000-000000000000" libraryName="Arp.Plc.Eclr" componentName="Arp.Plc.Eclr" componentType="EclrComponent" comment="" readonly="False" groupName="" />
+			</ProgramInstances>
+		</Task>
+		<Task id="6f51230d-d052-47ea-b89b-4ab4de477b6b" name="MediumTask" taskType="CyclicTask" priority="3" intervalTime="24000000" watchdogTime="24000000" executionTimeThreshold="0" coreAffinity="0" stackSize="0" taskBuffer="None" comment="" esmId="031ea331-cf56-42d4-ab75-f172a5a5a003" readonly="False">
+			<ProgramInstances>
+				<ProgramInstance id="de5a4073-e08f-4c55-ad7d-cd30ed297f74" name="Main1" programType="PRG_SP_TaskMain" componentId="00000000-0000-0000-0000-000000000000" libraryName="Arp.Plc.Eclr" componentName="Arp.Plc.Eclr" componentType="EclrComponent" comment="" readonly="False" groupName="" />
+			</ProgramInstances>
+		</Task>
+		<Task id="11b94235-97f2-4663-b978-7b05cc51f97e" name="SlowTask" taskType="CyclicTask" priority="7" intervalTime="96000000" watchdogTime="96000000" executionTimeThreshold="0" coreAffinity="0" stackSize="0" taskBuffer="None" comment="" esmId="031ea331-cf56-42d4-ab75-f172a5a5a003" readonly="False">
+			<ProgramInstances>
+				<ProgramInstance id="868a6053-1747-4d47-a5bd-e4244c1df85b" name="HMI1" programType="HMI" componentId="00000000-0000-0000-0000-000000000000" libraryName="Arp.Plc.Eclr" componentName="Arp.Plc.Eclr" componentType="EclrComponent" comment="" readonly="False" groupName="" />
+			</ProgramInstances>
+		</Task>
+		<Task id="1e7cc98b-af50-4e55-a34e-c42a90be2fdb" name="InitWarmStart" taskType="EventTask" eventType="PlcNextEvent" eventName="Arp.Plc.Esm.OnWarmStart" eventSource="" priority="0" watchdogTime="100000000" executionTimeThreshold="0" coreAffinity="0" stackSize="0" taskBuffer="None" comment="" esmId="031ea331-cf56-42d4-ab75-f172a5a5a003" readonly="False">
+			<ProgramInstances>
+				<ProgramInstance id="e331799a-c457-47fc-ae23-af7000af8a3a" name="InitWarmStart1" programType="InitWarmStart" componentId="00000000-0000-0000-0000-000000000000" libraryName="Arp.Plc.Eclr" componentName="Arp.Plc.Eclr" componentType="EclrComponent" comment="" readonly="False" groupName="" />
+			</ProgramInstances>
+		</Task>
+		<Task id="903be875-846b-436b-8907-9f223f251e44" name="InitColdStart" taskType="EventTask" eventType="PlcNextEvent" eventName="Arp.Plc.Esm.OnColdStart" eventSource="" priority="0" watchdogTime="100000000" executionTimeThreshold="0" coreAffinity="0" stackSize="0" taskBuffer="None" comment="" esmId="031ea331-cf56-42d4-ab75-f172a5a5a003" readonly="False">
+			<ProgramInstances>
+				<ProgramInstance id="1348526d-0405-4a90-809e-2228e7daa7f6" name="InitColdStart1" programType="InitColdStart" componentId="00000000-0000-0000-0000-000000000000" libraryName="Arp.Plc.Eclr" componentName="Arp.Plc.Eclr" componentType="EclrComponent" comment="" readonly="False" groupName="" />
+			</ProgramInstances>
+		</Task>
+		<Task id="1c978e25-349e-4d00-ae35-7346f4f780c8" name="SafetyProxyTask" taskType="CyclicTask" priority="0" intervalTime="5000000" watchdogTime="100000000" executionTimeThreshold="0" coreAffinity="0" stackSize="0" taskBuffer="None" comment="" esmId="031ea331-cf56-42d4-ab75-f172a5a5a003" readonly="True">
+			<ProgramInstances>
+				<ProgramInstance id="2ad50fcb-745a-46f4-8b01-51e0d5fb0c1e" name="sproxy_1" programType="SpnsProxyProgram" componentId="00000000-0000-0000-0000-000000000000" libraryName="SpnsProxy" componentName="Arp.Services.SpnsProxy" componentType="Arp.Services.SpnsProxy" comment="" readonly="True" groupName="" />
+			</ProgramInstances>
+		</Task>
+	</Tasks>
+</EsmConfiguration>

@@ -1,0 +1,17 @@
+{ CustomGroupDefinition('645ae722-3eb2-40bb-91fc-833435b7c3e2', '') }
+{ CustomGroupDefinition('50f05599-1521-4769-8c3d-c619519edd54', 'VAR_INPUT') }
+{ CustomGroupDefinition('a37e0dbb-6147-460c-82db-6a088b7efafa', 'VAR') }
+
+VAR_INPUT
+    bFromEng : BOOL { CustomGroupReference('50f05599-1521-4769-8c3d-c619519edd54') } {Id('ec696bfa-e3d1-4bd5-895e-c4f9e3023be8')}; (*Engine-based harvest selector*)
+END_VAR
+
+VAR
+    stVi : ST_SP_VisionItem { CustomGroupReference('a37e0dbb-6147-460c-82db-6a088b7efafa') } {Id('53eced70-6284-4c3b-a38f-5e5f329a7fe5')}; (*Item popped from active driver*)
+    iFeed : DINT { CustomGroupReference('a37e0dbb-6147-460c-82db-6a088b7efafa') } {Id('3c4afc8c-e954-4deb-bdec-9014704f706e')}; (*Resolved feed index 1..8 (0 = unmapped)*)
+    i : SINT { CustomGroupReference('a37e0dbb-6147-460c-82db-6a088b7efafa') } {Id('a11ed447-e1f2-45d0-9342-f27466d2a739')}; (*Region scan index*)
+    iStep : INT { CustomGroupReference('a37e0dbb-6147-460c-82db-6a088b7efafa') } {Id('62cfa220-aa77-554e-af85-ad0130a9c44b')}; (*Bounded harvest iteration index (1..16)*)
+    iGot : SINT { CustomGroupReference('a37e0dbb-6147-460c-82db-6a088b7efafa') } {Id('e3039068-b693-4b19-a738-b9a7d2071a94')}; (*Count of items enqueued during this harvest*)
+    bHasItem : BOOL { CustomGroupReference('a37e0dbb-6147-460c-82db-6a088b7efafa') } {Id('02e90b11-24af-5ede-92c2-6588cdac2f16')}; (*TRUE when driver yielded an item*)
+    udiCleared : UDINT { CustomGroupReference('a37e0dbb-6147-460c-82db-6a088b7efafa') } {Id('25e9b886-1a5d-502f-b65e-063e819d92f5')}; (*Overflow items cleared from driver*)
+END_VAR

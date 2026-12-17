@@ -1,0 +1,13 @@
+{ CustomGroupDefinition('b930695e-7ca5-445d-9e4a-479564389f01', '') }
+{ CustomGroupDefinition('f0b1b2bc-e5a8-4b32-82eb-d1fe1754860a', 'VAR') }
+
+VAR
+    i : SINT { CustomGroupReference('f0b1b2bc-e5a8-4b32-82eb-d1fe1754860a') } {Id('d0bd487b-0514-49fd-b0b6-1d4f996a2081')}; (*Region scan index 1..8*)
+    iFeed : DINT { CustomGroupReference('f0b1b2bc-e5a8-4b32-82eb-d1fe1754860a') } {Id('46a8aff4-1346-5ba5-a417-70956e31256a')}; (*Mapped feed index 1..8*)
+    rPosF : LREAL { CustomGroupReference('f0b1b2bc-e5a8-4b32-82eb-d1fe1754860a') } {Id('73b3a181-6d92-5f31-b06f-d42246ceba7a')}; (*Current belt position of mapped feed [mm]*)
+    rSpdF : LREAL { CustomGroupReference('f0b1b2bc-e5a8-4b32-82eb-d1fe1754860a') } {Id('23fb1bef-7067-50c2-9dc4-c7b5357bbc11')}; (*Current belt speed of mapped feed [mm/s]*)
+    rEff : LREAL { CustomGroupReference('f0b1b2bc-e5a8-4b32-82eb-d1fe1754860a') } {Id('df27769d-b7a7-418a-816c-edfc50c2e8e4')}; (*Speed-scaled trigger distance [mm]*)
+    rTrav : LREAL { CustomGroupReference('f0b1b2bc-e5a8-4b32-82eb-d1fe1754860a') } {Id('9b0a55dd-b57f-42a7-a176-4b3bb43dfd8a')}; (*Belt travel since last trigger [mm]*)
+    bAnyF : BOOL { CustomGroupReference('f0b1b2bc-e5a8-4b32-82eb-d1fe1754860a') } {Id('6dfcc614-97d5-429c-a484-a4b0eaa42b02')}; (*At least one mapped feed has queue space*)
+    bMapOk : BOOL { CustomGroupReference('f0b1b2bc-e5a8-4b32-82eb-d1fe1754860a') } {Id('cb056a77-7435-4efb-9c8f-928b799e3eb4')}; (*At least one valid feed mapping exists*)
+END_VAR

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Metadata>
+   <FolderType>PouFolder</FolderType>
+   <ContentType>FunctionBlock</ContentType>
+   <Kind>FunctionBlock</Kind>
+   <Usings></Usings>
+   <Id>5bdfbcda-89a0-4201-98e6-9072d10223f7</Id>
+   <ItemGroup>
+      <VariableWorksheet>
+         <Id>69b41e96-2ded-4cd1-b6b1-3f4d2f8b51e6</Id>
+      </VariableWorksheet>
+      <CodeWorksheet Include="Code.st">
+         <Id>4689f460-e9dc-4d1d-a1e9-ec8362949f1d</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>0</ParentIndex>
+      </CodeWorksheet>
+   </ItemGroup>
+</Metadata>

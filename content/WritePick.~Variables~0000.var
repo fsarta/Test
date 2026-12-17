@@ -1,0 +1,11 @@
+{ CustomGroupDefinition('26a9e90c-339c-4197-8c78-5d7a8dcb3295', '') }
+{ CustomGroupDefinition('6023a434-65dc-46e2-a4a3-b489e50859e6', 'VAR_INPUT') }
+
+VAR_INPUT
+    iTool : SINT { CustomGroupReference('6023a434-65dc-46e2-a4a3-b489e50859e6') } {Id('307275d3-ec32-4dc5-bb8a-e652f7781970')}; (*Tool selector 1..4*)
+    bOn : BOOL { CustomGroupReference('6023a434-65dc-46e2-a4a3-b489e50859e6') } {Id('4e2ce1cf-035d-4c81-ad53-ecbe5f7e17ec')}; (*Requested valve state*)
+END_VAR
+
+VAR
+    uiCh : UINT { CustomGroupReference('26a9e90c-339c-4197-8c78-5d7a8dcb3295') } {Id('a7c7e6ee-9ef8-50ec-b6b4-266eb74e0c8b')}; (*Resolved output channel 1..16*)
+END_VAR

@@ -1,0 +1,6 @@
+{ CustomGroupDefinition('254fc864-11ee-4e1c-bf0a-7330ae8198dc', '') }
+{ CustomGroupDefinition('9021290a-5f0e-4075-9c41-673489485914', 'VAR_INPUT') }
+
+VAR_INPUT
+    uiId : UINT { CustomGroupReference('9021290a-5f0e-4075-9c41-673489485914') } {Id('d99207c1-f033-4f5c-aeaa-aa70d14cad64')}; (*Robot fault code (> 0)*)
+END_VAR

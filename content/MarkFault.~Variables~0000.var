@@ -1,0 +1,6 @@
+{ CustomGroupDefinition('addeb21f-d4c6-4a12-b1e8-5d8ae578d4f3', '') }
+{ CustomGroupDefinition('a8a58e03-74e1-407f-bc56-a5cd1c8a0535', 'VAR') }
+
+VAR
+    uiId : UINT := UINT#10 { CustomGroupReference('a8a58e03-74e1-407f-bc56-a5cd1c8a0535') } {Id('bcf99966-a43c-45d9-a504-0356dc32fe47')}; (*External resiliency fault code*)
+END_VAR

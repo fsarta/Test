@@ -1,0 +1,14 @@
+{ CustomGroupDefinition('5e7029dc-2a2b-415b-8943-a5612424d3f9', '') }
+{ CustomGroupDefinition('9d5f5b93-f110-423b-9638-c4077503c9a8', 'VAR_INPUT') }
+
+VAR_INPUT
+    astTools : ARR_SP_ToolCfg4 { CustomGroupReference('9d5f5b93-f110-423b-9638-c4077503c9a8') } {Id('9afef002-ebf3-46d5-b213-8621eb218fe1')}; (*Tool configurations 1..4*)
+    iRobot : SINT { CustomGroupReference('9d5f5b93-f110-423b-9638-c4077503c9a8') } {Id('f87e8b56-9710-4fd4-89e2-147c14d79e48')}; (*Owner robot id 1..4*)
+END_VAR
+
+VAR
+    ch : SINT { CustomGroupReference('5e7029dc-2a2b-415b-8943-a5612424d3f9') } {Id('9b56ebcf-459c-582f-a6d1-0072866abc03')}; (*Channel clear index 1..16*)
+    t : SINT { CustomGroupReference('5e7029dc-2a2b-415b-8943-a5612424d3f9') } {Id('8443cdea-4d22-520a-acf1-5e204894186b')}; (*Tool scan index 1..4*)
+    uiP : UINT { CustomGroupReference('5e7029dc-2a2b-415b-8943-a5612424d3f9') } {Id('419867cf-55ce-5fc6-979b-be69c1244f01')}; (*Resolved pick channel*)
+    uiR : UINT { CustomGroupReference('5e7029dc-2a2b-415b-8943-a5612424d3f9') } {Id('c291bdef-1d2a-5014-9058-1404398ec3d7')}; (*Resolved place channel*)
+END_VAR

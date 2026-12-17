@@ -1,0 +1,6 @@
+{ CustomGroupDefinition('062951f3-179d-4add-88bf-3d978f30eb38', '') }
+{ CustomGroupDefinition('cbd09666-da18-46c5-baca-202e6b2a6221', 'VAR') }
+
+VAR
+    i : SINT { CustomGroupReference('cbd09666-da18-46c5-baca-202e6b2a6221') } {Id('61826553-f62f-4d19-806d-c163bcffa543')}; (*Tool scan index 1..4*)
+END_VAR

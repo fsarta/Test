@@ -1,0 +1,77 @@
+{ CustomGroupDefinition('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24', 'Default') }
+{ CustomGroupDefinition('971398c9-e054-4349-a1d9-e00a1840c9f4', 'System Variables') }
+
+VAR_GLOBAL CONSTANT
+    GC_BATCHES : SINT { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('e17150b9-523f-4a5d-a8aa-c4c808011080')}; (*Max batch definitions*)
+    GC_ROBOTS : SINT { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('ef2099ae-9c36-4245-86e8-e8f632788096')}; (*Max robots / kinematic groups*)
+    GC_PATT : SINT { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('cf8277e4-ec01-4264-a689-72e195b47871')}; (*Max place patterns*)
+    GC_FEEDS : SINT { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('d00360e4-5969-46b2-ba88-07d400601bd7')}; (*Max conveyor feeds*)
+    GC_TOOLS : SINT { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('dec8c640-c0de-4427-b580-57a28ce90a3d')}; (*Max tools per robot*)
+    GC_STAT_RING : UDINT { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('dd3c2645-dd3a-46aa-8d26-c1a9f7bfc9ac')}; (*Capacity of inter-task statistics event ring buffer*)
+END_VAR
+
+VAR_GLOBAL
+    GVL_SP_Hmi : DUT_SP_Hmi { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('8c2ac70c-6cf8-4b3b-8b9d-845ffa7aea2b')}; (*HMI command and mirror hub*)
+    GVL_SP_Sync : DUT_SP_Sync { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('86b2c9f1-0fb3-4ef0-bce8-0f4b9cbbcaf2')}; (*Inter-task synchronization mailboxes*)
+    g_Disp : FB_SP_Dispatch { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('7ada9e3f-9d77-4b80-a597-dd2f7d3b9598')}; (*Dispatcher instance owned by TaskMain*)
+    g_stDispMbxIn : ST_SP_DispMbxIn { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('fab48aae-281f-4117-999c-b31fd5649a1e')}; (*Dispatcher response mailbox from TaskFast*)
+    g_Sys : FB_SP_System { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('0e85415b-092e-448d-b147-914fa9b868e1')}; (*System orchestrator instance owned by TaskMain*)
+    GVL_SP_Io : DUT_SP_Io { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('43e08550-3f40-46ed-b1e2-0a6f835a3909')}; (*Physical I/O process-image mirror*)
+    g_astPatt : DUT_g_astPatt { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('386d3fdb-8cb3-497a-8a98-706050d44b1e')}; (*Place pattern definitions 1..8*)
+    g_abCamOwnerCfg : DUT_g_abCamOwnerCfg { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('adf59d48-638d-4af4-bbd4-5dca966fb231')}; (*Camera ownership candidate matrix 2 x 4*)
+    g_aiCamOwner : ARR_SP_Sint2 { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('c5c919a3-7c9d-4864-932e-a777f8ffaa85')}; (*Active camera owner IDs 1..2*)
+    g_astRobCfg : DUT_g_astRobCfg { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('2125add6-ff53-4a7b-8a93-8fa4110e9276')}; (*Robot configuration table 1..4*)
+    g_astFeedCfg : DUT_g_astFeedCfg { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('a8cefda2-2d45-49a2-a650-b7cea4bceaea')}; (*Tracking feed configuration table 1..8*)
+    g_astFeedIo : DUT_g_astFeedIo { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('2eb32710-d44d-4761-858d-5d8aed67ac1e')}; (*Live tracking feed status mirrors 1..8*)
+    g_astRobStat : DUT_g_astRobStat { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('8dce0a75-ebf1-480a-9e47-20df8bc7ab0c')}; (*Live robot status mirrors 1..4*)
+    g_astBatchDef : DUT_g_astBatchDef { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('5c46f54b-034b-47e8-8f72-0b4914cc2fda')}; (*Batch definitions 1..8*)
+    g_stShareCfg : ST_SP_ShareCfg { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('989d0c36-3205-423b-b0bf-1597cd2cdfe5')}; (*Load sharing configuration*)
+    g_stSysCfg : ST_SP_SysCfg { CustomGroupReference('fb84caa8-36a3-47d9-8bf0-95ff0e8a7b24') } {Id('a6994672-6a38-43e7-a086-1e8b3119c4cc')}; (*System supervisor policy*)
+    PND_S1_PLC_RUN : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('8c79e8f4-4dd8-45b2-95a4-2e17fd65779c')}; (*Higher level PLC in RUN*)
+    PND_S1_VALID_DATA_CYCLE : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('d89f9f08-d357-41c0-9ea2-3985b0b617a9')}; (*Connection to Profinet-Controller*)
+    PND_S1_OUTPUT_STATUS_GOOD : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('8171aeb3-4f17-4ded-96c5-63c76ee80ca1')}; (*IOP status of the higher-level control system*)
+    PND_S1_INPUT_STATUS_GOOD : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('d067768e-f04b-4324-8682-2c2fb5f6e653')}; (*IOC status of the higher-level control system*)
+    PND_S1_DATA_LENGTH : WORD { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('672a0e04-4833-45f1-ac9d-5deee10d788b')}; (*Process data length*)
+    PND_S1_OUTPUTS : PND_IO_512 { SystemVariable, Assignable(IsWritable := True), CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4'), Origin('epd056') } {Id('3e31dd68-5508-435a-a328-15ece0a93d69')}; (*Output process data*)
+    PND_S1_INPUTS : PND_IO_512 { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('f552b07c-3831-42a0-a1df-08e83246d32e')}; (*Input process data*)
+    PND_IO_DRIVEN_BY_PLC : INT { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('da919c3f-c441-4ca7-8180-f701126e961d')};
+    ESM_DATA : ESM_DAT { SystemVariable, Assignable(IsWritable := True), CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4'), Origin('epd100') } {Id('cfcdb3b3-e898-4c20-8940-c09f03507ce3')};
+    RTC : RTC_TYPE { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('2c547199-3f91-4a2f-938e-fc525b5bb052')};
+    DEVICE_STATE : DEVICE_STATE_TYPE { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('82ca7f74-293c-4b9f-a058-66a678a8e7a7')};
+    USER_PARTITION : PARTITION_INFO { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('edf17729-b3a3-45dc-bb7e-f41b9890f3c1')};
+    PNIO_SYSTEM_BF : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('8ab39bc9-1800-4b4e-add5-9127c18ac410')};
+    PNIO_SYSTEM_SF : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('06812cb3-0beb-4aaa-b16e-763305d5c599')};
+    PNIO_MAINTENANCE_DEMANDED : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('e602bb1a-e4e0-41e8-b031-f342542cd0d6')};
+    PNIO_MAINTENANCE_REQUIRED : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('bc5c1452-694c-4218-b80f-5e455fb87a91')};
+    PNIO_DIAG_AVAILABLE : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('57dded77-b4a7-4944-8f6f-38708969f0e4')};
+    PNIO_CONFIG_STATUS : WORD { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('0432679f-df17-49a9-9abb-a1930921633e')};
+    PNIO_CONFIG_STATUS_ACTIVE : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('dadc6eb7-69f0-4d7e-8fbb-f55a55b0adb1')};
+    PNIO_CONFIG_STATUS_READY : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('dc9cb465-8f99-4b56-870c-73a193c06974')};
+    PNIO_CONFIG_STATUS_CFG_FAULT : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('e3100e4f-fbdd-4b1c-b30c-a6a2d90b8fa4')};
+    PNIO_FORCE_FAILSAFE : BOOL { SystemVariable, Assignable(IsWritable := True), CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4'), Origin('epd145') } {Id('7a6efc38-6b66-4000-ad1e-29a0707bc124')};
+    PNIO_FORCE_PRIMARY : BOOL { SystemVariable, Assignable(IsWritable := True), CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4'), Origin('epd159') } {Id('1be694cb-06b3-4371-98ed-cba580eb2b5c')};
+    IP_ACTIVE_SOCKETS AT %MW1.30000 : UINT { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('79577ad0-9101-423b-b233-40fa4becb827')};
+    TLS_ACTIVE_SOCKETS AT %MW1.30100 : UINT { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('ce45405f-ac1d-4f7f-94e9-2cf974d90400')};
+    SPLC : SPNSV2_TYPE { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('8e464d59-e00d-4862-b005-96de4fd6c0fc')};
+    SPLC_CONTROL_COMMAND : SPLC_CONTROL_TYPE { SystemVariable, Assignable(IsWritable := True), CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4'), Origin('epd201') } {Id('f1b6cf25-571d-49ec-836b-42cc90e5f3e7')};
+    SPLC_CONTROL_CONFIRM : SPLC_CONTROL_TYPE { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('280ed613-e4d5-4c73-98b9-2ac1869ec77f')};
+    EC_MASTER_STATE : UDINT { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('5318d6b9-0771-4605-afda-2112e878d968')}; (*EtherCAT master state*)
+    EC_TOPOLOGY_OK : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('f992472c-a2d8-4351-a4de-ac0f30125736')}; (*EtherCAT topology ok*)
+    EC_DC_IN_SYNC : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('1d3fc31b-65e9-4b1e-a894-d523caf89b02')}; (*EtherCAT DC in sync*)
+    EC_SLAVE_STATE : EC_ByteArray513 { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('4a7af692-b16c-476a-9447-5b5ae5b34780')}; (*EtherCAT slaves state*)
+    EC_SLAVE_LAST_AL_STATUS_CODE : EC_WordArray513 { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('2b3d3615-e7a6-43fa-be66-73ccb512f97f')}; (*EtherCAT slaves last al status code*)
+    EC_CYCLIC_LOST_FRAMES : UDINT { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('452ca523-34b5-4981-85e8-20cdd6be10b3')}; (*EtherCAT Number of frames lost in cyclic communication*)
+    EC_SLAVE_STATION_ADDRESS : EC_WordArray513 { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('1f7f3704-28a0-4b95-8c59-2c5775cc4395')}; (*Array with station addresses of all configured slaves*)
+    SB_DATA_VALID : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('3d4985ff-60b5-4f37-8554-ed3bee6f2323')}; (*The SliceBus data exchange is active*)
+    SB_TOPOLOGY_OK : BOOL { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('e5f5b809-a072-4705-8a01-53d0055057d7')}; (*The SliceBus topology is valid.*)
+    SB_DIAG_ALARM_STATUS : ULINT { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('516f84d3-dec2-4ce3-8882-10fc41787543')}; (*SliceBus diagnostic state for each module.*)
+    SB_DIAG_ALARM_ACK_PENDING : ULINT { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('c19b8dc3-1d5b-4ee2-bc0e-f6f27491cbdd')}; (*SliceBus diagnostic alarm acknowledge state for each module.*)
+    PLC_CRC_PRJ AT %ML1.10000 : ULINT { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('7484d47e-f66e-4e1e-8fac-ddecf32c0989')};
+    PLC_STATE : PLC_STATE_TYPE { SystemVariable, CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('877ea983-3fda-4a3c-9ec8-70234e49541a')};
+    Y_FMK_AXISCOUNT_SERVO : UINT { CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('75e9edf6-c47e-497d-a0e1-10118736e502')}; (* (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)*)
+    Y_FMK_AXISCOUNT_EXTERNAL : UINT { CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('7ac4cbbd-8f2f-4964-9bd6-c360ad74b7b7')}; (* (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)*)
+    Y_FMK_AXISCOUNT_VIRTUAL : UINT { CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('205c2c23-1eae-4adc-8bfa-5d38ec310210')}; (* (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)*)
+    Y_FMK_AXISCOUNT_OTHER : UINT { CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('bff58c19-e644-4f91-842c-3d173de2b265')}; (* (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)*)
+    Y_FMK_AXISCOUNT_TOTAL : UINT { CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('6888cd88-d684-42ed-a7f9-bba69e1aab2f')}; (* (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)*)
+    Y_FMK_MOTIONSCAN_INFO : FMK_MOTIONSCAN_TYPE { CustomGroupReference('971398c9-e054-4349-a1d9-e00a1840c9f4') } {Id('cc022332-18f6-4a2b-a900-bf53840f857d')}; (* (!!! DO NOT MODIFY !!! - Variable is automatically linked to device)*)
+END_VAR

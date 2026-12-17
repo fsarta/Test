@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Metadata>
+   <FolderType>PouFolder</FolderType>
+   <ContentType>Program</ContentType>
+   <Kind>Program</Kind>
+   <Usings></Usings>
+   <Id>cd411f81-b88d-4e04-878d-15a9f894215c</Id>
+   <ItemGroup>
+      <VariableWorksheet>
+         <Id>5efdd6f5-6b67-4953-b097-02b923fdc24f</Id>
+      </VariableWorksheet>
+      <CodeWorksheet Include="Code.st">
+         <Id>35356dfd-331b-4a29-8317-e92ce83a7cd3</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>0</ParentIndex>
+      </CodeWorksheet>
+   </ItemGroup>
+</Metadata>

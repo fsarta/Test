@@ -1,0 +1,9 @@
+{ CustomGroupDefinition('9c60ff30-269d-4c70-9963-628afdf6bae8', '') }
+{ CustomGroupDefinition('7ee9e030-3a20-4558-a04f-01c1404cb808', 'VAR') }
+
+VAR
+    i : SINT { CustomGroupReference('7ee9e030-3a20-4558-a04f-01c1404cb808') } {Id('48ece84f-fd2b-4811-9cad-70faf8c892bd')}; (*Job item scan index 1..4*)
+    iMax : SINT { CustomGroupReference('7ee9e030-3a20-4558-a04f-01c1404cb808') } {Id('6f5291f2-239f-517f-a331-1d3fc65b343e')}; (*Clamped job item count 1..4*)
+    uiN : UINT { CustomGroupReference('7ee9e030-3a20-4558-a04f-01c1404cb808') } {Id('a88d9e02-6366-4a52-b110-6b461e767412')}; (*Pending place target count*)
+    k : SINT { CustomGroupReference('7ee9e030-3a20-4558-a04f-01c1404cb808') } {Id('1ed1ab35-2345-4d3e-ae18-4a86c20c8166')}; (*Retry budget reset index 1..4*)
+END_VAR

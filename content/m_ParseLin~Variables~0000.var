@@ -1,0 +1,11 @@
+{ CustomGroupDefinition('9756f37e-455a-404d-9181-849efb30c48c', '') }
+{ CustomGroupDefinition('9c053dd2-a0b6-4a45-9c58-732f4753b467', 'VAR') }
+
+VAR
+    iCR : INT { CustomGroupReference('9c053dd2-a0b6-4a45-9c58-732f4753b467') } {Id('ff412d9d-75e3-4f0b-a36e-d2e854e054cf')}; (*CR position in m_sPend*)
+    iLF : INT { CustomGroupReference('9c053dd2-a0b6-4a45-9c58-732f4753b467') } {Id('8c02b049-2c2d-4440-8eb8-1434953fc50a')}; (*LF position in m_sPend*)
+    iPos : INT { CustomGroupReference('9c053dd2-a0b6-4a45-9c58-732f4753b467') } {Id('77bef431-d9cc-4755-9ac3-f562f1cffe63')}; (*Selected line-break index*)
+    iLen : INT { CustomGroupReference('9c053dd2-a0b6-4a45-9c58-732f4753b467') } {Id('d634cbb4-5da9-4d27-9def-6ea4731725ec')}; (*Length of m_sPend before cut*)
+    sLine : STRING[128] { CustomGroupReference('9c053dd2-a0b6-4a45-9c58-732f4753b467') } {Id('74ffb717-90c4-4255-bf87-03423bde74a2')}; (*Extracted line*)
+    sTrim : STRING[128] { CustomGroupReference('9c053dd2-a0b6-4a45-9c58-732f4753b467') } {Id('e9a4844f-cb41-50d5-b0d2-2bed0cef31a7')}; (*Trimmed line*)
+END_VAR

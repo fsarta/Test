@@ -1,0 +1,11 @@
+{ CustomGroupDefinition('a986c7b3-7fc7-4124-bbd8-c2fe17ef41a1', '') }
+{ CustomGroupDefinition('f773ab1f-e21c-43da-911f-bfb4e79beb64', 'VAR_INPUT') }
+{ CustomGroupDefinition('94e37f20-a0d3-4c78-b6d9-74bd24a58ded', 'VAR') }
+
+VAR_INPUT
+    stJob : ST_SP_Job { CustomGroupReference('f773ab1f-e21c-43da-911f-bfb4e79beb64') } {Id('9dc736cf-17ed-43db-978e-02e54fc173b4')}; (*Assembled job offered by dispatcher*)
+END_VAR
+
+VAR
+    i : SINT { CustomGroupReference('94e37f20-a0d3-4c78-b6d9-74bd24a58ded') } {Id('f4711731-9be0-4891-b493-e2c728a59e52')}; (*Per-cup state reset index 1..4*)
+END_VAR

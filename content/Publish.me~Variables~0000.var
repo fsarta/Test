@@ -1,0 +1,9 @@
+{ CustomGroupDefinition('e0894998-9c7e-4a5f-a8a0-45d19120dab7', '') }
+{ CustomGroupDefinition('969d2b6c-2839-44e4-aee8-7370fcf0f621', 'VAR') }
+
+VAR
+    i : SINT { CustomGroupReference('969d2b6c-2839-44e4-aee8-7370fcf0f621') } {Id('1e281a31-29fe-4682-b3e8-cda6e51a5dd7')}; (*Tool / item scan index 1..4*)
+    iMax : SINT { CustomGroupReference('969d2b6c-2839-44e4-aee8-7370fcf0f621') } {Id('8a1325dc-7853-5ca7-8d03-21b67e285fa4')}; (*Clamped job item count 1..4*)
+    uiMask : UINT { CustomGroupReference('969d2b6c-2839-44e4-aee8-7370fcf0f621') } {Id('1ce908ed-26ac-4118-bcbd-4d6dc72a21c6')}; (*Idle-tool bitmask (bit i-1 = tool i)*)
+    bHold : BOOL { CustomGroupReference('969d2b6c-2839-44e4-aee8-7370fcf0f621') } {Id('bd1729df-ef53-41cb-bfcc-5afab654373d')}; (*TRUE if any tool currently holds a part*)
+END_VAR

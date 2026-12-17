@@ -1,0 +1,6 @@
+{ CustomGroupDefinition('3edb90ca-2885-4b5a-a656-cd13d37a5940', '') }
+{ CustomGroupDefinition('5aee4331-2748-41ed-9883-f4afa375f816', 'VAR') }
+
+VAR
+    i : SINT { CustomGroupReference('5aee4331-2748-41ed-9883-f4afa375f816') } {Id('f445c215-b30d-4870-a817-ae67cea8cdc6')}; (*Cup state reset index 1..4*)
+END_VAR

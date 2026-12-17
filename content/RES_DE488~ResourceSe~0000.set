@@ -1,0 +1,15 @@
+{ Type('Cortex SafetyPLC') }
+RESOURCE Safety PLC
+{ DeviceProfileWorksheet('DeviceProfile', Id := '8e57b700-4940-4774-b0c1-5370c74e2a1e') }
+{ DeviceProfile(
+    Name := 'RES_DE48841745634CC3B85BA13FDDDB0C2A',
+    Parent := ( Name := 'Cortex SafetyPLC', Version := '1.0.0'), 
+    UpdateType := 'AskUser'
+)}
+
+
+TASK SafetyTask (INTERVAL := T#5ms, PRIORITY := 0) { Watchdog(T#100ms), Id('dc7e9c97-64fd-4c6e-be32-aaafe6c7bb50') };
+
+PROGRAM S_Main WITH SafetyTask : S_Main { Id('81c1da4b-b462-496a-8b4a-bda67422795f') };
+
+END_RESOURCE

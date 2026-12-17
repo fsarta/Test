@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Metadata>
+   <FolderType>MethodFolder</FolderType>
+   <Kind>Method</Kind>
+   <ContentType>Method</ContentType>
+   <ReturnType>BOOL</ReturnType>
+   <AccessSpecifier>PRIVATE</AccessSpecifier>
+   <Id>8c5c8d6c-f37e-4002-b0be-8c7c09fb2909</Id>
+   <ItemGroup>
+      <VariableWorksheet>
+         <Id>8227660c-36bb-4d2c-94d6-7d2890696a46</Id>
+      </VariableWorksheet>
+      <CodeWorksheet Include="Code.st">
+         <Id>82add9db-0e35-4d3a-bd57-7a8cb50c6dfc</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>0</ParentIndex>
+      </CodeWorksheet>
+   </ItemGroup>
+</Metadata>

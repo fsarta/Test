@@ -1,0 +1,12 @@
+{ CustomGroupDefinition('e1f4cfae-5eaa-4078-a75c-8c1b3f24d6b5', '') }
+{ CustomGroupDefinition('afab0061-c4a3-4d6a-9019-64f5d38f5280', 'VAR_INPUT') }
+{ CustomGroupDefinition('b301f2b6-8df6-4ff4-988b-675a4f95bccd', 'VAR') }
+
+VAR_INPUT
+    stIn : ST_SP_VisionCfg { CustomGroupReference('afab0061-c4a3-4d6a-9019-64f5d38f5280') } {Id('82c3a16c-3fbe-4ec6-a6d6-e249b8240c16')}; (*Camera configuration record*)
+    iCam : SINT { CustomGroupReference('afab0061-c4a3-4d6a-9019-64f5d38f5280') } {Id('10257a11-47e8-421d-8dff-290a04624603')}; (*Camera index 1..2*)
+END_VAR
+
+VAR
+    eRc : ET_SP_RetCode { CustomGroupReference('b301f2b6-8df6-4ff4-988b-675a4f95bccd') } {Id('fac89402-07f3-48a9-8463-441a381b5e8c')}; (*Driver Configure() return code*)
+END_VAR

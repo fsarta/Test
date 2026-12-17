@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Area xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+   <PropertyGroup>
+      <SafetyId>59896c46-43b9-4236-a180-9e22987ae9e0</SafetyId>
+      <AdeSafetyVersion>1.0.0.4</AdeSafetyVersion>
+      <SafetyPassword>8sKLBY/Y33h0bGUGMjhxYNXeYSwkXie6/DX/p6aE6Nc=</SafetyPassword>
+   </PropertyGroup>
+   <ItemGroup>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197">
+         <Id>3cb7d167-8e05-48d0-9cf5-47f5ab01a197</Id>
+         <FolderType>Configuration</FolderType>
+         <AllowReordering>true</AllowReordering>
+         <InstanceId>eafc8c38-2832-478e-bf93-c23ca5310083</InstanceId>
+         <TypeId>{D697523D-B237-4FF4-A24F-E9916F76CA40}</TypeId>
+         <TypeName>iC9226M-FSoE</TypeName>
+         <TypeRevision>A/2026.6.0</TypeRevision>
+         <ParentIndex>0</ParentIndex>
+      </Folder>
+      <Folder Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_DE48841745634CC3B85BA13FDDDB0C2A">
+         <Id>de488417-4563-4cc3-b85b-a13fdddb0c2a</Id>
+         <FolderType>Resource</FolderType>
+         <Type>Cortex SafetyPLC</Type>
+         <Version>1.0.0</Version>
+         <IsFixed>true</IsFixed>
+         <TypeId>L7_11</TypeId>
+         <TypeName>SafeOS</TypeName>
+         <ParentIndex>15</ParentIndex>
+      </Folder>
+      <Folder Include="Logical Elements\S_Main.pou">
+         <Id>e77c3ac4-2420-40ed-b6a4-9c58896c6ecc</Id>
+         <FolderType>PouFolder</FolderType>
+         <ParentIndex>4</ParentIndex>
+      </Folder>
+   </ItemGroup>
+   <ItemGroup>
+      <VariableWorksheet Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_DE48841745634CC3B85BA13FDDDB0C2A\GlobalVariables.var">
+         <Id>74df1524-75e4-4d3b-9838-e27324c1b784</Id>
+         <IsVarConfig>true</IsVarConfig>
+         <Visible>false</Visible>
+         <ParentIndex>3</ParentIndex>
+      </VariableWorksheet>
+      <VariableWorksheet Include="Logical Elements\S_Main.pou\Variables.var">
+         <Id>77ce0082-0bc0-45e7-9e77-280f9e1681ea</Id>
+         <Extension>.var</Extension>
+         <Type>.var</Type>
+         <Visible>False</Visible>
+         <ParentIndex>1</ParentIndex>
+      </VariableWorksheet>
+   </ItemGroup>
+   <ItemGroup>
+      <EsmConfiguration Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_DE48841745634CC3B85BA13FDDDB0C2A\EsmConfiguration.esmc">
+         <Id>0e181d07-498b-4808-a359-a8dbd48b67c8</Id>
+         <Visible>False</Visible>
+         <ParentIndex>9</ParentIndex>
+      </EsmConfiguration>
+   </ItemGroup>
+   <ItemGroup>
+      <SafetyStatisticDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_DE48841745634CC3B85BA13FDDDB0C2A\eafc8c38-2832-478e-bf93-c23ca5310083.L7_11.sstatistic">
+         <Id>9bdca6b8-ea49-4fa9-99c2-a78d00bce8d7</Id>
+         <Visible>False</Visible>
+         <ParentIndex>8</ParentIndex>
+      </SafetyStatisticDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <SafetyCockpitDocument Include="Hardware\CFG_3CB7D1678E0548D09CF547F5AB01A197\RES_DE48841745634CC3B85BA13FDDDB0C2A\eafc8c38-2832-478e-bf93-c23ca5310083.L7_11.scockpit">
+         <Id>5e25b723-e58f-44a0-bb05-9036b90076eb</Id>
+         <Visible>False</Visible>
+         <ParentIndex>7</ParentIndex>
+      </SafetyCockpitDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <MetadataDocument Include="Logical Elements\S_Main.pou\Metadata.meta">
+         <Id>a6a163df-1c01-42d0-bde2-b5d57a117432</Id>
+         <Extension>.meta</Extension>
+         <ParentIndex>0</ParentIndex>
+      </MetadataDocument>
+   </ItemGroup>
+   <ItemGroup>
+      <CodeWorksheet Include="Logical Elements\S_Main.pou\Code.snold">
+         <Id>0ce2ad11-2656-4fba-af5a-00d00668a9db</Id>
+         <Extension>.snold</Extension>
+         <Type>.snold</Type>
+         <Visible>False</Visible>
+         <LockedNetworks></LockedNetworks>
+         <ParentIndex>2</ParentIndex>
+      </CodeWorksheet>
+   </ItemGroup>
+   <ItemGroup>
+      <UserMetadata Include="Logical Elements\S_Main.pou\VersionHistory.usermeta">
+         <Id>a1991c61-6227-4c84-b99f-e6c454e8d93c</Id>
+         <Extension>.usermeta</Extension>
+         <ParentIndex>3</ParentIndex>
+      </UserMetadata>
+   </ItemGroup>
+   <ItemGroup>
+      <UserMetadataDescription Include="Logical Elements\S_Main.pou\Description.html">
+         <Id>3bb999eb-cd3c-44d4-ae07-18c1e4d6709c</Id>
+         <Extension>.html</Extension>
+         <ParentIndex>4</ParentIndex>
+      </UserMetadataDescription>
+      <UserMetadataDescription Include="Logical Elements\S_Main.pou\Description.rtf">
+         <Id>77b5486d-fb2d-4336-8f5e-5436e29a1f7d</Id>
+         <Extension>.rtf</Extension>
+         <ParentIndex>5</ParentIndex>
+      </UserMetadataDescription>
+   </ItemGroup>
+</Area>

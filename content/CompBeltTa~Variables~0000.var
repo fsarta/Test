@@ -1,0 +1,83 @@
+{ CustomGroupDefinition('0e770747-33da-4616-aa58-ed57635e065a', '') }
+{ CustomGroupDefinition('4d0dfbcb-92e9-422b-a474-a2ace9e3dc88', 'VAR_INPUT') }
+{ CustomGroupDefinition('842ca037-0122-4b60-bf16-509751c5d2d6', 'VAR') }
+
+VAR
+    matSourceRot : AR_3X3_LREAL { CustomGroupReference('0e770747-33da-4616-aa58-ed57635e065a') } {Id('3aff0c04-d892-483e-ab7a-dd1c48699009')}; (*Source rotation matrix*)
+    matBaseMcsRot : AR_3X3_LREAL { CustomGroupReference('0e770747-33da-4616-aa58-ed57635e065a') } {Id('4c2f332a-b0f4-49ee-ab46-444a1cd1dfdd')}; (*Base MCS rotation*)
+    matBeltRot : AR_3X3_LREAL { CustomGroupReference('0e770747-33da-4616-aa58-ed57635e065a') } {Id('0e126aa8-8801-41e7-a194-184bfcaed39b')}; (*Belt/Feed rotation*)
+    matResultRot : AR_3X3_LREAL { CustomGroupReference('0e770747-33da-4616-aa58-ed57635e065a') } {Id('92498d68-2cad-49f1-b08e-865a65e10aab')}; (*Result rotation matrix*)
+    matAnchorPcsRot : AR_3X3_LREAL { CustomGroupReference('0e770747-33da-4616-aa58-ed57635e065a') } {Id('5ff334fb-70ac-4a51-835f-c5ddc585306f')}; (*Anchor PCS rotation*)
+END_VAR
+
+VAR_INPUT
+    stItemWorld : MC_CARTESIAN_REF { CustomGroupReference('4d0dfbcb-92e9-422b-a474-a2ace9e3dc88') } {Id('c663791d-3cb9-530d-a23d-c85e02a33cb3')}; (*Anchor product/slot world pose corresponding to PCS origin*)
+    iFeed : DINT { CustomGroupReference('4d0dfbcb-92e9-422b-a474-a2ace9e3dc88') } {Id('40e2662f-024f-4b93-b814-95d9f4c0cce8')}; (*Belt feed index 1..8*)
+    stItem : ST_SP_TrkItem { CustomGroupReference('4d0dfbcb-92e9-422b-a474-a2ace9e3dc88') } {Id('789f7f06-7905-467f-beaf-bc58de5fe6f9')}; (*Captured item/target snapshot*)
+    bPlaceSel : BOOL { CustomGroupReference('4d0dfbcb-92e9-422b-a474-a2ace9e3dc88') } {Id('937473db-2586-41fc-be63-4ee7c465e370')}; (*TRUE = place leg (gated by stFw.g_abPlaceTrack)*)
+END_VAR
+
+VAR
+    iFF : DINT { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('2fa8afec-9e61-4919-88fd-3c740ba19487')}; (*Clamped feed index 1..8*)
+    stFr : ST_SP_BeltFrame { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('91321b17-a057-4991-be07-d2dc489184fc')}; (*Belt coordinate frame descriptor*)
+    rU : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('c8a4a331-32b8-491c-a2e4-4c647910e10b')}; (*Across-belt feed coordinate at capture [units]*)
+    rScale : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('71a0450a-5c45-572e-ac81-acc2ba351167')}; (*Feed-to-world scale [mm/unit]*)
+    rYawRad : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('e6152627-3938-5721-b647-13cb5af74645')}; (*Anchor world yaw in radians*)
+    rCos : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('6f868218-e296-4bad-9933-726b7b779ce2')}; (*Cosine of anchor world yaw*)
+    rSin : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('d863ed4c-fec4-44c3-8611-b0dabc5a39f8')}; (*Sine of anchor world yaw*)
+    rDX : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('5a57cf25-1d9d-4366-b2bc-6dbacfc43f0d')}; (*World X offset [mm]*)
+    rDY : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('738892cd-5e9f-4444-aec3-40c5853f284a')}; (*World Y offset [mm]*)
+    rDZ : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('2a8a7860-2287-4a99-aac5-1253bdae8205')}; (*World Z offset [mm]*)
+    rSx : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('204ad4ef-a729-403c-857f-63d9f7f8d55d')}; (*sin(Rx)*)
+    rCx : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('02b1afa6-4c38-4e62-8427-de8970427b48')}; (*cos(Rx)*)
+    rSy : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('948e5e64-1bfc-420a-a9a8-8d1a546186c1')}; (*sin(Ry)*)
+    rCy : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('63d33126-c0eb-4d6e-baaf-466eac0fc674')}; (*cos(Ry)*)
+    rSz : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('55a23cc3-5b94-4030-b237-8263b5c75b33')}; (*sin(Rz)*)
+    rCz : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('e30ccb7d-ad53-4731-b487-9b195aca043d')}; (*cos(Rz)*)
+    b11 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('e29a8736-f2b9-49da-82da-be8418402799')};
+    b12 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('9e48da32-91a3-4e0c-b325-26093aeaf0d7')};
+    b13 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('fb7c0d8d-adca-465e-8c4a-50fa8065da59')};
+    b21 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('5397bdd7-372b-4c20-b9ce-6c7404d6e97d')};
+    b22 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('446dca1d-370f-426f-b544-312f30bdcaf7')};
+    b23 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('73f81011-a092-45e1-8356-a797b3309023')};
+    b31 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('9d5edb59-2f83-48d5-b1ae-4401f9ec54a9')};
+    b32 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('7a6ffa14-9b2a-4274-b8ee-26258ee15fcd')};
+    b33 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('6ef61652-2969-4338-8dd4-f768106776d3')};
+    f11 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('29d26c66-adff-4c16-99af-b94a8db6aa3d')};
+    f12 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('4ef7d4dd-ba86-4bbe-991f-2c2c047c97d0')};
+    f13 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('fa04767e-7f48-4c71-ac46-b81f7404beaa')};
+    f21 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('881c8659-c2c9-4863-9854-6dee0406633f')};
+    f22 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('85c672b2-711b-44e8-beb4-bc861c855be0')};
+    f23 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('8be63f5e-d8eb-41a1-8752-5a00863850ed')};
+    f31 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('a5cb5ea0-56fc-4896-b7eb-21114299a9d8')};
+    f32 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('02f7f288-44d1-4150-9c0c-6b149931cfbc')};
+    f33 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('a9041a25-9f9d-4e82-bd46-dc1edd2a3671')};
+    a11 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('7d3359c8-af7e-4035-a439-6f6836c6d277')};
+    a12 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('b87d44d0-5c80-4088-99ac-294591f9995a')};
+    a13 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('a78bc35c-d210-4b27-bd02-b27272125392')};
+    a21 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('cdac5724-a8bf-456f-b0b4-319b279e874f')};
+    a22 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('f1ece7df-3195-43ae-a619-c485e001b534')};
+    a23 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('8e052f96-b1fd-4c40-ad0a-bc2781b13f52')};
+    a31 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('b37c992e-87fa-4994-a46f-105a1ab50492')};
+    a32 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('6a24ea0f-4020-4b05-be48-588afaca20e3')};
+    a33 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('56efedfb-afae-44a9-b73d-a181aec66f3f')};
+    c11 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('13707510-cd94-48f4-9b0c-b34bece78fff')};
+    c12 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('5b3923a9-ba19-44ec-ab68-daeb227ac817')};
+    c13 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('5c9ae588-9607-4962-b787-b6011374c4d0')};
+    c21 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('6304963c-fb4c-415c-912a-d1218a985331')};
+    c22 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('80528786-d69b-4ee9-a8a2-6821ebe95dd4')};
+    c23 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('c2ab8286-3eac-4f75-900e-ddae5a6d161a')};
+    c31 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('c36dc3ea-ce10-424f-b8dc-461e25d2739c')};
+    c32 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('802bd2a8-d027-4257-b71d-1f32c62d6db9')};
+    c33 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('76e726a1-0a9b-43ce-8c39-54f1375faf6f')};
+    m11 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('a50cc2d5-d168-48f4-8964-7c5495a4c4a4')};
+    m12 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('d30c0031-8d77-4fd7-92d2-e117f9335620')};
+    m21 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('a936bc8a-77fd-46e6-a7b8-f82e0a8d1c18')};
+    m22 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('67460294-a75a-4afc-bd5c-48e49196d9a4')};
+    m31 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('985f0625-9d9f-4451-850c-a59fb5335352')};
+    m32 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('af8b42ce-add3-4d78-be4a-846087e4e87a')};
+    m33 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('5432af0f-2603-4456-84f2-fff1c8e5e851')};
+    rSy2 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('2d2b7ada-97b7-4ded-88f1-8a746e887be3')}; (*Clamped sin(Ry)*)
+    rCosY2 : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('4237e46b-db8e-4bb6-93af-41e72bd816be')}; (*cos(Ry)*)
+    rSg : LREAL { CustomGroupReference('842ca037-0122-4b60-bf16-509751c5d2d6') } {Id('bb909ff1-c87b-4dbf-8d80-d0fa1b8a2b29')}; (*Signed -90*iDir*iDeg*)
+END_VAR

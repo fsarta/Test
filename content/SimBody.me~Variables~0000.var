@@ -1,0 +1,10 @@
+{ CustomGroupDefinition('2de30fd8-5781-4bf8-a6e5-60a054dd46e7', '') }
+{ CustomGroupDefinition('0c895747-ea5f-4a20-b58d-f62d6aef8dd9', 'VAR') }
+
+VAR
+    rDX : LREAL { CustomGroupReference('0c895747-ea5f-4a20-b58d-f62d6aef8dd9') } {Id('a9f9fa9d-7c2e-4d86-8002-5936488fa351')}; (*Remaining X travel [mm]*)
+    rDY : LREAL { CustomGroupReference('0c895747-ea5f-4a20-b58d-f62d6aef8dd9') } {Id('30e759e5-9faa-4d06-86ca-aca702b6f900')}; (*Remaining Y travel [mm]*)
+    rDZ : LREAL { CustomGroupReference('0c895747-ea5f-4a20-b58d-f62d6aef8dd9') } {Id('44d6a901-06cd-4f3b-9770-e2582ea43f24')}; (*Remaining Z travel [mm]*)
+    rD : LREAL { CustomGroupReference('0c895747-ea5f-4a20-b58d-f62d6aef8dd9') } {Id('67af8236-bff0-4fcb-923f-ea0fdc14bc93')}; (*Remaining 3D Euclidean distance [mm]*)
+    rStep : LREAL { CustomGroupReference('0c895747-ea5f-4a20-b58d-f62d6aef8dd9') } {Id('51d486a1-fee1-5e5d-ba97-438b71262d4c')}; (*Distance step for this scan [mm]*)
+END_VAR

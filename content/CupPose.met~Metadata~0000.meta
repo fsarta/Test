@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Metadata>
+   <FolderType>MethodFolder</FolderType>
+   <Kind>Method</Kind>
+   <ContentType>Method</ContentType>
+   <ReturnType>MC_CARTESIAN_REF</ReturnType>
+   <AccessSpecifier>PRIVATE</AccessSpecifier>
+   <Id>716be48b-21b1-4813-8ece-9b9bc1998068</Id>
+   <ItemGroup>
+      <VariableWorksheet>
+         <Id>c7e22e0b-4cfd-460c-9fb7-e49a4ae87eb8</Id>
+      </VariableWorksheet>
+      <CodeWorksheet Include="Code.st">
+         <Id>ff7bbea3-f83f-4fcd-9e14-2858a37ccddd</Id>
+         <Extension>.st</Extension>
+         <Type>.st</Type>
+         <ParentIndex>0</ParentIndex>
+      </CodeWorksheet>
+   </ItemGroup>
+</Metadata>
